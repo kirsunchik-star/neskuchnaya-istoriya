@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Гатчина. Город с секретами — макет страниц</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ============ Общие формы и иконки ============ -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <path id="blob-a" d="M54 3C80 4 99 22 97 50C95 78 76 98 48 97C20 96 2 76 4 48C6 22 28 2 54 3Z"/>
+    <path id="blob-b" d="M46 4C70 1 95 14 98 42C101 72 82 97 52 98C22 99 3 82 2 54C1 28 22 7 46 4Z"/>
+    <path id="blob-c" d="M30 6C52 0 80 4 94 22C104 38 98 70 82 86C64 100 34 100 16 86C0 72 -2 44 8 26C13 16 20 9 30 6Z"/>
+  </defs>
+  <symbol id="i-palace" viewBox="0 0 96 40"><path d="M2 38h92M6 38V18h22v20M68 38V18h22v20M28 38V12h40v26M38 12V7h20v5M48 7V1l7 2-7 2M10 23h4v5h-4zM20 23h4v5h-4zM72 23h4v5h-4zM82 23h4v5h-4zM33 18h4v6h-4zM46 18h4v6h-4zM59 18h4v6h-4zM33 29h4v9h-4zM44 28h8v10h-8zM59 29h4v9h-4z"/></symbol>
+  <symbol id="i-crown" viewBox="0 0 48 48"><path d="M8 34h32M9 34 6 14l10 9 8-13 8 13 10-9-3 20M6 14a2 2 0 1 0 0-.1M24 10a2 2 0 1 0 0-.1M42 14a2 2 0 1 0 0-.1"/></symbol>
+  <symbol id="i-sub" viewBox="0 0 48 48"><path d="M6 28c0-5 7-8 18-8s18 3 18 8-7 8-18 8-18-3-18-8zM20 20v-5h8v5M24 15v-4h4M13 28h1M19 28h1M25 28h1M31 28h1M4 40c4-2 6 2 10 0s6 2 10 0 6 2 10 0 6 2 10 0"/></symbol>
+  <symbol id="i-plane" viewBox="0 0 48 48"><path d="M6 30l8 2 22-16c3-2 7-1 6 2-1 2-4 4-6 5L14 36l-6-1zM20 22 12 16l4-2 12 3M26 30l2 9 3-2-1-11M4 42h12"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 48 48"><path d="M24 44S10 30 10 20a14 14 0 0 1 28 0c0 10-14 24-14 24zM24 25a5 5 0 1 0 0-10 5 5 0 0 0 0 10z"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 40 24"><path d="M2 12h34M26 3l10 9-10 9"/></symbol>
+  <symbol id="i-route" viewBox="0 0 100 40"><path d="M14 30S5 21 5 15a9 9 0 0 1 18 0c0 6-9 15-9 15zM14 18a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM16 34c8 2 14-2 22-4s14 6 22 3 6-12 14-12 10 4 10 4M84 30V4l12 5-12 5" stroke-dasharray="0"/></symbol>
+  <symbol id="i-flashlight" viewBox="0 0 48 48"><path d="M8 36l10-10 4 4-10 10c-1 1-3 1-4 0s-1-3 0-4zM18 26l8-12 8 8-12 8M30 8l2-5M38 14l6-3M36 6l4-4" /></symbol>
+  <symbol id="i-binoculars" viewBox="0 0 56 40"><path d="M14 36a10 10 0 1 0 0-20 10 10 0 0 0 0 20zM42 36a10 10 0 1 0 0-20 10 10 0 0 0 0 20zM24 22h8M8 18 12 6h8l2 10M48 18 44 6h-8l-2 10M14 31a5 5 0 1 0 0-10M42 31a5 5 0 1 0 0-10"/></symbol>
+  <symbol id="i-leaf" viewBox="0 0 48 48"><path d="M10 38C8 22 18 10 38 8c2 18-8 30-24 30zM10 38l18-18M20 30h-6M26 24v-6"/></symbol>
+  <symbol id="i-trees" viewBox="0 0 48 48"><path d="M12 40V30M24 40V28M36 40V30M12 30l-6 0 6-10-4 0 4-8 4 8-4 0 6 10zM24 28h-7l7-12h-4l4-9 4 9h-4l7 12zM36 30h-6l6-10h-4l4-8 4 8h-4l6 10zM4 40h40"/></symbol>
+  <symbol id="i-map" viewBox="0 0 64 44"><path d="M4 8l16-5 20 6 18-5v32l-18 5-20-6-16 5zM20 3v32M40 9v32M10 28c6-2 8 2 14 0s8-6 14-4 6 6 12 4" stroke-dasharray="3 3"/><path d="M50 22S42 14 42 9a8 8 0 0 1 16 0c0 5-8 13-8 13zM50 12a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/></symbol>
+</svg>
+
+<!-- =====================================================
+     Стр. 1. Обложка
+     ===================================================== -->
+<section class="page cover" data-page="1">
+  <div class="cover-photo"><img class="photo" src="../04_IMAGES/originals/p01_palace_lake.jpg" alt="Большой Гатчинский дворец над Серебряным озером"></div>
+  <svg class="cover-wave" viewBox="0 0 100 20" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 12C18 4 30 16 50 12S82 2 100 6V20H0Z" fill="#fbfaf6"/>
+  </svg>
+
+  <div class="series-tag">
+    <svg viewBox="0 0 100 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H100C96 22 86 40 66 52C46 64 22 68 0 70Z" fill="#163a29"/></svg>
+    Нескучная<br>история<br>городов
+    <hr>
+    <div class="issue">Выпуск № 001</div>
+  </div>
+
+  <div class="cover-title">
+    <h1>Гатчина</h1>
+    <div class="sub">Город с секретами</div>
+    <span class="dash"></span>
+  </div>
+
+  <div class="blob cover-badge">
+    <svg class="shape" viewBox="0 0 100 100" preserveAspectRatio="none"><use href="#blob-a" fill="#ec7b66"/></svg>
+    <svg class="ico ico-white"><use href="#i-palace"/></svg>
+    Императорский город, парк, изобретения и&nbsp;истории, в&nbsp;которые легко влюбиться.
+  </div>
+  <svg class="rays" style="left:85mm;top:72mm" viewBox="0 0 40 40"><line x1="6" y1="30" x2="16" y2="34" stroke="#ec7b66"/><line x1="10" y1="18" x2="18" y2="26" stroke="#ec7b66"/><line x1="20" y1="8" x2="24" y2="20" stroke="#ec7b66"/></svg>
+
+  <div class="cover-cols">
+    <div class="col-left">
+      <h2 class="h-section">Почему Гатчина — особенный город?</h2>
+      <p>Это не просто пригород Петербурга. Здесь жили императоры, стоит <b>дворец из земли</b>, царю показывали подводную лодку, а первые военные лётчики учились летать.</p>
+      <p>Гатчина — это царская резиденция, огромный парк с&nbsp;озёрами и&nbsp;страницы истории, о&nbsp;которых мало кто знает.</p>
+    </div>
+    <div>
+      <h2 class="h-section">Три причины узнать Гатчину</h2>
+      <ul class="reasons">
+        <li><div class="ico-circle"><svg class="ico"><use href="#i-crown"/></svg></div><div><b>Императорская история</b><span>Любимая резиденция Павла I и&nbsp;Александра III.</span></div></li>
+        <li><div class="ico-circle"><svg class="ico"><use href="#i-sub"/></svg></div><div><b>Необычные изобретения</b><span>Здесь императору показали одну из&nbsp;первых русских подводных лодок.</span></div></li>
+        <li><div class="ico-circle"><svg class="ico"><use href="#i-plane"/></svg></div><div><b>Первые полёты</b><span>В&nbsp;1910 году здесь открылся один из&nbsp;первых военных аэродромов России.</span></div></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="corner-mint"></div>
+  <div class="cover-cta pill pill--green">
+    <svg class="ico ico-white"><use href="#i-pin"/></svg>
+    <div class="big">Начнём путешествие во&nbsp;времени?</div>
+    <div class="sep"></div>
+    <div class="small">Дальше — история, факты, легенды и&nbsp;места, которые стоит увидеть своими глазами.</div>
+    <svg class="ico ico-white arrow"><use href="#i-arrow"/></svg>
+  </div>
+</section>
+
+<!-- =====================================================
+     Стр. 2. Вступление
+     ===================================================== -->
+<section class="page intro" data-page="2">
+  <div class="intro-photo"><img class="photo" src="../04_IMAGES/originals/p02_palace_birches.jpg" alt="Гатчинский дворец за озером, на переднем плане берёзы"></div>
+  <div class="runhead"><span>Гатчина <span class="light">· Введение</span></span></div>
+  <div class="intro-title"><h1 class="h-display">Ты точно знаешь Гатчину?</h1></div>
+  <div class="intro-text">
+    <p>На первый взгляд — обычный город под Петербургом. Спокойные улицы, красивый парк, старинный дворец. Но за этой привычной картиной скрывается куда больше.</p>
+    <p>Здесь жили императоры, построили дворец из земли, показывали царю подводную лодку и учили первых военных лётчиков. В Гатчине есть и настоящие тайны, и удивительные истории, и легенды, которые до сих пор будоражат воображение.</p>
+  </div>
+  <div class="blob intro-blob">
+    <svg class="shape" viewBox="0 0 100 100" preserveAspectRatio="none"><use href="#blob-b" fill="#d7ebdc"/></svg>
+    <svg class="ico route"><use href="#i-route"/></svg>
+    <div class="big">Начнём путешествие во&nbsp;времени.</div>
+  </div>
+  <svg class="rays" style="right:4mm;top:132mm" viewBox="0 0 40 40"><line x1="14" y1="4" x2="10" y2="16" stroke="#163a29"/><line x1="30" y1="12" x2="20" y2="20" stroke="#163a29"/><line x1="34" y1="28" x2="24" y2="28" stroke="#163a29"/></svg>
+</section>
+
+<!-- =====================================================
+     Стр. 14. Факт или легенда?
+     ===================================================== -->
+<section class="page legend" data-page="14">
+  <div class="runhead"><span>Гатчина</span><span style="flex:0 0 14mm;height:.25mm;background:#ec7b66"></span><span class="light">Город с секретами</span><span class="num">14</span></div>
+
+  <div class="legend-photo"><img class="photo" src="../04_IMAGES/originals/p14_tunnel.jpg" alt="Сводчатый каменный подземный коридор с фонарями"></div>
+
+  <div class="legend-right">
+    <h1>Факт или легенда?</h1>
+    <span class="underline-coral"></span>
+    <div class="q">Под дворцом действительно есть подземный ход?</div>
+    <div class="body">
+      <p>Да! Из подвала Гатчинского дворца к&nbsp;берегу Серебряного озера ведёт подземный ход длиной около 120&nbsp;метров. Он заканчивается гротом «Эхо». Его построили в&nbsp;1770-х, при графе Орлове, как парковую забаву.</p>
+    </div>
+    <div class="answer pill pill--lilac">Ответ: это факт!
+      <svg class="rays" viewBox="0 0 40 40"><line x1="8" y1="8" x2="12" y2="22" stroke="#ec7b66"/><line x1="22" y1="4" x2="20" y2="20" stroke="#ec7b66"/><line x1="36" y1="14" x2="26" y2="24" stroke="#ec7b66"/></svg>
+    </div>
+    <div class="body">
+      <p>А вот рассказы о том, что по ходу тайно сбегали Павел&nbsp;I или Керенский, — это уже легенды. Доказательств нет, но Гатчину они делают ещё загадочнее.</p>
+    </div>
+  </div>
+
+  <div class="legend-bottom">
+    <div class="fact-blob">
+      <svg class="shape" viewBox="0 0 100 100" preserveAspectRatio="none"><use href="#blob-c" fill="#d7ebdc"/></svg>
+      <svg class="ico"><use href="#i-flashlight"/></svg>
+      <div class="rubric-title">Вот это факт!</div>
+      <p>Эхо в подземном ходе повторяет до четырёх слогов. Туристы любят крикнуть «Кто нами правил?» и&nbsp;услышать в&nbsp;ответ: «Павел!»</p>
+    </div>
+    <div class="find-self">
+      <div class="head"><svg class="ico ico-coral"><use href="#i-binoculars"/></svg><div class="rubric-title" style="margin:0">Найди сам</div></div>
+      <p>Подземный ход можно увидеть на экскурсии во дворце. Попробуй разбудить эхо, только негромко: это всё-таки музей.</p>
+    </div>
+  </div>
+</section>
+
+<!-- =====================================================
+     Стр. 28. Три удивительных факта
+     ===================================================== -->
+<section class="page facts" data-page="28">
+  <div class="runhead" style="top:7mm"><span>Гатчина · Город с секретами</span></div>
+  <div class="facts-corner"><svg class="ico ico-white"><use href="#i-palace"/></svg></div>
+
+  <div class="facts-head">
+    <h1 class="h-xl">Три удивительных факта о&nbsp;Гатчине</h1>
+    <p class="lead">Эти истории легко пропустить, если просто гулять по городу. Но именно они делают Гатчину особенной.</p>
+  </div>
+
+  <div class="fact-row" style="top:45mm">
+    <div class="circle round"><img class="photo" src="../04_IMAGES/originals/p28_priory.jpg" alt="Приоратский дворец у Чёрного озера"></div>
+    <div class="ico-circle"><svg class="ico"><use href="#i-leaf"/></svg></div>
+    <div class="txt">
+      <h2 class="h-card">Дворец, построенный из&nbsp;земли</h2>
+      <p>Стены Приоратского дворца сделаны из утрамбованной земли, пропитанной известковым раствором. Это единственный сохранившийся в&nbsp;России крупный памятник такой технологии. В&nbsp;1799 году Павел&nbsp;I подарил дворец Мальтийскому ордену.</p>
+    </div>
+  </div>
+
+  <div class="fact-row fact-row--r" style="top:90mm">
+    <div class="circle round"><img class="photo" src="../04_IMAGES/originals/p28_submarine.jpg" alt="Подводная лодка Джевецкого (иллюстрация)"></div>
+    <div class="txt" style="flex:1">
+      <h2 class="h-card">Подводная лодка на&nbsp;педалях</h2>
+      <p>На Серебряном озере изобретатель Степан Джевецкий показал императору одну из первых русских подводных лодок. Её «мотор» — ноги экипажа: внутри крутили педали, буквально как на велосипеде!</p>
+    </div>
+    <div class="ico-circle ico-circle--coral"><svg class="ico ico-white"><use href="#i-sub"/></svg></div>
+  </div>
+
+  <div class="fact-row" style="top:136mm">
+    <div class="circle round"><img class="photo" src="../04_IMAGES/originals/p28_park_bridge.jpg" alt="Мост в Дворцовом парке, на фоне дворец"></div>
+    <div class="ico-circle ico-circle--lilac"><svg class="ico"><use href="#i-trees"/></svg></div>
+    <div class="txt">
+      <h2 class="h-card">Парк, полный сюрпризов</h2>
+      <p>Гатчинский парк — не просто зелёная зона, а целый мир: озёра, острова, мосты, гроты и павильоны. Здесь можно гулять часами и всё равно находить что-то новое.</p>
+    </div>
+  </div>
+
+  <div class="remember pill pill--lilac">
+    <svg class="rays" viewBox="0 0 40 40"><line x1="6" y1="14" x2="16" y2="20" stroke="#ec7b66"/><line x1="16" y1="4" x2="20" y2="16" stroke="#ec7b66"/><line x1="30" y1="2" x2="28" y2="14" stroke="#ec7b66"/></svg>
+    <span class="bang">!</span>
+    <b>Запомни за 10 секунд:</b> в Гатчине есть «земляной» дворец, озеро, где плавала подводная лодка, и&nbsp;парк, где история прячется на каждом шагу.
+  </div>
+  <div class="folio">28</div>
+</section>
+
+<!-- =====================================================
+     Стр. 29. Машина времени
+     ===================================================== -->
+<section class="page timeline-page" data-page="29">
+  <div class="runhead"><span>Гатчина · Город с секретами</span><span class="num">29</span></div>
+  <div class="tl-head">
+    <h1 class="h-display">Машина времени</h1>
+    <p class="lead">Главные поворотные моменты в истории Гатчины — от первого упоминания до эпохи авиации.</p>
+  </div>
+
+  <div class="timeline">
+    <div class="tl-item"><span class="dot"></span><span class="year">1499</span>
+      <div class="desc"><h3>Первое упоминание</h3><p>В новгородской писцовой книге записано «село Хотчино над озерком Хотчиным» — будущая Гатчина.</p></div></div>
+    <div class="tl-item"><span class="dot"></span><span class="year">1765</span>
+      <div class="desc"><h3>Подарок Орлову</h3><p>Екатерина II покупает Гатчинскую мызу и дарит её Григорию Орлову. Через год начинают строить дворец.</p></div></div>
+    <div class="tl-item"><span class="dot"></span><span class="year">1796</span>
+      <div class="desc"><h3>Статус города</h3><p>Павел I, только что ставший императором, делает Гатчину городом. Его любимая резиденция становится императорской.</p></div></div>
+    <div class="tl-item"><span class="dot"></span><span class="year">1910</span>
+      <div class="desc"><h3>Эпоха авиации</h3><p>В Гатчине открывается один из первых военных аэродромов России. Здесь испытывают самолёты и готовят лётчиков.</p></div></div>
+  </div>
+
+  <figure class="tl-photo">
+    <img class="photo" style="height:56mm" src="../04_IMAGES/originals/p29_archive_palace.jpg" alt="Большой дворец, начало XX века">
+    <figcaption class="caption">Гатчина. Большой дворец. Начало XX века.</figcaption>
+  </figure>
+</section>
+
+<!-- =====================================================
+     Стр. 30. Найди сам (квест)
+     ===================================================== -->
+<section class="page quest" data-page="30">
+  <div class="runhead"><span>Гатчина <span class="light" style="text-transform:none;letter-spacing:0;font-size:7pt">· Город с секретами</span></span><span class="num">30</span></div>
+  <div class="quest-head">
+    <h1 class="h-display" style="font-size:36pt">Найди сам</h1>
+    <svg class="rays" viewBox="0 0 40 40"><line x1="6" y1="4" x2="16" y2="12" stroke="#8fc59d" stroke-width="3"/><line x1="10" y1="22" x2="28" y2="18" stroke="#8fc59d" stroke-width="3"/><line x1="10" y1="36" x2="26" y2="32" stroke="#8fc59d" stroke-width="3"/></svg>
+    <p class="lead">Мини-квест для прогулки по Гатчине. Отправляйся в парк, найди эти места и отмечай, что уже удалось увидеть!</p>
+  </div>
+  <svg class="quest-route ico" viewBox="0 0 60 50" style="stroke:#8fc59d"><path d="M30 26S20 16 20 10a10 10 0 0 1 20 0c0 6-10 16-10 16z" fill="#8fc59d"/><path d="M44 18c8 4 10 12 4 18s-26 2-32 8" stroke="#163a29" stroke-dasharray="3 3"/></svg>
+
+  <div class="quest-photo rounded"><img class="photo" src="../04_IMAGES/originals/p30_park_bridge.jpg" alt="Дорожка вдоль озера, мост и дворец"></div>
+
+  <div class="quest-hint">
+    <span class="underline-mint"></span>
+    <h2 class="h-section">Подсказка</h2>
+    <p>Дворец, грот «Эхо» и озёра — в Дворцовом парке. Приорат стоит рядом, в Приоратском парке у Чёрного озера. Заложи на прогулку около двух часов.</p>
+    <svg class="ico map"><use href="#i-map"/></svg>
+  </div>
+
+  <ul class="checklist">
+    <li><label><input type="checkbox"> Увидеть дворец</label></li>
+    <li><label><input type="checkbox"> Найти грот «Эхо»</label></li>
+    <li><label><input type="checkbox"> Рассмотреть Приорат</label></li>
+    <li><label><input type="checkbox"> Сделать фото у озера</label></li>
+  </ul>
+</section>
+
+</body>
+</html>

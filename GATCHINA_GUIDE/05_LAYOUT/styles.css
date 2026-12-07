@@ -1,0 +1,265 @@
+/* =========================================================
+   Нескучная история городов — базовые стили серии
+   Выпуск № 001: Гатчина. Город с секретами
+   Формат страницы: A5, 148 × 210 мм
+   ========================================================= */
+
+:root {
+  /* Палитра по макетам */
+  --green-900: #163a29;   /* заголовки, тёмные плашки */
+  --green-700: #2d5a43;
+  --coral:     #ec7b66;   /* даты, подчёркивания, акцентные облачка */
+  --coral-50:  #fde7e1;   /* фон дат на шкале */
+  --lilac:     #e2d9ee;   /* «Ответ», «Запомни за 10 секунд» */
+  --mint:      #d7ebdc;   /* «Вот это факт!», чек-листы */
+  --mint-600:  #8fc59d;   /* иконки, лучики */
+  --paper:     #fbfaf6;   /* фон страницы */
+  --ink:       #1d2320;   /* основной текст */
+  --ink-soft:  #3b4440;
+  --line:      #c9cfcb;
+
+  --font: "Manrope", "Inter", "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
+
+  --page-w: 148mm;
+  --page-h: 210mm;
+  --pad: 9mm;             /* внешнее поле */
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+
+body {
+  font-family: var(--font);
+  color: var(--ink);
+  background: #e9e7e1;
+  font-size: 9.6pt;
+  line-height: 1.45;
+}
+
+/* ---------- Страница ---------- */
+.page {
+  position: relative;
+  width: var(--page-w);
+  height: var(--page-h);
+  margin: 10mm auto;
+  background: var(--paper);
+  overflow: hidden;
+  box-shadow: 0 2mm 8mm rgba(0,0,0,.12);
+  page-break-after: always;
+  break-after: page;
+}
+
+@page { size: 148mm 210mm; margin: 0; }
+
+@media print {
+  body { background: none; }
+  .page { margin: 0; box-shadow: none; }
+}
+
+/* ---------- Колонтитул ---------- */
+.runhead {
+  position: absolute;
+  top: 6.5mm; left: var(--pad); right: var(--pad);
+  display: flex; align-items: center; gap: 4mm;
+  font-size: 6.6pt; font-weight: 800; letter-spacing: .06em;
+  text-transform: uppercase; color: var(--green-900);
+  z-index: 3;
+}
+.runhead .light { font-weight: 500; }
+.runhead::after { content: ""; flex: 1; height: .25mm; background: var(--green-900); opacity: .8; }
+.runhead .num { order: 3; font-size: 9pt; font-weight: 700; letter-spacing: 0; }
+
+.folio {
+  position: absolute; right: 0; bottom: 0;
+  width: 17mm; height: 15mm;
+  background: var(--mint);
+  border-top-left-radius: 15mm 13mm;
+  display: flex; align-items: flex-end; justify-content: center;
+  padding: 0 0 3.5mm 3mm;
+  font-weight: 800; font-size: 9pt; color: var(--green-900);
+}
+
+/* ---------- Типографика ---------- */
+h1, h2, h3 { color: var(--green-900); line-height: 1.05; letter-spacing: -.01em; }
+.h-display { font-size: 31pt; font-weight: 800; letter-spacing: -.02em; }
+.h-xl { font-size: 26pt; font-weight: 800; letter-spacing: -.02em; }
+.h-section { font-size: 14pt; font-weight: 800; line-height: 1.15; }
+.h-card { font-size: 12.5pt; font-weight: 800; line-height: 1.12; }
+.lead { font-size: 10pt; color: var(--ink-soft); line-height: 1.4; }
+p + p { margin-top: 2.6mm; }
+b, strong { font-weight: 800; color: var(--green-900); }
+
+.underline-coral {
+  display: block; width: 33mm; height: 1.4mm; margin-top: 3mm;
+  background: var(--coral); border-radius: 1mm;
+}
+.underline-mint { display: block; width: 12mm; height: 1.1mm; background: var(--mint-600); border-radius: 1mm; margin-bottom: 2.5mm; }
+
+/* ---------- Формы: облачка, плашки, лучики ---------- */
+.blob { position: absolute; z-index: 1; }
+.blob svg.shape { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1; }
+
+.pill {
+  border-radius: 9mm;
+  padding: 3.5mm 6mm;
+}
+.pill--lilac { background: var(--lilac); }
+.pill--mint  { background: var(--mint); }
+.pill--green { background: var(--green-900); color: #fff; }
+
+.rays { position: absolute; width: 11mm; height: 11mm; }
+.rays line { stroke-width: 2.2; stroke-linecap: round; }
+
+/* иконки */
+.ico { width: 9mm; height: 9mm; stroke: var(--green-900); fill: none; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.ico-coral { stroke: var(--coral); }
+.ico-white { stroke: #fff; }
+.ico-circle {
+  flex: none; width: 14mm; height: 14mm; border-radius: 50%;
+  background: var(--mint); display: flex; align-items: center; justify-content: center;
+}
+.ico-circle--coral { background: var(--coral); }
+.ico-circle--lilac { background: var(--lilac); }
+
+/* фото */
+.photo { display: block; width: 100%; height: 100%; object-fit: cover; }
+.round { border-radius: 50%; overflow: hidden; }
+.rounded { border-radius: 5mm; overflow: hidden; }
+
+.caption {
+  display: flex; gap: 2.5mm; align-items: stretch;
+  font-size: 7.6pt; color: var(--ink-soft); margin-top: 2.5mm;
+}
+.caption::before { content: ""; width: .7mm; background: var(--green-900); }
+
+/* ---------- Рубрики ---------- */
+.rubric-title { font-size: 11pt; font-weight: 800; color: var(--green-900); margin-bottom: 1.2mm; }
+
+/* =========================================================
+   Макеты страниц
+   ========================================================= */
+
+/* --- 1. Обложка --- */
+.cover-photo { position: absolute; top: 0; left: 0; width: 100%; height: 66mm; }
+.cover-photo .photo { object-position: 50% 30%; }
+.cover-wave { position: absolute; left: 0; top: 52mm; width: 100%; height: 22mm; z-index: 2; }
+.series-tag {
+  position: absolute; top: 0; left: 0; width: 46mm; height: 33mm; z-index: 3;
+  color: #fff; padding: 5.5mm 0 0 7.5mm;
+  font-size: 6.2pt; letter-spacing: .28em; font-weight: 500; line-height: 1.75; text-transform: uppercase;
+}
+.series-tag svg { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1; }
+.series-tag hr { border: 0; height: .3mm; background: rgba(255,255,255,.85); width: 19mm; margin: 2.6mm 0 2mm; }
+.series-tag .issue { font-size: 5.6pt; letter-spacing: .14em; }
+
+.cover-title { position: absolute; top: 76mm; left: var(--pad); z-index: 3; }
+.cover-title h1 { font-size: 46pt; font-weight: 800; letter-spacing: -.03em; line-height: .95; }
+.cover-title .sub { margin-top: 3.5mm; font-size: 11pt; letter-spacing: .38em; font-weight: 600; color: var(--green-900); text-transform: uppercase; }
+.cover-title .dash { display: block; width: 12mm; height: 1mm; background: var(--mint); margin-top: 4mm; border-radius: 1mm; }
+
+.cover-badge { top: 70mm; right: 3mm; width: 55mm; height: 44mm; color: #fff; padding: 6mm 6mm 0 8mm; font-size: 8.2pt; line-height: 1.4; }
+.cover-badge .ico { width: 21mm; height: 9mm; display: block; margin: 0 auto 2mm; }
+
+.cover-cols {
+  position: absolute; top: 113mm; left: var(--pad); right: var(--pad);
+  display: grid; grid-template-columns: 1fr 1fr; column-gap: 9mm;
+}
+.cover-cols .col-left { padding-right: 2mm; border-right: .25mm solid var(--line); padding-right: 6mm; margin-right: -3mm; }
+.cover-cols .h-section { margin-bottom: 3.5mm; }
+.cover-cols p { font-size: 8.4pt; }
+.reasons { list-style: none; display: grid; gap: 3mm; }
+.reasons li { display: flex; gap: 3mm; align-items: center; }
+.reasons .ico-circle { width: 13mm; height: 13mm; }
+.reasons b { display: block; font-size: 8.6pt; color: var(--ink); }
+.reasons span { font-size: 7.6pt; line-height: 1.3; display: block; }
+
+.cover-cta {
+  position: absolute; left: 10mm; right: 13mm; bottom: 9mm; height: 17mm; z-index: 2;
+  display: flex; align-items: center; gap: 4mm; padding: 0 6mm;
+}
+.cover-cta .ico { width: 7mm; height: 7mm; }
+.cover-cta .big { font-size: 10.4pt; font-weight: 800; line-height: 1.2; flex: 0 0 43mm; }
+.cover-cta .sep { width: .3mm; align-self: stretch; margin: 3.5mm 0; background: rgba(255,255,255,.6); }
+.cover-cta .small { font-size: 7.2pt; line-height: 1.35; flex: 1; }
+.cover-cta .arrow { width: 7mm; height: 5mm; }
+.corner-mint { position: absolute; left: -16mm; bottom: -12mm; width: 34mm; height: 44mm; border-radius: 50%; background: var(--mint); opacity: .8; z-index: 1; }
+
+/* --- 2. Вступление --- */
+.intro-photo { position: absolute; top: 0; left: 0; width: 100%; height: 91mm; }
+.intro-photo .photo { object-position: 50% 40%; }
+.intro .runhead { top: 96mm; }
+.intro-title { position: absolute; top: 105mm; left: var(--pad); right: var(--pad); }
+.intro-text { position: absolute; top: 138mm; left: var(--pad); width: 66mm; font-size: 8.8pt; }
+.intro-blob { top: 139mm; right: 3mm; width: 64mm; height: 60mm; padding: 15mm 6mm 0 10mm; }
+.intro-blob .route { width: 32mm; height: 12mm; margin-bottom: 3mm; }
+.intro-blob .big { font-size: 15pt; font-weight: 800; color: var(--green-900); line-height: 1.12; }
+
+/* --- 14. Легенда --- */
+.legend-photo { position: absolute; top: 18mm; left: var(--pad); width: 61mm; height: 140mm; }
+.legend-right { position: absolute; top: 17mm; left: 73mm; right: var(--pad); }
+.legend-right h1 { font-size: 27pt; font-weight: 800; letter-spacing: -.025em; }
+.legend-right .q { margin-top: 6mm; font-size: 11pt; font-weight: 800; color: var(--green-900); line-height: 1.2; }
+.legend-right .body { margin-top: 4mm; font-size: 8.7pt; }
+.answer { position: relative; margin: 8mm 0 6mm; padding: 4.5mm 5mm; text-align: center; font-size: 14pt; font-weight: 800; color: var(--green-900); }
+.answer .rays { right: -2mm; top: -10mm; }
+.legend-bottom { position: absolute; left: 4mm; right: var(--pad); bottom: 8mm; display: grid; grid-template-columns: 1fr 1fr; gap: 6mm; align-items: center; }
+.fact-blob { position: relative; padding: 6mm 5mm 6mm 22mm; min-height: 39mm; display: flex; flex-direction: column; justify-content: center; }
+.fact-blob .shape { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 0; }
+.fact-blob > *:not(.shape) { position: relative; z-index: 1; }
+.fact-blob .ico { position: absolute; left: 4mm; top: 50%; transform: translateY(-50%); width: 15mm; height: 15mm; }
+.fact-blob p { font-size: 8.2pt; line-height: 1.38; }
+.find-self { border-left: .7mm solid var(--coral); padding-left: 4mm; }
+.find-self .head { display: flex; align-items: center; gap: 3mm; margin-bottom: 1.5mm; }
+.find-self .ico { width: 12mm; height: 9mm; }
+.find-self p { font-size: 8.2pt; line-height: 1.38; }
+
+/* --- 28. Факты --- */
+.facts .runhead::after { flex: 0 0 48mm; }
+.facts-corner { position: absolute; top: -10mm; right: -8mm; width: 50mm; height: 50mm; background: var(--coral); opacity: .9; border-radius: 52% 48% 40% 60% / 40% 45% 55% 60%; display: flex; align-items: center; justify-content: center; padding: 8mm 6mm 0 0; }
+.facts-corner .ico { width: 30mm; height: 22mm; }
+.facts-head { position: absolute; top: 12mm; left: var(--pad); width: 102mm; }
+.facts-head .lead { margin-top: 3mm; font-size: 8.8pt; }
+.fact-row { position: absolute; left: 6mm; right: 6mm; display: flex; align-items: center; gap: 4mm; }
+.fact-row .circle { flex: none; width: 50mm; height: 47mm; }
+.fact-row .circle img { transform: scale(1.03); }
+.fact-row .ico-circle { width: 11mm; height: 11mm; }
+.fact-row .ico { width: 6.5mm; height: 6.5mm; }
+.fact-row .txt { border-left: .3mm solid var(--green-900); padding-left: 3mm; }
+.fact-row .txt p { font-size: 7.8pt; line-height: 1.38; margin-top: 2mm; }
+.fact-row--r { flex-direction: row-reverse; }
+.remember {
+  position: absolute; left: 12mm; right: 15mm; bottom: 7mm;
+  padding: 3.5mm 6mm 3.5mm 12mm; font-size: 7.8pt; line-height: 1.4;
+}
+.remember .bang { position: absolute; left: -2mm; top: 50%; transform: translateY(-50%); font-size: 26pt; font-weight: 800; color: var(--coral); }
+.remember .rays { left: -8mm; top: -9mm; }
+
+/* --- 29. Шкала времени --- */
+.tl-head { position: absolute; top: 15mm; left: var(--pad); right: var(--pad); }
+.tl-head .lead { margin-top: 3mm; }
+.timeline { position: absolute; top: 44mm; left: var(--pad); right: var(--pad); }
+.timeline::before { content: ""; position: absolute; left: 5mm; top: 5mm; bottom: 14mm; width: 1mm; background: var(--coral); border-radius: 1mm; }
+.tl-item { position: relative; display: grid; grid-template-columns: 11mm 22mm 1fr; align-items: start; column-gap: 2mm; margin-bottom: 9mm; }
+.tl-item .dot { margin-top: 2mm; justify-self: center; width: 4.4mm; height: 4.4mm; border-radius: 50%; background: var(--coral); position: relative; z-index: 1; }
+.tl-item .year { background: var(--coral-50); color: var(--coral); font-weight: 800; font-size: 14pt; border-radius: 3.5mm; text-align: center; padding: 1mm 0; }
+.tl-item .desc { border-left: .3mm solid var(--coral); padding-left: 4mm; }
+.tl-item .desc h3 { font-size: 11pt; font-weight: 800; margin-bottom: .8mm; }
+.tl-item .desc p { font-size: 8.4pt; line-height: 1.38; }
+.tl-photo { position: absolute; left: 3.5mm; right: 3.5mm; top: 135mm; height: 62mm; }
+.tl-photo .caption { margin-top: 2mm; padding-left: 2mm; }
+
+/* --- 30. Квест --- */
+.quest-head { position: absolute; top: 16mm; left: var(--pad); right: 30mm; }
+.quest-head .lead { margin-top: 4mm; font-size: 9.2pt; color: var(--ink); }
+.quest-head .rays { left: 82mm; top: -3mm; }
+.quest-route { position: absolute; top: 28mm; right: 7mm; width: 28mm; height: 24mm; }
+.quest-photo { position: absolute; top: 57mm; left: 4mm; right: 4mm; height: 83mm; }
+.quest-hint { position: absolute; top: 147mm; left: var(--pad); width: 48mm; }
+.quest-hint p { font-size: 8.1pt; line-height: 1.38; margin-top: 2mm; }
+.quest-hint .map { width: 26mm; height: 18mm; margin-top: 5mm; stroke-width: 1.3; }
+.checklist { position: absolute; top: 146mm; left: 61mm; right: 5mm; height: 55mm; background: var(--mint); border-radius: 6mm; padding: 5mm 6mm; list-style: none; display: flex; flex-direction: column; justify-content: space-around; }
+.checklist label { display: flex; align-items: center; gap: 4mm; font-size: 11.6pt; font-weight: 700; color: var(--green-900); cursor: pointer; }
+.checklist input { appearance: none; -webkit-appearance: none; flex: none; width: 7.5mm; height: 7.5mm; border: .55mm solid var(--green-900); border-radius: 2mm; background: transparent; cursor: pointer; position: relative; }
+.checklist input:checked { background: var(--green-900); }
+.checklist input:checked::after { content: ""; position: absolute; left: 2.2mm; top: .7mm; width: 1.8mm; height: 3.8mm; border: solid #fff; border-width: 0 .6mm .6mm 0; transform: rotate(45deg); }
