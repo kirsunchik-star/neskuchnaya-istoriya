@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Выборг. Замок на краю залива — Нескучная история городов</title>
+<meta name="claude:search" content="Интерактивная страница-гайд по истории города Выборг для подростков в серии «Нескучная история городов». Читатель листает пять частей истории, переворачивает карточки «Факт или легенда», листает временную шкалу, отмечает места в квесте и проходит викторину. Светлый журнальный стиль: тёмно-зелёные заголовки, коралловые и лавандовые облачка, крупные фото.">
+<meta name="description" content="Нескучная история Выборга для подростков: средневековый замок и башня Святого Олафа, Выборгский гром, город трёх стран, лось-герой и парк Монрепо.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="../index.html"><span class="brand-mark">НИ</span><span>Нескучная история<small>городов</small></span></a>
+    <nav class="topnav" aria-label="Разделы">
+      <a href="../index.html">Все города</a>
+      <a href="#part-5">Квест и викторина</a>
+      <a href="#sources-section">Источники</a>
+    </nav>
+  </div>
+  <div class="progress" aria-hidden="true"></div>
+</header>
+
+<section class="city-hero">
+  <div class="photo"><img id="hero-img" src="" alt=""></div>
+  <div class="series-flag">Нескучная<br>история<br>городов<hr><span id="city-issue"></span></div>
+  <svg class="wave" viewBox="0 0 100 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0 12C18 4 30 16 50 12S82 2 100 6V20H0Z" fill="#fbfaf6"/></svg>
+</section>
+
+<div class="wrap">
+  <div class="city-title">
+    <div>
+      <h1 id="city-name"></h1>
+      <div class="sub" id="city-tagline"></div>
+      <span class="dash"></span>
+    </div>
+    <div class="badge-blob" id="city-badge"></div>
+  </div>
+
+  <div class="city-intro">
+    <div><h2>Ты точно знаешь Выборг?</h2><div id="city-intro"></div></div>
+    <div><h2>Три причины приехать в Выборг</h2><ul class="reasons" id="city-reasons"></ul></div>
+  </div>
+
+  <a class="cta-bar" href="#part-1">
+    <svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 44S10 30 10 20a14 14 0 0 1 28 0c0 10-14 24-14 24zM24 25a5 5 0 1 0 0-10 5 5 0 0 0 0 10z"/></svg>
+    <span class="big">Начнём путешествие во времени?</span>
+    <span class="sep"></span>
+    <span class="small">Дальше — история, факты, легенды и места, которые стоит увидеть своими глазами. Раскрывай секреты — счётчик сверху покажет, сколько ты уже нашёл.</span>
+    <svg class="ico arrow" viewBox="0 0 48 48" aria-hidden="true"><path d="M4 24h38M32 14l10 10-10 10"/></svg>
+  </a>
+</div>
+
+<nav class="chapters-nav" aria-label="Части истории">
+  <div class="wrap">
+    <div id="chapters-nav-list" style="display:flex;gap:8px"></div>
+    <div class="secrets-counter" title="Сколько секретов ты уже раскрыл">🔍 <span class="lbl">Секретов:</span> <span id="secrets-count">0</span></div>
+  </div>
+</nav>
+
+<main id="chapters"></main>
+
+<section class="wrap finale">
+  <span class="eyebrow">История продолжается</span>
+  <h2>Теперь ты знаешь секреты Выборга</h2>
+  <p>Но в каждом городе их гораздо больше, чем помещается на одной странице. Возьми эту страницу на прогулку, пройди квест — и найди свой собственный секрет.</p>
+  <div style="margin-top:28px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
+    <a class="btn" href="../index.html">Выбрать другой город</a>
+    <a class="btn btn--ghost" href="#" id="reset-progress">Начать заново</a>
+  </div>
+</section>
+
+<section class="wrap" id="sources-section" style="padding-top:30px">
+  <h2 style="font-size:28px;margin-bottom:18px">Источники</h2>
+  <ul class="sources" id="sources"></ul>
+  <h3 style="font-size:20px;margin:26px 0 12px">Фотографии</h3>
+  <ul class="sources" id="photo-credits"></ul>
+</section>
+
+<footer class="footer">
+  <div class="wrap">
+    <span>Нескучная история городов · Город № 005 · Выборг</span>
+    <a href="../index.html">← Все города</a>
+  </div>
+</footer>
+
+<script src="../data/vyborg.js"></script>
+<script src="../assets/js/site.js"></script>
+</body>
+</html>
