@@ -215,13 +215,13 @@ window.CITY = {
           img: "../assets/img/gatchina/p28_submarine.jpg", imgAlt: "Подводная лодка (иллюстрация, будет заменена)", imgShape: "round",
           hook: "Подводная лодка, у которой вместо мотора… педали.",
           text: [
-            "Зачем она понадобилась? Шла русско-турецкая война 1877–1878 годов, и турецкий флот на Чёрном море был сильнее. Изобретатель Степан Джевецкий придумал подобраться к врагу под водой и прикрепить мину ко дну корабля.",
-            "Первую маленькую лодку он построил на свои деньги в Одессе. Её двигали ноги экипажа: моряки крутили педали, а педали вращали винт.",
-            "Около 1880 года улучшенную лодку испытали на Серебряном озере в Гатчине перед будущим императором Александром III и его семьёй. После этого флот заказал 50 таких лодок. Это одна из первых в мире подводных лодок, построенных целой серией."
+            "Зачем она понадобилась? Идея пришла изобретателю Степану Джевецкому во время русско-турецкой войны 1877–1878 годов: к вражескому кораблю можно подобраться незаметно — под водой.",
+            "Его лодку двигали ноги экипажа: моряки крутили педали, а педали вращали винт.",
+            "В 1881 году лодку испытали на Серебряном озере в Гатчине в присутствии Александра III и императрицы Марии Фёдоровны. По указу императора построили 50 небольших подводных лодок — для защиты морских крепостей."
           ],
           fact: "Это была не первая подлодка в России: ещё при Петре I крестьянин Ефим Никонов строил «потаённое судно».",
           legend: { q: "Джевецкий вынырнул с орхидеями для императрицы?", verdict: "unknown", a: "Это эффектный и известный рассказ, но его детали ещё требуют документального подтверждения." },
-          findSelf: "Встань на берегу Серебряного озера и представь: где-то здесь под водой шла лодка на педалях."
+          findSelf: "На Кирасирском бульваре у Серебряного озера стоит полноразмерный макет лодки Джевецкого. Его поставили в 2006 году, к 125-летию испытаний."
         },
         {
           type: "story", title: "Почему Александр III выбрал Гатчину?",
@@ -426,16 +426,14 @@ window.CITY = {
   sources: [
     { title: "ГМЗ «Гатчина» — официальный сайт музея", url: "https://gatchinapalace.ru/" },
     { title: "Энциклопедия «Санкт-Петербург»: Гатчина", url: "https://encspb.ru/object/2804004758?lc=en" },
-    { title: "ЮНЕСКО: исторический центр Санкт-Петербурга и связанные комплексы памятников", url: "https://whc.unesco.org/en/list/540" },
-    { title: "Статья «Гатчина» (Википедия)", url: "https://dic.academic.ru/dic.nsf/ruwiki/12613" },
-    { title: "Gatchina Palace (Wikipedia)", url: "https://en.wikipedia.org/wiki/Gatchina_Palace" },
-    { title: "Priory Palace (Wikipedia)", url: "https://en.wikipedia.org/wiki/Priory_Palace" },
+    { title: "Культура.РФ: Приоратский дворец", url: "https://www.culture.ru/institutes/21454/prioratskii-dvorec" },
+    { title: "Культура.РФ: Николай Львов", url: "https://www.culture.ru/persons/9835/nikolai-lvov" },
+    { title: "Н. Синдаловский. Легенды петербургских садов и парков: Гатчинские парки", url: "https://history.wikireading.ru/404677" },
     { title: "Городские подземелья: Гатчинский дворец", url: "https://saint-petersburg.ru/m/spb/old/314564/" },
     { title: "Испытание субмарины с цветами в Гатчине", url: "https://peterburg.center/story/ispytanie-submariny-s-cvetami-v-gatchine-pamyatnik-maket-podvodnoy-lodke-dzheveckogo.html" },
-    { title: "Н. Синдаловский. Легенды петербургских садов и парков: Гатчинские парки", url: "https://history.wikireading.ru/404677" },
-    { title: "Петербурго-Варшавская железная дорога", url: "https://dic.academic.ru/dic.nsf/ruwiki/1590732" },
-    { title: "Stefan Drzewiecki, Submarine Tsar (Hakai Magazine)", url: "https://hakaimagazine.com/?p=17094" },
-    { title: "Lydia Zvereva (Wikipedia)", url: "https://en.wikipedia.org/wiki/Lydia_Zvereva" },
-    { title: "Pyotr Nesterov (Wikipedia)", url: "https://en.wikipedia.org/wiki/Pyotr_Nesterov" }
+    { title: "Памятник-макет первой русской субмарины (Тонкости туризма)", url: "https://tonkosti.ru/%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B8%D0%BA-%D0%BC%D0%B0%D0%BA%D0%B5%D1%82_%D0%BF%D0%B5%D1%80%D0%B2%D0%BE%D0%B9_%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B9_%D1%81%D1%83%D0%B1%D0%BC%D0%B0%D1%80%D0%B8%D0%BD%D1%8B" },
+    { title: "АиФ: Бесстрашная Лидия. Судьба первой русской женщины-пилота", url: "https://aif.ru/society/history/besstrashnaya-lidiya-kak-slozhilas-sudba-pervoy-russkoy-zhenshchiny-pilota" },
+    { title: "Фонтанка: у Ленинградской области появилась столица", url: "https://www.fontanka.ru/2021/04/06/69851216/" },
+    { title: "Интерфакс: в Гатчине воссоздадут лифт Николая I", url: "https://www.interfax.ru/russia/592833" }
   ]
 };
