@@ -34,6 +34,8 @@ pe = inline((ROOT / "peterhof/index.html").read_text(encoding="utf-8"), ROOT / "
 (OUT / "peterhof.html").write_text(pe, encoding="utf-8")  # фото Петергофа грузятся с Wikimedia Commons
 vy = inline((ROOT / "vyborg/index.html").read_text(encoding="utf-8"), ROOT / "vyborg", {"../index.html": "index.html"})
 (OUT / "vyborg.html").write_text(vy, encoding="utf-8")  # фото Выборга грузятся с Wikimedia Commons
-h = inline((ROOT / "index.html").read_text(encoding="utf-8"), ROOT, {"gatchina/index.html": "gatchina.html", "pushkin/index.html": "pushkin.html", "kronstadt/index.html": "kronstadt.html", "peterhof/index.html": "peterhof.html", "vyborg/index.html": "vyborg.html"})
+no = inline((ROOT / "novgorod/index.html").read_text(encoding="utf-8"), ROOT / "novgorod", {"../index.html": "index.html"})
+(OUT / "novgorod.html").write_text(no, encoding="utf-8")  # фото Новгорода грузятся с Wikimedia Commons
+h = inline((ROOT / "index.html").read_text(encoding="utf-8"), ROOT, {"gatchina/index.html": "gatchina.html", "pushkin/index.html": "pushkin.html", "kronstadt/index.html": "kronstadt.html", "peterhof/index.html": "peterhof.html", "vyborg/index.html": "vyborg.html", "novgorod/index.html": "novgorod.html"})
 (OUT / "index.html").write_text(h, encoding="utf-8")
 print("готово:", OUT)
