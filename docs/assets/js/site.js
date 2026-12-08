@@ -114,6 +114,17 @@
       return `<article class="block" id="${id}">${top}<div class="legend-grid">${cards}</div>${extras(b, id)}</article>`;
     },
 
+    gallery(b, id) {
+      const pic = (it) => {
+        const fallback = ico(it.icon || "trees", "ico");
+        if (!it.img) return `<span class="ph noimg">${fallback}</span>`;
+        return `<span class="ph"><img src="${esc(it.img)}" alt="${esc(it.title)}" loading="lazy" onerror="this.parentNode.classList.add('noimg');this.style.display='none'">${fallback}</span>`;
+      };
+      return `<article class="block" id="${id}">${head(b)}${b.note ? `<p class="note">${esc(b.note)}</p>` : ""}
+        <div class="facts-grid park-grid">${b.items.map((it, k) => `<button type="button" class="fact-card park-card" data-secret="${id}-g${k}">
+          ${pic(it)}<h4>${esc(it.title)}</h4>${it.teaser ? `<span class="teaser">${esc(it.teaser)}</span>` : ""}<p>${esc(it.text)}</p><span class="tap">Раскрыть секрет →</span></button>`).join("")}</div>${extras(b, id)}</article>`;
+    },
+
     people(b, id) {
       return `<article class="block" id="${id}">${head(b)}<div class="people">${b.items.map((p) => `
         <div class="person"><div class="avatar">${esc(p.name.split(" ").map((w) => w[0]).join(""))}</div>

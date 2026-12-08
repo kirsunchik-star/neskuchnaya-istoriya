@@ -234,6 +234,12 @@ b,strong{color:var(--green-900);font-weight:800}
 .fact-card.open p{display:block;animation:pop .3s}
 .fact-card.open .tap{display:none}
 .fact-card.open .n{color:#fff}
+.park-grid{grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
+.park-card .ph{display:block;margin:-20px -20px 4px;height:170px;overflow:hidden;border-radius:var(--r-md) var(--r-md) 0 0;background:var(--lilac);position:relative}
+.park-card .ph img{width:100%;height:100%;object-fit:cover}
+.park-card .ph .ico{display:none;width:56px;height:56px;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);stroke:var(--green-900)}
+.park-card .ph.noimg .ico{display:block}
+.park-card .teaser{font-size:14.5px;line-height:1.4;color:var(--ink-soft)}
 
 /* шкала */
 .timeline{position:relative;margin-top:26px}
@@ -863,6 +869,17 @@ window.CITY = {
         ? `<div class="block--split" style="display:grid">${media(b)}<div>${head(b)}<p class="note">${esc(b.note)}</p></div></div>`
         : `${head(b)}<p class="note">${esc(b.note)}</p>`;
       return `<article class="block" id="${id}">${top}<div class="legend-grid">${cards}</div>${extras(b, id)}</article>`;
+    },
+
+    gallery(b, id) {
+      const pic = (it) => {
+        const fallback = ico(it.icon || "trees", "ico");
+        if (!it.img) return `<span class="ph noimg">${fallback}</span>`;
+        return `<span class="ph"><img src="${esc(it.img)}" alt="${esc(it.title)}" loading="lazy" onerror="this.parentNode.classList.add('noimg');this.style.display='none'">${fallback}</span>`;
+      };
+      return `<article class="block" id="${id}">${head(b)}${b.note ? `<p class="note">${esc(b.note)}</p>` : ""}
+        <div class="facts-grid park-grid">${b.items.map((it, k) => `<button type="button" class="fact-card park-card" data-secret="${id}-g${k}">
+          ${pic(it)}<h4>${esc(it.title)}</h4>${it.teaser ? `<span class="teaser">${esc(it.teaser)}</span>` : ""}<p>${esc(it.text)}</p><span class="tap">Раскрыть секрет →</span></button>`).join("")}</div>${extras(b, id)}</article>`;
     },
 
     people(b, id) {
