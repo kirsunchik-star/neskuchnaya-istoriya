@@ -974,7 +974,10 @@ window.CITY = {
     // таблички
     $$(".block").forEach((blk) => {
       const signs = $$(".sign", blk); if (!signs.length) return;
-      const data = C.chapters.flatMap((c) => c.blocks).find((b) => b.type === "names").items;
+      const m = /^(.*)-b(\d+)$/.exec(blk.id || "");
+      const own = m && (C.chapters.find((c) => c.id === m[1]) || {}).blocks;
+      const ownBlock = own && own[+m[2]];
+      const data = (ownBlock && ownBlock.type === "names" ? ownBlock : C.chapters.flatMap((c) => c.blocks).find((b) => b.type === "names")).items;
       signs.forEach((s) => s.addEventListener("click", () => {
         signs.forEach((x) => x.classList.toggle("on", x === s));
         const n = data[+s.dataset.k];
