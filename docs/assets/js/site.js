@@ -127,7 +127,9 @@
 
     people(b, id) {
       return `<article class="block" id="${id}">${head(b)}<div class="people">${b.items.map((p) => `
-        <div class="person"><div class="avatar">${esc(p.name.split(" ").map((w) => w[0]).join(""))}</div>
+        <div class="person">${p.img
+          ? `<div class="avatar avatar--img"><img src="${esc(p.img)}" alt="${esc(p.name)}" loading="lazy" onerror="this.parentNode.style.display='none'"></div>`
+          : b.initials === false ? "" : `<div class="avatar">${esc(p.name.split(" ").map((w) => w[0]).join(""))}</div>`}
         <div><h4>${esc(p.name)}</h4><div class="yrs">${esc(p.years)}</div><p>${esc(p.text)}</p></div></div>`).join("")}</div>${extras(b, id)}</article>`;
     },
 

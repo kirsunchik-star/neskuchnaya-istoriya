@@ -209,6 +209,10 @@ b,strong{color:var(--green-900);font-weight:800}
 .people{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;margin-top:20px}
 .person{display:flex;gap:18px;background:var(--paper);border-radius:var(--r-md);padding:22px;border:1.5px solid var(--line)}
 .person .avatar{flex:none;width:72px;height:72px;border-radius:50%;background:var(--lilac);display:grid;place-items:center;font-weight:800;font-size:24px;color:var(--green-900)}
+.person .avatar--img{overflow:hidden;background:var(--lilac)}
+.person .avatar--img img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.block .media.contain{background:var(--paper)}
+.block .media.contain img{object-fit:contain;padding:18px}
 .person h4{font-size:20px;color:var(--green-900)}
 .person .yrs{font-size:13px;color:var(--coral);font-weight:800;margin-bottom:6px}
 .person p{font-size:15.5px;line-height:1.5}
