@@ -30,6 +30,8 @@ pu = inline((ROOT / "pushkin/index.html").read_text(encoding="utf-8"), ROOT / "p
 (OUT / "pushkin.html").write_text(pu, encoding="utf-8")  # фото Пушкина грузятся с Wikimedia Commons
 kr = inline((ROOT / "kronstadt/index.html").read_text(encoding="utf-8"), ROOT / "kronstadt", {"../index.html": "index.html"})
 (OUT / "kronstadt.html").write_text(kr, encoding="utf-8")  # фото Кронштадта грузятся с Wikimedia Commons
-h = inline((ROOT / "index.html").read_text(encoding="utf-8"), ROOT, {"gatchina/index.html": "gatchina.html", "pushkin/index.html": "pushkin.html", "kronstadt/index.html": "kronstadt.html"})
+pe = inline((ROOT / "peterhof/index.html").read_text(encoding="utf-8"), ROOT / "peterhof", {"../index.html": "index.html"})
+(OUT / "peterhof.html").write_text(pe, encoding="utf-8")  # фото Петергофа грузятся с Wikimedia Commons
+h = inline((ROOT / "index.html").read_text(encoding="utf-8"), ROOT, {"gatchina/index.html": "gatchina.html", "pushkin/index.html": "pushkin.html", "kronstadt/index.html": "kronstadt.html", "peterhof/index.html": "peterhof.html"})
 (OUT / "index.html").write_text(h, encoding="utf-8")
 print("готово:", OUT)
