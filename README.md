@@ -6,13 +6,14 @@
 
 | Папка | Что внутри |
 |---|---|
-| `docs/` | Сайт. Его публикует GitHub Pages. Главная — `docs/index.html`, Гатчина — `docs/gatchina/`, Пушкин — `docs/pushkin/`, Кронштадт — `docs/kronstadt/`, Петергоф — `docs/peterhof/`, Выборг — `docs/vyborg/` |
-| `docs/data/gatchina.js`, `docs/data/pushkin.js`, `docs/data/kronstadt.js`, `docs/data/peterhof.js`, `docs/data/vyborg.js` | Весь текст страниц городов: главы, факты, легенды, шкала, квест, викторина |
+| `docs/` | Сайт. Его публикует GitHub Pages. Главная — `docs/index.html`, Гатчина — `docs/gatchina/`, Пушкин — `docs/pushkin/`, Кронштадт — `docs/kronstadt/`, Петергоф — `docs/peterhof/`, Выборг — `docs/vyborg/`, Великий Новгород — `docs/novgorod/` |
+| `docs/data/gatchina.js`, `docs/data/pushkin.js`, `docs/data/kronstadt.js`, `docs/data/peterhof.js`, `docs/data/vyborg.js`, `docs/data/novgorod.js` | Весь текст страниц городов: главы, факты, легенды, шкала, квест, викторина |
 | `docs/standalone/` | Те же страницы одним файлом (собирает `docs/tools/build_standalone.py`) |
 | `GATCHINA_GUIDE/` | Материалы проекта № 001: концепция, редакционные правила, исследование и источники, макеты, вёрстка А5 |
 | `PUSHKIN_GUIDE/` | Материалы проекта № 002 (Пушкин): проверенные факты, легенды, хронология, источники, права на фото |
 | `KRONSTADT_GUIDE/` | Материалы проекта № 003 (Кронштадт): проверенные факты, легенды, хронология, источники, права на фото |
 | `PETERHOF_GUIDE/` | Материалы проекта № 004 (Петергоф): проверенные факты, легенды, хронология, источники, права на фото |
 | `VYBORG_GUIDE/` | Материалы проекта № 005 (Выборг): проверенные факты, легенды, хронология, источники, права на фото |
+| `NOVGOROD_GUIDE/` | Материалы проекта № 006 (Великий Новгород): проверенные факты, легенды, хронология, источники, права на фото |
 
 Подробнее о том, как добавить факт или новый город, — в `docs/README.md`.
