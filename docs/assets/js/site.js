@@ -28,6 +28,11 @@
     bolt: '<path d="M27 4 10 27h12l-3 17 18-24H25z"/>',
     sign: '<path d="M8 10h32v16H8zM24 26v16M16 42h16M13 18h22"/>',
     obelisk: '<path d="M20 42 22 8l2-4 2 4 2 34M14 42h20M16 38h16"/>',
+    train: '<path d="M14 6h20a6 6 0 0 1 6 6v18a6 6 0 0 1-6 6H14a6 6 0 0 1-6-6V12a6 6 0 0 1 6-6zM8 22h32M16 30h1M31 30h1M16 36l-6 8M32 36l6 8M18 14h12"/>',
+    book: '<path d="M24 12c-5-4-12-4-18-2v28c6-2 13-2 18 2 5-4 12-4 18-2V10c-6-2-13-2-18 2zM24 12v28"/>',
+    gem: '<path d="M14 8h20l8 10-18 24L6 18zM6 18h36M18 8l-4 10 10 24 10-24-4-10"/>',
+    dog: '<path d="M10 12l4 10v14h4v-8h12v8h4V22l6-4-4-6h-6l-4 6H18l-2-8zM38 15h.5"/>',
+    drop: '<path d="M24 6S12 20 12 29a12 12 0 0 0 24 0C36 20 24 6 24 6zM18 30a6 6 0 0 0 6 6"/>',
     trees: '<path d="M12 40V30M24 40V28M36 40V30M12 30H6l6-10H8l4-8 4 8h-4l6 10zM24 28h-7l7-12h-4l4-9 4 9h-4l7 12zM4 40h40"/>'
   };
   const ico = (name, cls = "ico", vb = "0 0 48 48") =>
@@ -142,7 +147,7 @@
           <div class="hint"><b>Подсказка</b>${esc(Q.hint)}</div></div>
           <div><ul class="checklist">${Q.tasks.map((t, k) => `<li><label><input type="checkbox" data-k="${k}"><span><span class="t">${esc(t.title)}</span><span class="tip">${esc(t.tip)}</span></span></label></li>`).join("")}</ul>
           <div class="quest-progress"><span class="lbl">0 / ${Q.tasks.length}</span><div class="bar"><i></i></div></div>
-          <div class="quest-done">Квест пройден! Теперь ты настоящий исследователь Гатчины.</div></div></div></article>`;
+          <div class="quest-done">${esc(C.questDone || "Квест пройден! Теперь ты настоящий исследователь города.")}</div></div></div></article>`;
     },
 
     quiz(b, id) {
@@ -176,6 +181,8 @@
         ${blocks}</section>`;
     }).join("");
 
+    const pc = $("#photo-credits");
+    if (pc && C.photoCredits) pc.innerHTML = C.photoCredits.map((p) => `<li>${esc(p.what)} — ${esc(p.author)}, <a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.license)}</a> (Wikimedia Commons)</li>`).join("");
     $("#sources").innerHTML = C.sources.map((s) => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a></li>`).join("");
     secretsTotal = $$("[data-secret]").length;
     updateCounter();

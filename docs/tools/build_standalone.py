@@ -26,6 +26,8 @@ def inline(html, base, link_map):
 
 g = inline((ROOT / "gatchina/index.html").read_text(encoding="utf-8"), ROOT / "gatchina", {"../index.html": "index.html"})
 (OUT / "gatchina.html").write_text(g, encoding="utf-8")
-h = inline((ROOT / "index.html").read_text(encoding="utf-8"), ROOT, {"gatchina/index.html": "gatchina.html"})
+pu = inline((ROOT / "pushkin/index.html").read_text(encoding="utf-8"), ROOT / "pushkin", {"../index.html": "index.html"})
+(OUT / "pushkin.html").write_text(pu, encoding="utf-8")  # фото Пушкина грузятся с Wikimedia Commons
+h = inline((ROOT / "index.html").read_text(encoding="utf-8"), ROOT, {"gatchina/index.html": "gatchina.html", "pushkin/index.html": "pushkin.html"})
 (OUT / "index.html").write_text(h, encoding="utf-8")
 print("готово:", OUT)
