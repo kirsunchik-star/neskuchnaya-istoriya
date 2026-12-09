@@ -111,12 +111,34 @@
       const top = b.img
         ? `<div class="block--split" style="display:grid">${media(b)}<div>${head(b)}<p class="note">${esc(b.note)}</p></div></div>`
         : `${head(b)}<p class="note">${esc(b.note)}</p>`;
-      return `<article class="block" id="${id}">${top}<div class="legend-grid">${cards}</div>${extras(b, id)}</article>`;
+      return `<article class="block" id="${id}">${top}<div class="legend-grid${b.compact ? " legend-grid--compact" : ""}">${cards}</div>${extras(b, id)}</article>`;
+    },
+
+    flips(b, id) {
+      const cards = b.items.map((it, k) => `<div class="flip flip--card" data-secret="${id}-f${k}" tabindex="0" role="button" aria-label="${esc(it.title)}. Нажми, чтобы узнать больше">
+          <div class="flip-inner">
+            <div class="flip-face flip-front"><div><div class="q">${esc(it.title)}</div>${it.years ? `<div class="yrs">${esc(it.years)}</div>` : ""}</div><div class="hint">Нажми, чтобы перевернуть</div></div>
+            <div class="flip-face flip-back"><p>${esc(it.text)}</p></div>
+          </div></div>`).join("");
+      return `<article class="block" id="${id}">${head(b)}${b.note ? `<p class="note">${esc(b.note)}</p>` : ""}<div class="legend-grid">${cards}</div>${extras(b, id)}</article>`;
+    },
+
+    gallery(b, id) {
+      const pic = (it) => {
+        const fallback = ico(it.icon || "trees", "ico");
+        if (!it.img) return `<span class="ph noimg">${fallback}</span>`;
+        return `<span class="ph"><img src="${esc(it.img)}" alt="${esc(it.title)}" loading="lazy" onerror="this.parentNode.classList.add('noimg');this.style.display='none'">${fallback}</span>`;
+      };
+      return `<article class="block" id="${id}">${head(b)}${b.note ? `<p class="note">${esc(b.note)}</p>` : ""}
+        <div class="facts-grid park-grid">${b.items.map((it, k) => `<button type="button" class="fact-card park-card" data-secret="${id}-g${k}">
+          ${pic(it)}<h4>${esc(it.title)}</h4>${it.teaser ? `<span class="teaser">${esc(it.teaser)}</span>` : ""}<p>${esc(it.text)}</p><span class="tap">Раскрыть секрет →</span></button>`).join("")}</div>${extras(b, id)}</article>`;
     },
 
     people(b, id) {
       return `<article class="block" id="${id}">${head(b)}<div class="people">${b.items.map((p) => `
-        <div class="person"><div class="avatar">${esc(p.name.split(" ").map((w) => w[0]).join(""))}</div>
+        <div class="person">${p.img
+          ? `<div class="avatar avatar--img"><img src="${esc(p.img)}" alt="${esc(p.name)}" loading="lazy" onerror="this.parentNode.style.display='none'"></div>`
+          : b.initials === false ? "" : `<div class="avatar">${esc(p.name.split(" ").map((w) => w[0]).join(""))}</div>`}
         <div><h4>${esc(p.name)}</h4><div class="yrs">${esc(p.years)}</div><p>${esc(p.text)}</p></div></div>`).join("")}</div>${extras(b, id)}</article>`;
     },
 
@@ -218,7 +240,10 @@
     // таблички
     $$(".block").forEach((blk) => {
       const signs = $$(".sign", blk); if (!signs.length) return;
-      const data = C.chapters.flatMap((c) => c.blocks).find((b) => b.type === "names").items;
+      const m = /^(.*)-b(\d+)$/.exec(blk.id || "");
+      const own = m && (C.chapters.find((c) => c.id === m[1]) || {}).blocks;
+      const ownBlock = own && own[+m[2]];
+      const data = (ownBlock && ownBlock.type === "names" ? ownBlock : C.chapters.flatMap((c) => c.blocks).find((b) => b.type === "names")).items;
       signs.forEach((s) => s.addEventListener("click", () => {
         signs.forEach((x) => x.classList.toggle("on", x === s));
         const n = data[+s.dataset.k];

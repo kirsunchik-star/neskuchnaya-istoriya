@@ -204,11 +204,19 @@ b,strong{color:var(--green-900);font-weight:800}
 .flip-front .qmark{font-size:44px;font-weight:800;color:var(--coral);line-height:1}
 .flip-back{background:var(--paper);border:2px solid var(--lilac);transform:rotateY(180deg);font-size:15px;line-height:1.45}
 .flip-back .tag{align-self:flex-start}
+.flip--card .flip-front .q{font-size:22px}
+.flip--card .flip-front .yrs{font-size:15px;font-weight:800;color:var(--coral);margin-top:6px}
+.flip--card .flip-back{justify-content:center}
+.legend-grid--compact .flip{height:180px}
 
 /* люди */
 .people{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;margin-top:20px}
 .person{display:flex;gap:18px;background:var(--paper);border-radius:var(--r-md);padding:22px;border:1.5px solid var(--line)}
 .person .avatar{flex:none;width:72px;height:72px;border-radius:50%;background:var(--lilac);display:grid;place-items:center;font-weight:800;font-size:24px;color:var(--green-900)}
+.person .avatar--img{overflow:hidden;background:var(--lilac)}
+.person .avatar--img img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.block .media.contain{background:var(--paper)}
+.block .media.contain img{object-fit:contain;padding:18px}
 .person h4{font-size:20px;color:var(--green-900)}
 .person .yrs{font-size:13px;color:var(--coral);font-weight:800;margin-bottom:6px}
 .person p{font-size:15.5px;line-height:1.5}
@@ -234,6 +242,12 @@ b,strong{color:var(--green-900);font-weight:800}
 .fact-card.open p{display:block;animation:pop .3s}
 .fact-card.open .tap{display:none}
 .fact-card.open .n{color:#fff}
+.park-grid{grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
+.park-card .ph{display:block;margin:-20px -20px 4px;height:170px;overflow:hidden;border-radius:var(--r-md) var(--r-md) 0 0;background:var(--lilac);position:relative}
+.park-card .ph img{width:100%;height:100%;object-fit:cover}
+.park-card .ph .ico{display:none;width:56px;height:56px;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);stroke:var(--green-900)}
+.park-card .ph.noimg .ico{display:block}
+.park-card .teaser{font-size:14.5px;line-height:1.4;color:var(--ink-soft)}
 
 /* шкала */
 .timeline{position:relative;margin-top:26px}
@@ -397,14 +411,14 @@ b,strong{color:var(--green-900);font-weight:800}
 
 <footer class="footer">
   <div class="wrap">
-    <span>Нескучная история городов · Город № 004 · Петергоф</span>
+    <span>Нескучная история городов · Город № 4 · Петергоф</span>
     <a href="index.html">← Все города</a>
   </div>
 </footer>
 
 <script>
 /* =========================================================
-   Нескучная история городов · Город № 004 · Петергоф
+   Нескучная история городов · Город № 4 · Петергоф
    ---------------------------------------------------------
    Весь текст страницы города живёт в этом файле.
    Чтобы добавить факт, легенду, событие или вопрос —
@@ -432,7 +446,7 @@ b,strong{color:var(--green-900);font-weight:800}
 
 window.CITY = {
   slug: "peterhof",
-  number: "004",
+  number: "4",
   name: "Петергоф",
   tagline: "Столица фонтанов",
   subtitle: "Нескучная история Петрова двора",
@@ -844,12 +858,34 @@ window.CITY = {
       const top = b.img
         ? `<div class="block--split" style="display:grid">${media(b)}<div>${head(b)}<p class="note">${esc(b.note)}</p></div></div>`
         : `${head(b)}<p class="note">${esc(b.note)}</p>`;
-      return `<article class="block" id="${id}">${top}<div class="legend-grid">${cards}</div>${extras(b, id)}</article>`;
+      return `<article class="block" id="${id}">${top}<div class="legend-grid${b.compact ? " legend-grid--compact" : ""}">${cards}</div>${extras(b, id)}</article>`;
+    },
+
+    flips(b, id) {
+      const cards = b.items.map((it, k) => `<div class="flip flip--card" data-secret="${id}-f${k}" tabindex="0" role="button" aria-label="${esc(it.title)}. Нажми, чтобы узнать больше">
+          <div class="flip-inner">
+            <div class="flip-face flip-front"><div><div class="q">${esc(it.title)}</div>${it.years ? `<div class="yrs">${esc(it.years)}</div>` : ""}</div><div class="hint">Нажми, чтобы перевернуть</div></div>
+            <div class="flip-face flip-back"><p>${esc(it.text)}</p></div>
+          </div></div>`).join("");
+      return `<article class="block" id="${id}">${head(b)}${b.note ? `<p class="note">${esc(b.note)}</p>` : ""}<div class="legend-grid">${cards}</div>${extras(b, id)}</article>`;
+    },
+
+    gallery(b, id) {
+      const pic = (it) => {
+        const fallback = ico(it.icon || "trees", "ico");
+        if (!it.img) return `<span class="ph noimg">${fallback}</span>`;
+        return `<span class="ph"><img src="${esc(it.img)}" alt="${esc(it.title)}" loading="lazy" onerror="this.parentNode.classList.add('noimg');this.style.display='none'">${fallback}</span>`;
+      };
+      return `<article class="block" id="${id}">${head(b)}${b.note ? `<p class="note">${esc(b.note)}</p>` : ""}
+        <div class="facts-grid park-grid">${b.items.map((it, k) => `<button type="button" class="fact-card park-card" data-secret="${id}-g${k}">
+          ${pic(it)}<h4>${esc(it.title)}</h4>${it.teaser ? `<span class="teaser">${esc(it.teaser)}</span>` : ""}<p>${esc(it.text)}</p><span class="tap">Раскрыть секрет →</span></button>`).join("")}</div>${extras(b, id)}</article>`;
     },
 
     people(b, id) {
       return `<article class="block" id="${id}">${head(b)}<div class="people">${b.items.map((p) => `
-        <div class="person"><div class="avatar">${esc(p.name.split(" ").map((w) => w[0]).join(""))}</div>
+        <div class="person">${p.img
+          ? `<div class="avatar avatar--img"><img src="${esc(p.img)}" alt="${esc(p.name)}" loading="lazy" onerror="this.parentNode.style.display='none'"></div>`
+          : b.initials === false ? "" : `<div class="avatar">${esc(p.name.split(" ").map((w) => w[0]).join(""))}</div>`}
         <div><h4>${esc(p.name)}</h4><div class="yrs">${esc(p.years)}</div><p>${esc(p.text)}</p></div></div>`).join("")}</div>${extras(b, id)}</article>`;
     },
 
@@ -951,7 +987,10 @@ window.CITY = {
     // таблички
     $$(".block").forEach((blk) => {
       const signs = $$(".sign", blk); if (!signs.length) return;
-      const data = C.chapters.flatMap((c) => c.blocks).find((b) => b.type === "names").items;
+      const m = /^(.*)-b(\d+)$/.exec(blk.id || "");
+      const own = m && (C.chapters.find((c) => c.id === m[1]) || {}).blocks;
+      const ownBlock = own && own[+m[2]];
+      const data = (ownBlock && ownBlock.type === "names" ? ownBlock : C.chapters.flatMap((c) => c.blocks).find((b) => b.type === "names")).items;
       signs.forEach((s) => s.addEventListener("click", () => {
         signs.forEach((x) => x.classList.toggle("on", x === s));
         const n = data[+s.dataset.k];
