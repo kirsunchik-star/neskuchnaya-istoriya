@@ -111,7 +111,16 @@
       const top = b.img
         ? `<div class="block--split" style="display:grid">${media(b)}<div>${head(b)}<p class="note">${esc(b.note)}</p></div></div>`
         : `${head(b)}<p class="note">${esc(b.note)}</p>`;
-      return `<article class="block" id="${id}">${top}<div class="legend-grid">${cards}</div>${extras(b, id)}</article>`;
+      return `<article class="block" id="${id}">${top}<div class="legend-grid${b.compact ? " legend-grid--compact" : ""}">${cards}</div>${extras(b, id)}</article>`;
+    },
+
+    flips(b, id) {
+      const cards = b.items.map((it, k) => `<div class="flip flip--card" data-secret="${id}-f${k}" tabindex="0" role="button" aria-label="${esc(it.title)}. Нажми, чтобы узнать больше">
+          <div class="flip-inner">
+            <div class="flip-face flip-front"><div><div class="q">${esc(it.title)}</div>${it.years ? `<div class="yrs">${esc(it.years)}</div>` : ""}</div><div class="hint">Нажми, чтобы перевернуть</div></div>
+            <div class="flip-face flip-back"><p>${esc(it.text)}</p></div>
+          </div></div>`).join("");
+      return `<article class="block" id="${id}">${head(b)}${b.note ? `<p class="note">${esc(b.note)}</p>` : ""}<div class="legend-grid">${cards}</div>${extras(b, id)}</article>`;
     },
 
     gallery(b, id) {
