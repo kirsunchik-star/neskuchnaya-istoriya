@@ -10,10 +10,14 @@
    ========================================================= */
 
 const IMG = {
-  birch: "https://upload.wikimedia.org/wikipedia/commons/8/80/BerezovyHouse_Gatchina.jpg",
-  konne: "https://upload.wikimedia.org/wikipedia/commons/f/fa/Konne.jpg",
-  eagle: "https://upload.wikimedia.org/wikipedia/commons/8/88/Kolonna_Orla.JPG",
-  coat:  "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Coat_of_Arms_of_Gatchina_%28v._1%29.svg/400px-Coat_of_Arms_of_Gatchina_%28v._1%29.svg.png"
+  birch:  "../assets/img/gatchina/park_birch_house.jpg",
+  venus:  "../assets/img/gatchina/park_venus_pavilion.jpg",
+  konne:  "../assets/img/gatchina/park_connetable.jpg",
+  bridge: "../assets/img/gatchina/park_humpback_bridge.jpg",
+  grotto: "../assets/img/gatchina/park_echo_grotto.jpg",
+  coat:   "../assets/img/gatchina/coat_of_arms.png",
+  priory: "../assets/img/gatchina/priory.jpg",
+  karpin: "../assets/img/gatchina/karpin_pond.jpg"
 };
 
 window.CITY = {
@@ -141,7 +145,7 @@ window.CITY = {
         },
         {
           type: "story", title: "Замок, построенный из земли",
-          img: "../assets/img/gatchina/p28_priory.jpg", imgAlt: "Приоратский дворец у Чёрного озера", imgShape: "round",
+          img: IMG.priory, imgAlt: "Приоратский дворец у Чёрного озера",
           hook: "Этот дворец сделан из земли — и стоит уже больше двух веков.",
           text: [
             "В 1799 году архитектор Николай Львов построил Приоратский дворец для Мальтийского ордена. Стены сделали из утрамбованной земли, скреплённой известковым раствором.",
@@ -157,19 +161,19 @@ window.CITY = {
             { title: "Берёзовый домик", icon: "trees", img: IMG.birch,
               teaser: "Снаружи — обычная поленница дров.",
               text: "А внутри — нарядный зал с зеркалами и росписью. Такие павильоны-«сюрпризы» были модной забавой XVIII века: гостей удивляли тем, что за скромным видом прячется роскошь. Вход закрывает каменный портал «Маска». Домик сгорел в войну и воссоздан в 1975 году." },
-            { title: "Павильон Венеры", icon: "gem",
+            { title: "Павильон Венеры", icon: "gem", img: IMG.venus,
               teaser: "Спрятался на острове Любви.",
               text: "Он стоит на маленьком острове Белого озера. Окна такие большие, что внутри кажется, будто вокруг только вода. А на потолке — картина «Триумф Венеры»." },
             { title: "Коннетабль", icon: "obelisk", img: IMG.konne,
               teaser: "Высокий каменный обелиск у въезда в парк.",
               text: "Павел I поставил его в 1793 году, вдохновившись похожим обелиском во французском Шантийи. В 1881 году в него ударила молния и почти разрушила. Обелиск восстановили — и он стоит до сих пор." },
-            { title: "Колонна Орла", icon: "star", img: IMG.eagle,
+            { title: "Колонна Орла", icon: "star",
               teaser: "На колонне сидит мраморный орёл.",
               text: "По легенде, на этом месте Павел I подстрелил орла. Но колонна стояла здесь ещё при Григории Орлове — так что с датами легенда не сходится." },
-            { title: "Горбатый мостик", icon: "pin",
+            { title: "Горбатый мостик", icon: "pin", img: IMG.bridge,
               teaser: "Мост, на котором хочется остановиться.",
               text: "Он перекинут между островами Белого озера и задуман как смотровая беседка: на вершине стоит каменная скамья, а вид меняется с каждой ступенькой. Мост сильно пострадал в войну, но устоял." },
-            { title: "Грот «Эхо»", icon: "echo",
+            { title: "Грот «Эхо»", icon: "echo", img: IMG.grotto,
               teaser: "Выход настоящего подземного хода.",
               text: "Он стоит на берегу Серебряного озера. Задай вопрос — и эхо ответит. А что правда, а что легенда про сам подземный ход, узнаешь ниже." }
           ]
@@ -398,7 +402,7 @@ window.CITY = {
   quest: {
     intro: "Прогулочный квест. Отмечай то, что удалось увидеть, — отметки сохраняются в браузере. Соблюдай правила посещения музея и парков.",
     hint: "Дворец, грот «Эхо», Берёзовый домик и озёра — в Дворцовом парке. Приорат стоит рядом, в Приоратском парке у Чёрного озера. Заложи на прогулку около двух часов.",
-    image: "../assets/img/gatchina/p30_park_bridge.jpg",
+    image: IMG.karpin,
     tasks: [
       { title: "Найти две башни", tip: "Часовую и Сигнальную башни Большого дворца." },
       { title: "Отыскать грот «Эхо»", tip: "Со стороны парка, если доступ открыт. Здесь заканчивается подземный ход." },
@@ -424,12 +428,7 @@ window.CITY = {
   ],
 
   /* ---------- Фото парка (Wikimedia Commons; авторов сверить перед публикацией) ---------- */
-  photoCredits: [
-    { what: "Берёзовый домик", author: "автор на странице файла", license: "Wikimedia Commons", url: "https://commons.wikimedia.org/wiki/File:BerezovyHouse_Gatchina.jpg" },
-    { what: "Коннетабль", author: "автор на странице файла", license: "Wikimedia Commons", url: "https://commons.wikimedia.org/wiki/File:Konne.jpg" },
-    { what: "Колонна Орла", author: "автор на странице файла", license: "Wikimedia Commons", url: "https://commons.wikimedia.org/wiki/File:Kolonna_Orla.JPG" },
-    { what: "Герб Гатчины", author: "официальный символ, общественное достояние", license: "Wikimedia Commons", url: "https://commons.wikimedia.org/wiki/File:Coat_of_Arms_of_Gatchina_(v._1).svg" }
-  ],
+  photoCredits: [],
 
   /* ---------- Источники ---------- */
   sources: [
