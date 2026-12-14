@@ -1625,7 +1625,7 @@ window.CITY = {
       };
       return `<article class="block" id="${id}">${head(b)}${b.note ? `<p class="note">${esc(b.note)}</p>` : ""}
         <div class="facts-grid park-grid">${b.items.map((it, k) => `<button type="button" class="fact-card park-card" data-secret="${id}-g${k}">
-          ${pic(it)}<h4>${esc(it.title)}</h4>${it.teaser ? `<span class="teaser">${esc(it.teaser)}</span>` : ""}<p>${esc(it.text)}</p><span class="tap">Раскрыть секрет →</span></button>`).join("")}</div>${extras(b, id)}</article>`;
+          ${pic(it)}<h4>${esc(it.title)}</h4>${it.teaser ? `<span class="teaser">${esc(it.teaser)}</span>` : ""}<p>${esc(it.text)}</p><span class="tap">${esc(b.tap || "Раскрыть секрет →")}</span></button>`).join("")}</div>${extras(b, id)}</article>`;
     },
 
     people(b, id) {
