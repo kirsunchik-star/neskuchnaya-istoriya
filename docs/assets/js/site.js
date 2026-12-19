@@ -81,7 +81,7 @@
 
   const head = (b) => `<h3 class="title">${esc(b.title)}</h3>${b.hook ? `<p class="hook">${esc(b.hook)}</p>` : ""}`;
   // Allow escaped inline emphasis in editorial text for edited city guides.
-  const storyText = (p) => ["pushkin", "novgorod", "peterhof"].includes(C.slug) ? esc(p).replace(/\*\*([^*\n]+)\*\*/g, "<strong>$1</strong>") : esc(p);
+  const storyText = (p) => ["pushkin", "novgorod", "peterhof", "kronstadt"].includes(C.slug) ? esc(p).replace(/\*\*([^*\n]+)\*\*/g, "<strong>$1</strong>") : esc(p);
   const paras = (arr) => `<div class="text">${(arr || []).map((p) => `<p>${storyText(p)}</p>`).join("")}</div>`;
   const media = (b) => b.img ? `<figure class="media ${b.imgShape || ""}"><img src="${esc(b.img)}" alt="${esc(b.imgAlt || "")}"></figure>` : "";
 
@@ -133,7 +133,7 @@
       };
       return `<article class="block" id="${id}">${head(b)}${b.note ? `<p class="note">${esc(b.note)}</p>` : ""}
         <div class="facts-grid park-grid">${b.items.map((it, k) => `<button type="button" class="fact-card park-card" data-secret="${id}-g${k}">
-          ${pic(it)}<h4>${esc(it.title)}</h4>${it.teaser ? `<span class="teaser">${esc(it.teaser)}</span>` : ""}<p>${esc(it.text)}</p><span class="tap">${esc(b.tap || "Раскрыть секрет →")}</span></button>`).join("")}</div>${extras(b, id)}</article>`;
+          ${pic(it)}<h4>${esc(it.title)}</h4>${it.teaser ? `<span class="teaser">${esc(it.teaser)}</span>` : ""}<p>${esc(it.text)}</p><span class="tap">${esc(b.tap || "Раскрыть секрет →")}</span></button>`).join("")}</div>${b.links?.length ? `<p class="note">${b.links.filter(l => /^(https:\/\/|\.\/)/.test(l.url)).map(l => `<a href="${esc(l.url)}"${l.url.startsWith("https://") ? ' target="_blank" rel="noopener noreferrer"' : ""}>${esc(l.label)}</a>`).join(" · ")}</p>` : ""}${extras(b, id)}</article>`;
     },
 
     people(b, id) {
