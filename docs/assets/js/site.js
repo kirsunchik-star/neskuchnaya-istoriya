@@ -80,7 +80,9 @@
   }
 
   const head = (b) => `<h3 class="title">${esc(b.title)}</h3>${b.hook ? `<p class="hook">${esc(b.hook)}</p>` : ""}`;
-  const paras = (arr) => `<div class="text">${(arr || []).map((p) => `<p>${esc(p)}</p>`).join("")}</div>`;
+  // Allow escaped inline emphasis in the Pushkin editorial text only.
+  const storyText = (p) => C.slug === "pushkin" ? esc(p).replace(/\*\*([^*\n]+)\*\*/g, "<strong>$1</strong>") : esc(p);
+  const paras = (arr) => `<div class="text">${(arr || []).map((p) => `<p>${storyText(p)}</p>`).join("")}</div>`;
   const media = (b) => b.img ? `<figure class="media ${b.imgShape || ""}"><img src="${esc(b.img)}" alt="${esc(b.imgAlt || "")}"></figure>` : "";
 
   /* ---------- Блоки ---------- */
