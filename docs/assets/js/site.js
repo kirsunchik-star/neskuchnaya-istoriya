@@ -80,8 +80,8 @@
   }
 
   const head = (b) => `<h3 class="title">${esc(b.title)}</h3>${b.hook ? `<p class="hook">${esc(b.hook)}</p>` : ""}`;
-  // Allow escaped inline emphasis in editorial text for Pushkin and Novgorod.
-  const storyText = (p) => ["pushkin", "novgorod"].includes(C.slug) ? esc(p).replace(/\*\*([^*\n]+)\*\*/g, "<strong>$1</strong>") : esc(p);
+  // Allow escaped inline emphasis in editorial text for edited city guides.
+  const storyText = (p) => ["pushkin", "novgorod", "peterhof"].includes(C.slug) ? esc(p).replace(/\*\*([^*\n]+)\*\*/g, "<strong>$1</strong>") : esc(p);
   const paras = (arr) => `<div class="text">${(arr || []).map((p) => `<p>${storyText(p)}</p>`).join("")}</div>`;
   const media = (b) => b.img ? `<figure class="media ${b.imgShape || ""}"><img src="${esc(b.img)}" alt="${esc(b.imgAlt || "")}"></figure>` : "";
 
