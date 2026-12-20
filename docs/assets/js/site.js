@@ -81,7 +81,7 @@
 
   const head = (b) => `<h3 class="title">${esc(b.title)}</h3>${b.hook ? `<p class="hook">${esc(b.hook)}</p>` : ""}`;
   // Allow escaped inline emphasis in editorial text for edited city guides.
-  const storyText = (p) => ["pushkin", "novgorod", "peterhof", "kronstadt", "vyborg"].includes(C.slug) ? esc(p).replace(/\*\*([^*\n]+)\*\*/g, "<strong>$1</strong>") : esc(p);
+  const storyText = (p) => ["pushkin", "novgorod", "peterhof", "kronstadt", "vyborg", "staraya-ladoga"].includes(C.slug) ? esc(p).replace(/\*\*([^*\n]+)\*\*/g, "<strong>$1</strong>") : esc(p);
   const paras = (arr) => `<div class="text">${(arr || []).map((p) => `<p>${storyText(p)}</p>`).join("")}</div>`;
   const media = (b) => b.img ? `<figure class="media ${b.imgShape || ""}"><img src="${esc(b.img)}" alt="${esc(b.imgAlt || "")}"></figure>` : "";
 
@@ -184,7 +184,7 @@
     document.title = `${C.name}. ${C.tagline} — Нескучная история городов`;
     $("#hero-img").src = C.heroImage;
     $("#hero-img").alt = C.name;
-    $("#city-issue").textContent = `Город № ${C.number}`;
+    $("#city-issue").textContent = C.region || "";
     $("#city-name").textContent = C.name;
     $("#city-tagline").textContent = C.tagline;
     $("#city-badge").innerHTML = ico("palace") + esc(C.heroBadge);

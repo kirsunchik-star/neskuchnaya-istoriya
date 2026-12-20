@@ -27,6 +27,7 @@
 
 window.CITY = {
   "slug": "kronstadt",
+  "region": "Пригороды Петербурга",
   "number": "3",
   "name": "Кронштадт",
   "tagline": "Город-крепость посреди моря",

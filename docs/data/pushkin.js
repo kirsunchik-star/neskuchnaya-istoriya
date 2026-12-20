@@ -26,6 +26,7 @@
 
 window.CITY = {
   "slug": "pushkin",
+  "region": "Пригороды Петербурга",
   "number": "2",
   "name": "Пушкин",
   "tagline": "Царское Село с секретами",
