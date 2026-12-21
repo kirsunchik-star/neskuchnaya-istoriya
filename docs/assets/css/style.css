@@ -1016,3 +1016,15 @@ main#chapters .rub.rub--think,main#chapters .block .rub.rub--think{background:#f
 .ex-scroll-btn{width:40px;height:40px;border-radius:50%;display:grid;place-items:center}
 .ex-scroll-btn .ico{width:22px;height:22px;stroke:var(--ink)}
 .ex-scroll-btn:hover{background:var(--mist)}
+/* ===== «Куда отправимся?» как «Minne mennä» у Visit Estonia: голубой фон, фото с белой вкладкой, листается ===== */
+.ex-places{background:var(--p-sky,#d6e6fd);padding:64px 0 48px;margin:40px 0}
+.ex-place-row{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:4px max(24px,calc((100vw - var(--wrap))/2 + 24px)) 20px;scroll-padding-left:max(24px,calc((100vw - var(--wrap))/2 + 24px))}
+.ex-place-row::-webkit-scrollbar{display:none}
+.ex-place{position:relative;flex:0 0 min(560px,82vw);aspect-ratio:4/3;border-radius:24px 24px 48px 24px;overflow:hidden;scroll-snap-align:start;text-decoration:none;color:var(--ink);background:var(--mist)}
+.ex-place img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.ex-place:hover img{transform:scale(1.04)}
+.ex-place-tab{position:absolute;left:0;bottom:0;max-width:80%;background:#fff;border-radius:0 40px 0 0;padding:18px 28px 16px 24px;font-weight:700;font-size:clamp(18px,1.6vw,22px);line-height:1.2}
+.ex-place-tab .ex-tag{display:block;width:max-content;margin-bottom:6px;font-size:11px}
+.ex-places .ex-scroll-track{background:rgba(50,51,52,.2)}
+.ex-places .ex-scroll-btn:hover{background:rgba(255,255,255,.6)}
+@media (max-width:600px){.ex-place-tab{font-size:17px;padding:14px 22px 12px 18px}}
