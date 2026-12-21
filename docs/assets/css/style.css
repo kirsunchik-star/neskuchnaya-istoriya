@@ -3,11 +3,11 @@
    ========================================================= */
 :root{
   /* Палитра Visit Estonia (сняты с visitestonia.com): тёмно-синий, светло-голубой, серо-голубой */
-  --navy:#1f3a5f; --sky:#dfeaf7; --mist:#eef1f4; --teal:#2d6a8e; --mark:#ffe58a; --stone:#cfd1d2;
-  --green-900:#1f3a5f; --green-700:#1f3a5f; --green-100:#f3f7fc;
-  --coral:#1f3a5f; --coral-50:#dfeaf7;
+  --navy:#000087; --sky:#d6e6fd; --mist:#eef1f4; --teal:#226281; --mark:#ffe58a; --stone:#cfd1d2;
+  --green-900:#000087; --green-700:#000087; --green-100:#f3f7fc;
+  --coral:#000087; --coral-50:#d6e6fd;
   --lilac:#e8eef1; --lilac-600:#575a5d;
-  --mint:#dfeaf7; --mint-600:#9bb5d3;
+  --mint:#d6e6fd; --mint-600:#9bb5d3;
   --paper:#ffffff; --card:#ffffff;
   --ink:#323334; --ink-soft:#575a5d; --line:#d9dcde;
   --r-lg:32px; --r-md:24px; --r-sm:16px;
@@ -48,7 +48,7 @@ b,strong{color:var(--green-900);font-weight:800}
 .tag--true{background:var(--mint);color:var(--green-900)}
 .tag--partly{background:#e8eef1;color:#575a5d}
 .tag--legend{background:var(--lilac);color:#323334}
-.tag--myth{background:var(--coral-50);color:#1f3a5f}
+.tag--myth{background:var(--coral-50);color:#000087}
 .tag--version,.tag--unknown{background:#eef0ee;color:var(--ink-soft)}
 
 .ico{width:28px;height:28px;stroke:var(--green-900);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
@@ -395,7 +395,7 @@ p,li,h4,.t,.tip,.hint{overflow-wrap:break-word}
 .sec-media .count{position:absolute;z-index:2;top:18px;left:18px;background:#fff;color:var(--green-900);font-size:13px;font-weight:800;padding:7px 14px;border-radius:999px}
 .sec-tile--soon .sec-media .count{background:var(--coral);color:#fff}
 .sec-title{position:absolute;z-index:2;left:26px;right:26px;bottom:24px;color:#fff}
-.sec-title .eyebrow{color:#dfeaf7}
+.sec-title .eyebrow{color:#d6e6fd}
 .sec-title h3{font-size:clamp(30px,3.6vw,46px);line-height:1.05;color:#fff;margin-top:6px}
 .sec-body{padding:30px 30px 32px;display:flex;flex-direction:column;gap:14px;justify-content:center}
 .sec-body p{font-size:17px;color:var(--ink-soft);line-height:1.5}
@@ -419,9 +419,9 @@ p,li,h4,.t,.tip,.hint{overflow-wrap:break-word}
 }
 
 /* ---------- Цвет каждого раздела ---------- */
-.sec-tile--green{--acc:#1f3a5f;--acc-bg:#eef3fd}
+.sec-tile--green{--acc:#000087;--acc-bg:#eef3fd}
 .sec-tile--coral{--acc:#575a5d;--acc-bg:#e8eef1}
-.sec-tile--lilac{--acc:#1f3a5f;--acc-bg:#dfeaf7}
+.sec-tile--lilac{--acc:#000087;--acc-bg:#d6e6fd}
 .sec-tile[class*="sec-tile--"]{border-top:8px solid var(--acc)}
 .sec-tile[class*="sec-tile--"] .sec-body{background:var(--acc-bg)}
 .sec-tile[class*="sec-tile--"] .see{color:var(--acc)}
@@ -429,12 +429,12 @@ p,li,h4,.t,.tip,.hint{overflow-wrap:break-word}
 .sec-tile[class*="sec-tile--"] .sec-media .count{background:var(--acc);color:#fff}
 .sec-tile[class*="sec-tile--"] .mini img{border-color:var(--acc)}
 .sec-tile--coral .minis--chips span{background:#fff;color:var(--acc)}
-.sec-tile--lilac .sec-title .eyebrow{color:#dfeaf7}
-.sec-tile--green .sec-title .eyebrow{color:#dfeaf7}
+.sec-tile--lilac .sec-title .eyebrow{color:#d6e6fd}
+.sec-tile--green .sec-title .eyebrow{color:#d6e6fd}
 /* страницы разделов в цвет своей плитки */
-.theme-green{--acc:#1f3a5f;--acc-bg:#eef3fd}
+.theme-green{--acc:#000087;--acc-bg:#eef3fd}
 .theme-coral{--acc:#575a5d;--acc-bg:#e8eef1}
-.theme-lilac{--acc:#1f3a5f;--acc-bg:#dfeaf7}
+.theme-lilac{--acc:#000087;--acc-bg:#d6e6fd}
 [class^="theme-"] .series-hero--section{background:var(--acc-bg)}
 [class^="theme-"] .series-hero--section .blob1{background:#fff;opacity:.55}
 [class^="theme-"] .series-hero--section h1 em,[class^="theme-"] .series-hero--section .eyebrow{color:var(--acc)}
@@ -483,7 +483,7 @@ p,li,h4,.t,.tip,.hint{overflow-wrap:break-word}
 .ex-sec h3{text-shadow:0 2px 14px rgba(0,0,0,.35);color:#fff;font-size:clamp(26px,2.6vw,34px);line-height:1.05;margin:12px 0 8px}
 .ex-sec p{font-size:15.5px;color:rgba(255,255,255,.88);line-height:1.45}
 .ex-tag{display:inline-block;padding:6px 12px;border-radius:999px;font-size:12.5px;font-weight:800;color:#fff;background:var(--acc,var(--coral))}
-.ex-sec--green{--acc:#1f3a5f}.ex-sec--coral{--acc:#575a5d}.ex-sec--lilac{--acc:#1f3a5f}
+.ex-sec--green{--acc:#000087}.ex-sec--coral{--acc:#575a5d}.ex-sec--lilac{--acc:#000087}
 .ex-sec{border-bottom:8px solid var(--acc)}
 .ex-more{display:inline-flex;align-items:center;gap:8px;margin-top:14px;font-weight:800}
 
@@ -622,7 +622,7 @@ b,strong{color:var(--ink);font-weight:700}
 
 /* кнопки как у VE: капсула, капслок, синий */
 .btn{background:var(--navy);color:#fff;text-transform:uppercase;font-size:14px;letter-spacing:.5px;font-weight:700;padding:13px 26px}
-.btn:hover{box-shadow:none;transform:none;background:#16304f}
+.btn:hover{box-shadow:none;transform:none;background:#00006a}
 .btn--ghost,.btn--light{background:#fff;color:var(--navy);border:2px solid var(--navy)}
 .btn--ghost:hover,.btn--light:hover{background:var(--sky)}
 
@@ -715,10 +715,10 @@ b,strong{color:var(--ink);font-weight:700}
 .city-intro{border-bottom:0}
 .city-intro h2{font-size:32px;color:var(--ink)}
 .cta-bar{background:var(--sky);color:var(--ink);border-radius:var(--org1)}
-.cta-bar:hover{background:#d2e2f3}
+.cta-bar:hover{background:#cadcf8}
 .cta-bar .big{color:var(--navy);font-weight:500}
 .cta-bar .ico{stroke:var(--navy)}
-.cta-bar .sep{background:rgba(31,58,95,.25)}
+.cta-bar .sep{background:rgba(0,0,135,.25)}
 .chapters-nav a{border-color:var(--stone);color:var(--ink)}
 .chapters-nav a.active{background:var(--navy);border-color:var(--navy)}
 .chapters-nav a .n,.chapters-nav a.active .n{background:var(--sky);color:var(--navy)}
@@ -840,3 +840,62 @@ main#chapters>.chapter:first-child{border-top:0}
 .wow-big::after{content:"";display:block;width:56px;height:8px;background:var(--mark);border-radius:4px;margin-top:10px}
 .rubric,.rubric:nth-child(even){background:#fff;border:1.5px solid var(--line)}
 .rubric .ico-bubble{background:var(--sky)}
+
+/* ===== «Живой» вариант по Visit Estonia: полосы, пастель «сезонов», синий только акцентом ===== */
+:root{--p-mint:#d1ecde;--p-sun:#fcedc5;--p-sky:#d6e6fd;--p-stone:#e4e6e8;--mark:#fcedc5}
+/* полосы: каждая вторая глава голубая */
+main#chapters>.chapter:nth-child(even){background:var(--p-sky);box-shadow:0 0 0 100vmax var(--p-sky);clip-path:inset(0 -100vmax)}
+.chapter{border-top:0}
+/* номер главы — цветная плитка, как сезоны */
+.chapter-head{align-items:center}
+.chapter-head .num{flex:none;display:grid;place-items:center;width:clamp(92px,10vw,128px);aspect-ratio:1;font-size:clamp(40px,5vw,60px);font-weight:300;color:var(--ink);background:var(--p-mint);border-radius:32px 63px 60px 32px;line-height:1}
+main#chapters>.chapter:nth-child(4n+2) .num{background:#fff;border-radius:57px 20px 31px 36px}
+main#chapters>.chapter:nth-child(4n+3) .num{background:var(--p-sun);border-radius:30px 61px 33px 75px}
+main#chapters>.chapter:nth-child(4n) .num{background:#fff;border-radius:48px 64px 32px 72px}
+.chapter-head .eyebrow{color:var(--teal);font-weight:700}
+/* рубрики: у каждой свой пастельный цвет */
+.rub{border:0!important;border-radius:var(--org1)!important}
+.rub--fact{background:var(--p-sun)!important}
+.rub--legend{background:var(--p-sky)!important}
+.rub--time{background:var(--p-stone)!important}
+.rub--find{background:var(--p-mint)!important}
+.rub--remember{background:var(--p-sun)!important;border-radius:var(--org3)!important}
+.rub--think{background:var(--p-mint)!important;border-radius:var(--org2)!important}
+main#chapters>.chapter:nth-child(even) .rub--legend{background:#fff!important}
+.rub .rt{font-weight:800;font-size:16px}
+.rub .rt .ico{stroke:var(--ink)}
+/* жирный и маркер */
+.block .hook{font-weight:700;color:var(--ink)}
+.text strong{font-weight:800;background:linear-gradient(transparent 55%,var(--mark) 55%)}
+main#chapters>.chapter:nth-child(even) .text strong{background:linear-gradient(transparent 55%,#fff 55%)}
+.block h3.title{font-weight:300}
+.cta-bar{background:var(--p-sky);border:0}
+.cta-bar:hover{background:#cadcf8}
+.badge-blob{font-weight:600}
+.reasons .ico-bubble{background:var(--p-mint)}
+.reasons li:nth-child(2) .ico-bubble{background:var(--p-sun)}
+.reasons li:nth-child(3) .ico-bubble{background:var(--p-sky)}
+.chapters-nav a.active{background:var(--navy);border-color:var(--navy)}
+/* главная */
+.ex #facts{background:#fff;border-top:0}
+.wow{border:0}
+.wow:nth-child(4n+1){background:var(--p-mint)}
+.wow:nth-child(4n+2){background:var(--p-sun)}
+.wow:nth-child(4n+3){background:var(--p-sky)}
+.wow:nth-child(4n){background:var(--p-stone)}
+.wow-big{color:var(--ink);font-weight:300}
+.wow-big::after{display:none}
+.wow p{font-weight:600}
+.rubric,.rubric:nth-child(even){border:0}
+.rubric:nth-child(1),.rubric:nth-child(5){background:var(--p-sun)}
+.rubric:nth-child(2){background:var(--p-sky)}
+.rubric:nth-child(3){background:var(--p-stone)}
+.rubric:nth-child(4),.rubric:nth-child(6){background:var(--p-mint)}
+.rubric .ico-bubble{background:#fff}
+.rubric .ico-bubble .ico{stroke:var(--ink)}
+.quest-plaque{background:var(--p-sun)}
+.ex-points b{color:var(--ink);font-weight:700}
+.sign,.sign:nth-child(2),.sign:nth-child(3){color:var(--ink);box-shadow:none;border:0;border-radius:18px 30px 22px 14px}
+.sign{background:var(--p-mint)}.sign:nth-child(2){background:var(--p-sun)}.sign:nth-child(3){background:var(--p-stone)}.sign:nth-child(4){background:var(--p-sky)}.sign:nth-child(5){background:var(--p-mint)}
+main#chapters>.chapter:nth-child(even) .sign:nth-child(4){background:#fff}
+.sign small{opacity:.7}
