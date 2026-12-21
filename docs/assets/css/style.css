@@ -414,3 +414,25 @@ p,li,h4,.t,.tip,.hint{overflow-wrap:break-word}
   .mini img,.mini i{width:60px;height:60px}
   .minis{grid-template-columns:repeat(auto-fill,minmax(70px,1fr))}
 }
+
+/* ---------- Цвет каждого раздела ---------- */
+.sec-tile--green{--acc:#2d7a52;--acc-bg:#e4f2e8}
+.sec-tile--coral{--acc:#d9604a;--acc-bg:#fdebe5}
+.sec-tile--lilac{--acc:#7a5fa8;--acc-bg:#eee7f6}
+.sec-tile[class*="sec-tile--"]{border-top:8px solid var(--acc)}
+.sec-tile[class*="sec-tile--"] .sec-body{background:var(--acc-bg)}
+.sec-tile[class*="sec-tile--"] .see{color:var(--acc)}
+.sec-tile[class*="sec-tile--"] .sec-go{background:var(--acc)}
+.sec-tile[class*="sec-tile--"] .sec-media .count{background:var(--acc);color:#fff}
+.sec-tile[class*="sec-tile--"] .mini img{border-color:var(--acc)}
+.sec-tile--coral .minis--chips span{background:#fff;color:var(--acc)}
+.sec-tile--lilac .sec-title .eyebrow{color:#e6dbff}
+.sec-tile--green .sec-title .eyebrow{color:#c9f0d6}
+/* страницы разделов в цвет своей плитки */
+.theme-green{--acc:#2d7a52;--acc-bg:#e4f2e8}
+.theme-coral{--acc:#d9604a;--acc-bg:#fdebe5}
+.theme-lilac{--acc:#7a5fa8;--acc-bg:#eee7f6}
+[class^="theme-"] .series-hero--section{background:var(--acc-bg)}
+[class^="theme-"] .series-hero--section .blob1{background:#fff;opacity:.55}
+[class^="theme-"] .series-hero--section h1 em,[class^="theme-"] .series-hero--section .eyebrow{color:var(--acc)}
+[class^="theme-"] .progress{background:var(--acc)}
