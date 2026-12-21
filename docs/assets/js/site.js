@@ -201,7 +201,7 @@
         return fn(b, id, b.img ? storyIdx++ : 0);
       }).join("");
       return `<section class="chapter wrap" id="${ch.id}">
-        <header class="chapter-head"><span class="num">${ch.num}</span><div><span class="eyebrow">Часть ${ch.num}</span><h2>${esc(ch.title)}</h2><p>${esc(ch.lead)}</p></div></header>
+        <header class="chapter-head"><span class="num" aria-label="Часть ${ch.num}">${ch.num}</span><h2>${esc(ch.title)}</h2></header>
         ${blocks}</section>`;
     }).join("");
 
