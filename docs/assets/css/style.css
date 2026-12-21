@@ -974,3 +974,19 @@ main#chapters .block.band-white .rub--legend{background:var(--p-lilac)!important
   .chapter-head .num{width:72px;font-size:34px}
   .chapter-head h2{font-size:30px;overflow-wrap:normal;word-break:normal;hyphens:manual}
 }
+
+/* ===== Рубрики: один цвет везде, на любом фоне, с тонкой обводкой ===== */
+:root{
+  --rub-fact:#fcedc5;   --rub-fact-b:#f0c95a;   /* Вот это факт! — жёлтый, обводка как маркер */
+  --rub-rem:#d1ecde;    --rub-rem-b:#7cc39c;    /* Запомни за 10 секунд — светло-зелёный */
+  --rub-find:#fbdcd5;   --rub-find-b:#ec9c8c;   /* Найди сам — светло-красный */
+  --rub-legend:#e7dff7; --rub-legend-b:#b49ae3; /* Легенда или правда? — фиолетовый */
+}
+main#chapters .rub,main#chapters .block.on-blue .rub,main#chapters .block.band-white .rub{border-width:1.5px!important;border-style:solid!important}
+main#chapters .rub.rub--fact,main#chapters .block .rub.rub--fact{background:var(--rub-fact)!important;border-color:var(--rub-fact-b)!important}
+main#chapters .rub.rub--remember,main#chapters .block .rub.rub--remember{background:var(--rub-rem)!important;border-color:var(--rub-rem-b)!important}
+main#chapters .rub.rub--find,main#chapters .block .rub.rub--find{background:var(--rub-find)!important;border-color:var(--rub-find-b)!important}
+main#chapters .rub.rub--legend,main#chapters .block .rub.rub--legend{background:var(--rub-legend)!important;border-color:var(--rub-legend-b)!important}
+main#chapters .rub.rub--time,main#chapters .block .rub.rub--time{background:#fff!important;border-color:var(--navy)!important}
+main#chapters .rub.rub--think,main#chapters .block .rub.rub--think{background:#fff!important;border-color:var(--navy)!important;border-style:dashed!important}
+.rub strong{font-weight:800;color:var(--ink)}

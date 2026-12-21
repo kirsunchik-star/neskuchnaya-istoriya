@@ -67,15 +67,15 @@
   /* ---------- Рубрики ---------- */
   function extras(b, id) {
     const out = [];
-    if (b.fact) out.push(`<div class="rub rub--fact"><div class="rt">${ico("flash")}Вот это факт!</div>${esc(b.fact)}</div>`);
+    if (b.fact) out.push(`<div class="rub rub--fact"><div class="rt">${ico("flash")}Вот это факт!</div>${storyText(b.fact)}</div>`);
     if (b.legend) out.push(`<div class="rub rub--legend" data-secret="${id}-lg"><div class="rt">${ico("mask")}Легенда или правда?</div>
         <div>${esc(b.legend.q)}</div>
         <div class="reveal"><button class="reveal-btn" type="button">Узнать ответ ${ico("arrow", "ico", "0 0 48 48").replace('class="ico"', 'class="ico" style="width:18px;height:18px"')}</button></div>
         <div class="answer"><span class="tag tag--${b.legend.verdict}">${VERDICT[b.legend.verdict]}</span><p style="margin-top:8px">${esc(b.legend.a)}</p></div></div>`);
-    if (b.timeMachine) out.push(`<div class="rub rub--time${b.timeMachineMuted ? " rub--muted" : ""}"><div class="rt">${ico("clock")}Машина времени</div>${esc(b.timeMachine)}</div>`);
-    if (b.findSelf) out.push(`<div class="rub rub--find"><div class="rt">${ico("bino")}Найди сам</div>${esc(b.findSelf)}</div>`);
-    if (b.remember) out.push(`<div class="rub rub--remember"><div class="rt"><span class="rem-mark">!</span>Запомни за 10 секунд</div>${esc(b.remember)}</div>`);
-    if (b.think) out.push(`<div class="rub rub--think"><div class="rt">${ico("question")}А ты как думаешь?</div>${esc(b.think)}</div>`);
+    if (b.timeMachine) out.push(`<div class="rub rub--time${b.timeMachineMuted ? " rub--muted" : ""}"><div class="rt">${ico("clock")}Машина времени</div>${storyText(b.timeMachine)}</div>`);
+    if (b.findSelf) out.push(`<div class="rub rub--find"><div class="rt">${ico("bino")}Найди сам</div>${storyText(b.findSelf)}</div>`);
+    if (b.remember) out.push(`<div class="rub rub--remember"><div class="rt"><span class="rem-mark">!</span>Запомни за 10 секунд</div>${storyText(b.remember)}</div>`);
+    if (b.think) out.push(`<div class="rub rub--think"><div class="rt">${ico("question")}А ты как думаешь?</div>${storyText(b.think)}</div>`);
     return out.length ? `<div class="extras">${out.join("")}</div>` : "";
   }
 
