@@ -72,16 +72,16 @@
         <div>${esc(b.legend.q)}</div>
         <div class="reveal"><button class="reveal-btn" type="button">Узнать ответ ${ico("arrow", "ico", "0 0 48 48").replace('class="ico"', 'class="ico" style="width:18px;height:18px"')}</button></div>
         <div class="answer"><span class="tag tag--${b.legend.verdict}">${VERDICT[b.legend.verdict]}</span><p style="margin-top:8px">${esc(b.legend.a)}</p></div></div>`);
-    if (b.timeMachine) out.push(`<div class="rub rub--time"><div class="rt">${ico("clock")}Машина времени</div>${esc(b.timeMachine)}</div>`);
+    if (b.timeMachine) out.push(`<div class="rub rub--time${b.timeMachineMuted ? " rub--muted" : ""}"><div class="rt">${ico("clock")}Машина времени</div>${esc(b.timeMachine)}</div>`);
     if (b.findSelf) out.push(`<div class="rub rub--find"><div class="rt">${ico("bino")}Найди сам</div>${esc(b.findSelf)}</div>`);
-    if (b.remember) out.push(`<div class="rub rub--remember"><div class="rt"><span style="color:var(--coral);font-size:22px;line-height:1">!</span>Запомни за 10 секунд</div>${esc(b.remember)}</div>`);
+    if (b.remember) out.push(`<div class="rub rub--remember"><div class="rt"><span class="rem-mark">!</span>Запомни за 10 секунд</div>${esc(b.remember)}</div>`);
     if (b.think) out.push(`<div class="rub rub--think"><div class="rt">${ico("question")}А ты как думаешь?</div>${esc(b.think)}</div>`);
     return out.length ? `<div class="extras">${out.join("")}</div>` : "";
   }
 
   const head = (b) => `<h3 class="title">${esc(b.title)}</h3>${b.hook ? `<p class="hook">${esc(b.hook)}</p>` : ""}`;
   // Allow escaped inline emphasis in editorial text for edited city guides.
-  const storyText = (p) => ["pushkin", "novgorod", "peterhof", "kronstadt", "vyborg", "staraya-ladoga"].includes(C.slug) ? esc(p).replace(/\*\*([^*\n]+)\*\*/g, "<strong>$1</strong>") : esc(p);
+  const storyText = (p) => ["gatchina", "pushkin", "novgorod", "peterhof", "kronstadt", "vyborg", "staraya-ladoga"].includes(C.slug) ? esc(p).replace(/\*\*([^*\n]+)\*\*/g, "<strong>$1</strong>") : esc(p);
   const paras = (arr) => `<div class="text">${(arr || []).map((p) => `<p>${storyText(p)}</p>`).join("")}</div>`;
   const media = (b) => b.img ? `<figure class="media ${b.imgShape || ""}"><img src="${esc(b.img)}" alt="${esc(b.imgAlt || "")}"></figure>` : "";
 
@@ -131,7 +131,7 @@
         if (!it.img) return `<span class="ph noimg">${fallback}</span>`;
         return `<span class="ph"><img src="${esc(it.img)}" alt="${esc(it.title)}" loading="lazy" onerror="this.parentNode.classList.add('noimg');this.style.display='none'">${fallback}</span>`;
       };
-      return `<article class="block" id="${id}">${head(b)}${b.note ? `<p class="note">${esc(b.note)}</p>` : ""}
+      return `<article class="block" id="${id}">${head(b)}${b.text ? paras(b.text) : ""}${b.note ? `<p class="note">${esc(b.note)}</p>` : ""}
         <div class="facts-grid park-grid">${b.items.map((it, k) => `<button type="button" class="fact-card park-card" data-secret="${id}-g${k}">
           ${pic(it)}<h4>${esc(it.title)}</h4>${it.teaser ? `<span class="teaser">${esc(it.teaser)}</span>` : ""}<p>${esc(it.text)}</p><span class="tap">${esc(b.tap || "Раскрыть секрет →")}</span></button>`).join("")}</div>${b.links?.length ? `<p class="note">${b.links.filter(l => /^(https:\/\/|\.\/)/.test(l.url)).map(l => `<a href="${esc(l.url)}"${l.url.startsWith("https://") ? ' target="_blank" rel="noopener noreferrer"' : ""}>${esc(l.label)}</a>`).join(" · ")}</p>` : ""}${extras(b, id)}</article>`;
     },
@@ -204,6 +204,16 @@
         <header class="chapter-head"><span class="num">${ch.num}</span><div><span class="eyebrow">Часть ${ch.num}</span><h2>${esc(ch.title)}</h2><p>${esc(ch.lead)}</p></div></header>
         ${blocks}</section>`;
     }).join("");
+
+    // фон блоков: в «голубых» главах блок может стоять на белой полосе (band: "white")
+    $$("main#chapters>.chapter").forEach((sec, ci) => {
+      const own = C.chapters[ci].blocks;
+      $$(":scope > .block", sec).forEach((el, k) => {
+        const white = own[k] && own[k].band === "white";
+        if (white) el.classList.add("band-white");
+        el.classList.add(ci % 2 && !white ? "on-blue" : "on-white");
+      });
+    });
 
     const pc = $("#photo-credits");
     if (pc && C.photoCredits) pc.innerHTML = C.photoCredits.map((p) => `<li>${esc(p.what)} — ${esc(p.author)}, <a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.license)}</a> (Wikimedia Commons)</li>`).join("");
