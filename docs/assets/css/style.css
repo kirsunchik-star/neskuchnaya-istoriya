@@ -2,14 +2,15 @@
    Нескучная история городов — стили сайта серии
    ========================================================= */
 :root{
-  --green-900:#163a29; --green-700:#2d5a43; --green-100:#eaf3ec;
-  --coral:#ec7b66; --coral-50:#fde7e1;
-  --lilac:#e2d9ee; --lilac-600:#9b86bd;
-  --mint:#d7ebdc; --mint-600:#8fc59d;
-  --paper:#fbfaf6; --card:#ffffff;
-  --ink:#1d2320; --ink-soft:#4a5450; --line:#dfe3df;
-  --r-lg:28px; --r-md:18px; --r-sm:12px;
-  --shadow:0 10px 30px rgba(22,58,41,.08);
+  /* Палитра по мотивам Visit Estonia: лесной зелёный, мятный и «камни»-серые */
+  --green-900:#1d4432; --green-700:#2e6347; --green-100:#eef6f1;
+  --coral:#2e6347; --coral-50:#d1ecde;
+  --lilac:#f0f1f2; --lilac-600:#808284;
+  --mint:#d1ecde; --mint-600:#65a580;
+  --paper:#ffffff; --card:#ffffff;
+  --ink:#1d2320; --ink-soft:#575a5d; --line:#e1e4e2;
+  --r-lg:22px; --r-md:14px; --r-sm:10px;
+  --shadow:0 8px 26px rgba(29,68,50,.08);
   --font:"Manrope","Inter","Segoe UI",system-ui,-apple-system,Arial,sans-serif;
   --wrap:1120px;
 }
@@ -43,9 +44,9 @@ b,strong{color:var(--green-900);font-weight:800}
 .eyebrow{font-size:12px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--coral)}
 .tag{display:inline-block;padding:4px 12px;border-radius:999px;font-size:12px;font-weight:800;letter-spacing:.04em}
 .tag--true{background:var(--mint);color:var(--green-900)}
-.tag--partly{background:#fff1c9;color:#7a5a00}
-.tag--legend{background:var(--lilac);color:#4b3a6b}
-.tag--myth{background:var(--coral-50);color:#b0432f}
+.tag--partly{background:#f0f1f2;color:#575a5d}
+.tag--legend{background:var(--lilac);color:#323334}
+.tag--myth{background:var(--coral-50);color:#1d4432}
 .tag--version,.tag--unknown{background:#eef0ee;color:var(--ink-soft)}
 
 .ico{width:28px;height:28px;stroke:var(--green-900);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
@@ -78,7 +79,7 @@ b,strong{color:var(--green-900);font-weight:800}
 .city-card .num{position:absolute;top:16px;left:16px;background:var(--green-900);color:#fff;font-size:12px;letter-spacing:.14em;font-weight:700;padding:6px 12px;border-radius:999px}
 .city-card h3{font-size:28px;margin:4px 0 6px}
 .city-card p{color:var(--ink-soft);font-size:15px}
-.city-card--soon{background:repeating-linear-gradient(-45deg,#f3f1ea,#f3f1ea 12px,#efede5 12px,#efede5 24px);box-shadow:none;border:2px dashed var(--line);justify-content:center;align-items:center;text-align:center;min-height:320px;padding:30px}
+.city-card--soon{background:repeating-linear-gradient(-45deg,#f3f5f4,#f3f5f4 12px,#eceeed 12px,#eceeed 24px);box-shadow:none;border:2px dashed var(--line);justify-content:center;align-items:center;text-align:center;min-height:320px;padding:30px}
 .city-card--soon h3{font-size:22px}
 
 .rubrics{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(250px,100%),1fr));gap:18px;padding-bottom:80px}
@@ -118,7 +119,7 @@ b,strong{color:var(--green-900);font-weight:800}
 .cta-bar:hover .arrow{transform:translateX(6px)}
 
 /* ---------- Навигатор по частям ---------- */
-.chapters-nav{position:sticky;top:64px;z-index:40;background:rgba(251,250,246,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.chapters-nav{position:sticky;top:64px;z-index:40;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .chapters-nav .wrap{display:flex;gap:12px;align-items:center;padding-top:10px;padding-bottom:10px}
 #chapters-nav-list{flex:1;min-width:0;overflow-x:auto;scrollbar-width:none;padding:2px}
 #chapters-nav-list::-webkit-scrollbar{display:none}
@@ -392,7 +393,7 @@ p,li,h4,.t,.tip,.hint{overflow-wrap:break-word}
 .sec-media .count{position:absolute;z-index:2;top:18px;left:18px;background:#fff;color:var(--green-900);font-size:13px;font-weight:800;padding:7px 14px;border-radius:999px}
 .sec-tile--soon .sec-media .count{background:var(--coral);color:#fff}
 .sec-title{position:absolute;z-index:2;left:26px;right:26px;bottom:24px;color:#fff}
-.sec-title .eyebrow{color:#ffd9cd}
+.sec-title .eyebrow{color:#d1ecde}
 .sec-title h3{font-size:clamp(30px,3.6vw,46px);line-height:1.05;color:#fff;margin-top:6px}
 .sec-body{padding:30px 30px 32px;display:flex;flex-direction:column;gap:14px;justify-content:center}
 .sec-body p{font-size:17px;color:var(--ink-soft);line-height:1.5}
@@ -400,7 +401,7 @@ p,li,h4,.t,.tip,.hint{overflow-wrap:break-word}
 .minis{display:grid;grid-template-columns:repeat(auto-fill,minmax(84px,1fr));gap:14px 10px}
 .mini{display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center}
 .mini img,.mini i{width:72px;height:72px;border-radius:50%;object-fit:cover;border:3px solid #fff;box-shadow:0 4px 14px rgba(20,50,35,.18)}
-.mini i{display:grid;place-items:center;font-style:normal;font-weight:800;font-size:24px;color:var(--green-700);background:repeating-linear-gradient(-45deg,#f3f1ea,#f3f1ea 6px,#e9e6dc 6px,#e9e6dc 12px);box-shadow:none;border:2px dashed var(--line)}
+.mini i{display:grid;place-items:center;font-style:normal;font-weight:800;font-size:24px;color:var(--green-700);background:repeating-linear-gradient(-45deg,#f3f5f4,#f3f5f4 6px,#e4e7e5 6px,#e4e7e5 12px);box-shadow:none;border:2px dashed var(--line)}
 .mini b{font-size:13.5px;line-height:1.2;color:var(--green-900)}
 .mini--soon b{color:var(--ink-soft);font-weight:600}
 .minis--chips{display:flex;flex-wrap:wrap;gap:8px}
@@ -416,9 +417,9 @@ p,li,h4,.t,.tip,.hint{overflow-wrap:break-word}
 }
 
 /* ---------- Цвет каждого раздела ---------- */
-.sec-tile--green{--acc:#2d7a52;--acc-bg:#e4f2e8}
-.sec-tile--coral{--acc:#d9604a;--acc-bg:#fdebe5}
-.sec-tile--lilac{--acc:#7a5fa8;--acc-bg:#eee7f6}
+.sec-tile--green{--acc:#2e6347;--acc-bg:#eef6f1}
+.sec-tile--coral{--acc:#575a5d;--acc-bg:#f0f1f2}
+.sec-tile--lilac{--acc:#1d4432;--acc-bg:#e3efe8}
 .sec-tile[class*="sec-tile--"]{border-top:8px solid var(--acc)}
 .sec-tile[class*="sec-tile--"] .sec-body{background:var(--acc-bg)}
 .sec-tile[class*="sec-tile--"] .see{color:var(--acc)}
@@ -426,12 +427,12 @@ p,li,h4,.t,.tip,.hint{overflow-wrap:break-word}
 .sec-tile[class*="sec-tile--"] .sec-media .count{background:var(--acc);color:#fff}
 .sec-tile[class*="sec-tile--"] .mini img{border-color:var(--acc)}
 .sec-tile--coral .minis--chips span{background:#fff;color:var(--acc)}
-.sec-tile--lilac .sec-title .eyebrow{color:#e6dbff}
-.sec-tile--green .sec-title .eyebrow{color:#c9f0d6}
+.sec-tile--lilac .sec-title .eyebrow{color:#d1ecde}
+.sec-tile--green .sec-title .eyebrow{color:#d1ecde}
 /* страницы разделов в цвет своей плитки */
-.theme-green{--acc:#2d7a52;--acc-bg:#e4f2e8}
-.theme-coral{--acc:#d9604a;--acc-bg:#fdebe5}
-.theme-lilac{--acc:#7a5fa8;--acc-bg:#eee7f6}
+.theme-green{--acc:#2e6347;--acc-bg:#eef6f1}
+.theme-coral{--acc:#575a5d;--acc-bg:#f0f1f2}
+.theme-lilac{--acc:#1d4432;--acc-bg:#e3efe8}
 [class^="theme-"] .series-hero--section{background:var(--acc-bg)}
 [class^="theme-"] .series-hero--section .blob1{background:#fff;opacity:.55}
 [class^="theme-"] .series-hero--section h1 em,[class^="theme-"] .series-hero--section .eyebrow{color:var(--acc)}
@@ -445,7 +446,7 @@ p,li,h4,.t,.tip,.hint{overflow-wrap:break-word}
 .ex-topbar .brand,.ex-topbar .brand small,.ex-topbar .topnav a{color:#fff}
 .ex-topbar .brand-mark{background:#fff;color:var(--green-900)}
 .ex-topbar .topnav a:hover{background:rgba(255,255,255,.18)}
-.ex-topbar.solid{background:rgba(251,250,246,.95);border-bottom-color:var(--line)}
+.ex-topbar.solid{background:rgba(255,255,255,.96);border-bottom-color:var(--line)}
 .ex-topbar.solid .brand,.ex-topbar.solid .topnav a{color:var(--green-900)}
 .ex-topbar.solid .brand small{color:var(--ink-soft)}
 .ex-topbar.solid .brand-mark{background:var(--green-900);color:#fff}
@@ -480,7 +481,7 @@ p,li,h4,.t,.tip,.hint{overflow-wrap:break-word}
 .ex-sec h3{text-shadow:0 2px 14px rgba(0,0,0,.35);color:#fff;font-size:clamp(26px,2.6vw,34px);line-height:1.05;margin:12px 0 8px}
 .ex-sec p{font-size:15.5px;color:rgba(255,255,255,.88);line-height:1.45}
 .ex-tag{display:inline-block;padding:6px 12px;border-radius:999px;font-size:12.5px;font-weight:800;color:#fff;background:var(--acc,var(--coral))}
-.ex-sec--green{--acc:#2d7a52}.ex-sec--coral{--acc:#d9604a}.ex-sec--lilac{--acc:#7a5fa8}
+.ex-sec--green{--acc:#2e6347}.ex-sec--coral{--acc:#575a5d}.ex-sec--lilac{--acc:#1d4432}
 .ex-sec{border-bottom:8px solid var(--acc)}
 .ex-more{display:inline-flex;align-items:center;gap:8px;margin-top:14px;font-weight:800}
 
@@ -540,3 +541,14 @@ p,li,h4,.t,.tip,.hint{overflow-wrap:break-word}
   .ex-facts>div,.ex-facts>div:not(:nth-child(3n+1)){padding:20px 0;border-left:0}
   .ex-about-grid,.ex-footer .wrap{grid-template-columns:minmax(0,1fr)}
 }
+
+/* Палитра Visit Estonia: подписи и плашки в один зелёный */
+.ex-kicker{background:var(--mint);color:var(--green-900)}
+.ex-tag{background:var(--green-700)}
+.ex-sec--coral .ex-tag{background:#575a5d}
+.ex-city-region,.ex-facts dt,.eyebrow{color:var(--green-700)}
+.ex-facts{border-top-color:var(--green-700)}
+.ex-banner{background:var(--green-900)}
+.footer{background:var(--green-900)}
+.btn--light{background:var(--mint);color:var(--green-900)}
+.ex-filters a:hover{background:var(--mint);color:var(--green-900)}
