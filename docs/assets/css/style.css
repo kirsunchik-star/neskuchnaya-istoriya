@@ -821,3 +821,4 @@ main#chapters>.chapter:nth-child(even) .rub--fact{background:#fff}
 .rubrics{grid-template-columns:repeat(3,minmax(0,1fr))}
 .rubric .ico-bubble.ico-bubble--txt{font-size:28px;font-weight:800;color:var(--navy);line-height:1}
 @media (max-width:860px){.rubrics{grid-template-columns:minmax(0,1fr)}}
+.ex-head .wow-badge{display:inline-block;font-size:14px;padding:6px 14px;margin-bottom:14px}.wow-big{margin-top:0}
