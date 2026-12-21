@@ -565,6 +565,61 @@ p,li,h4,.t,.tip,.hint{overflow-wrap:break-word}
 .btn--light{background:var(--mint);color:var(--green-900)}
 .ex-filters a:hover{background:var(--mint);color:var(--green-900)}
 
+/* ===== Страница города в стиле Visit Estonia ===== */
+.topbar{background:rgba(255,255,255,.96)}
+.city-hero{position:relative;color:#fff}
+.city-hero .photo{height:min(76vh,700px);min-height:420px}
+.city-hero .photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 35%,rgba(15,35,26,.78) 100%)}
+.hero-text{position:absolute;left:0;right:0;bottom:0;padding-bottom:clamp(28px,6vh,64px)}
+.hero-text .wrap>*{min-width:0}
+.hero-kicker{display:inline-block;background:var(--mint);color:var(--green-900);font-weight:800;font-size:13px;letter-spacing:.12em;text-transform:uppercase;padding:7px 14px;border-radius:6px}
+.hero-kicker:empty{display:none}
+.hero-text h1{font-size:clamp(48px,9vw,120px);font-weight:800;letter-spacing:-.035em;line-height:.95;margin-top:16px;color:#fff;text-shadow:0 2px 24px rgba(0,0,0,.25)}
+.hero-text .sub{margin-top:14px;font-size:clamp(17px,2vw,24px);font-weight:600;max-width:760px;color:#fff;opacity:.95}
+.city-title{display:block;margin-top:0;padding:44px 0 0}
+.badge-blob{color:var(--green-900);background:var(--mint);border-radius:var(--r-md);padding:26px 30px;font-size:19px;line-height:1.5;display:flex;gap:20px;align-items:center;max-width:none}
+.badge-blob::before{display:none}
+.badge-blob .ico{stroke:var(--green-900);width:56px;height:40px;margin:0;flex:none}
+.city-intro{padding:48px 0 44px;border-bottom:1px solid var(--line);margin-bottom:36px}
+.city-intro h2{color:var(--green-900)}
+.cta-bar{border-radius:var(--r-md);background:var(--green-700)}
+.cta-bar:hover{background:var(--green-900)}
+.chapters-nav a.active .n{background:var(--mint);color:var(--green-900)}
+.secrets-counter{background:var(--mint)}
+.chapter{padding:72px 0 20px;border-top:1px solid var(--line)}
+main#chapters>.chapter:first-child{border-top:0}
+.chapter-head .num{color:var(--green-700);font-size:clamp(56px,8vw,104px)}
+.chapter-head h2{color:var(--green-900)}
+.block{background:transparent;box-shadow:none;border-radius:0;padding:36px 0;margin-bottom:0;border-bottom:1px solid var(--line)}
+.block:last-child{border-bottom:0}
+.block .media{border-radius:var(--r-sm)}
+.block .hook{color:var(--green-700)}
+.rub{border-radius:var(--r-sm)}
+.rub--fact{background:var(--mint);border-radius:var(--r-sm)}
+.rub--remember{background:#f0f1f2}
+.manuscript{font-family:inherit;font-style:normal;color:var(--green-900);background:#f0f1f2;border-left-color:var(--green-700);font-size:20px}
+.sign,.sign:nth-child(2),.sign:nth-child(3){border-radius:6px}
+.sign:nth-child(2){background:var(--green-700);box-shadow:0 0 0 2px var(--green-700),0 6px 14px rgba(0,0,0,.12)}
+.sign.on{outline-color:var(--green-700)}
+.fact-card .tap{color:var(--green-700)}
+.fact-card{border-radius:var(--r-sm)}
+.quest-progress .bar i{background:var(--green-700)}
+.quiz-opts button{border-radius:var(--r-sm)}
+.quiz-opts button.wrong{background:#f0f1f2;border-color:#808284}
+.quiz-explain{background:#f0f1f2}
+@media (max-width:860px){
+  .city-hero .photo{height:68vh;min-height:380px}
+  .hero-text h1{font-size:clamp(40px,12vw,72px)}
+  .badge-blob{padding:20px 22px;font-size:17px}
+  .block{padding:28px 0}
+}
+.flip-front .qmark,.flip--card .flip-front .yrs{color:var(--mint)}
+.rub--legend{border-color:#e1e4e2}
+.flip,.flip-front,.flip-back,.person,.tl-card{border-radius:var(--r-sm)}
+.sign{background:var(--green-900);box-shadow:0 0 0 2px var(--green-900),0 6px 14px rgba(0,0,0,.1)}
+.sign:nth-child(3){background:#575a5d;box-shadow:0 0 0 2px #575a5d,0 6px 14px rgba(0,0,0,.1)}
+@media (max-width:860px){.badge-blob .ico{display:none}}
+
 </style>
 </head>
 <body class="theme-lilac">
