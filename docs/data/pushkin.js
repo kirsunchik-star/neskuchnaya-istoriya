@@ -234,7 +234,7 @@ window.CITY = {
               "icon": "star",
               "teaser": "Почему корабельные носы торчат посреди пруда?",
               "text": "Памятник на Большом пруду напоминает о победе русского флота в Чесменском сражении 1770 года. На колонне видны ростры — украшения, похожие на носы кораблей. Морская победа, а вокруг вместо моря — парк.",
-              "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/RUS-2016-Pushkin-Catherine_Park-Chesme_Column.jpg/960px-RUS-2016-Pushkin-Catherine_Park-Chesme_Column.jpg"
+              "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Catherine_-_Parc_-_Tchesm%C3%A9_%2802%29.jpg/960px-Catherine_-_Parc_-_Tchesm%C3%A9_%2802%29.jpg"
             },
             {
               "title": "Китайская деревня",
@@ -1311,9 +1311,9 @@ window.CITY = {
     },
     {
       "what": "Чесменская колонна",
-      "author": "Godot13",
-      "license": "CC BY-SA 4.0",
-      "url": "https://commons.wikimedia.org/wiki/File:RUS-2016-Pushkin-Catherine_Park-Chesme_Column.jpg"
+      "author": "Concierge.2C",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Catherine_-_Parc_-_Tchesm%C3%A9_(02).jpg"
     },
     {
       "what": "Китайская деревня",
