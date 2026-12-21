@@ -995,3 +995,24 @@ main#chapters .rub.rub--think,main#chapters .block .rub.rub--think{background:#f
 /* карточки «Легенда или правда?» (Подземелье): белые, без зелёного */
 .flip:not(.flip--card) .flip-front{background:#fff;color:var(--ink);border:1.5px solid var(--stone)}
 .flip:not(.flip--card) .flip-front .qmark{color:var(--navy)}
+/* ===== Главная: карточки разделов как у Visit Estonia — фото сверху, белая подпись снизу ===== */
+.ex-sec,.ex-secs>.ex-sec:nth-child(2),.ex-secs>.ex-sec:nth-child(3){aspect-ratio:auto;background:#fff;border:0;border-radius:0;color:var(--ink);overflow:visible;display:flex;flex-direction:column}
+.ex-sec-media{position:relative;inset:auto;width:100%;height:auto;aspect-ratio:4/3;border-radius:var(--r-md) var(--r-md) var(--r-md) 72px;overflow:hidden;background:var(--mist)}
+.ex-sec-media>img{position:absolute;inset:0}
+.ex-sec::after{display:none}
+.ex-sec-over{position:static;max-width:none;background:none;border-radius:0;padding:16px 4px 0}
+.ex-sec h3{color:var(--ink);font-size:clamp(22px,2vw,26px);font-weight:500;margin:0 0 6px}
+.ex-sec p{color:var(--ink-soft);font-size:15px}
+.ex-sec .ex-more{color:var(--navy);margin-top:10px}
+.ex-sec .ex-more .ico{stroke:var(--navy)}
+.ex-tag--soon{display:inline-block;margin-bottom:8px;background:var(--p-sun,#fcedc5);color:var(--ink)}
+@media (max-width:860px){.ex-sec,.ex-secs>.ex-sec:nth-child(2),.ex-secs>.ex-sec:nth-child(3){aspect-ratio:auto}}
+/* «Уже можно читать»: полоса прокрутки и стрелки, как у Visit Estonia */
+.ex-cities{scrollbar-width:none}
+.ex-cities::-webkit-scrollbar{display:none}
+.ex-scroll{display:flex;align-items:center;gap:14px;margin-top:6px}
+.ex-scroll-track{flex:1;height:2px;background:var(--line);border-radius:2px;overflow:hidden}
+.ex-scroll-track i{display:block;height:100%;background:var(--ink);border-radius:2px;width:30%;transition:margin-left .15s}
+.ex-scroll-btn{width:40px;height:40px;border-radius:50%;display:grid;place-items:center}
+.ex-scroll-btn .ico{width:22px;height:22px;stroke:var(--ink)}
+.ex-scroll-btn:hover{background:var(--mist)}
