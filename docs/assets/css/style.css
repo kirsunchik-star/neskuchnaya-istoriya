@@ -3,11 +3,11 @@
    ========================================================= */
 :root{
   /* Палитра Visit Estonia (сняты с visitestonia.com): тёмно-синий, светло-голубой, серо-голубой */
-  --navy:#000087; --sky:#d6e6fd; --mist:#e8eef1; --teal:#226281; --stone:#cfd1d2;
-  --green-900:#000087; --green-700:#000087; --green-100:#eef3fd;
-  --coral:#000087; --coral-50:#d6e6fd;
+  --navy:#1f3a5f; --sky:#dfeaf7; --mist:#eef1f4; --teal:#2d6a8e; --mark:#ffe58a; --stone:#cfd1d2;
+  --green-900:#1f3a5f; --green-700:#1f3a5f; --green-100:#f3f7fc;
+  --coral:#1f3a5f; --coral-50:#dfeaf7;
   --lilac:#e8eef1; --lilac-600:#575a5d;
-  --mint:#d6e6fd; --mint-600:#7fa6e0;
+  --mint:#dfeaf7; --mint-600:#9bb5d3;
   --paper:#ffffff; --card:#ffffff;
   --ink:#323334; --ink-soft:#575a5d; --line:#d9dcde;
   --r-lg:32px; --r-md:24px; --r-sm:16px;
@@ -48,7 +48,7 @@ b,strong{color:var(--green-900);font-weight:800}
 .tag--true{background:var(--mint);color:var(--green-900)}
 .tag--partly{background:#e8eef1;color:#575a5d}
 .tag--legend{background:var(--lilac);color:#323334}
-.tag--myth{background:var(--coral-50);color:#000087}
+.tag--myth{background:var(--coral-50);color:#1f3a5f}
 .tag--version,.tag--unknown{background:#eef0ee;color:var(--ink-soft)}
 
 .ico{width:28px;height:28px;stroke:var(--green-900);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
@@ -395,7 +395,7 @@ p,li,h4,.t,.tip,.hint{overflow-wrap:break-word}
 .sec-media .count{position:absolute;z-index:2;top:18px;left:18px;background:#fff;color:var(--green-900);font-size:13px;font-weight:800;padding:7px 14px;border-radius:999px}
 .sec-tile--soon .sec-media .count{background:var(--coral);color:#fff}
 .sec-title{position:absolute;z-index:2;left:26px;right:26px;bottom:24px;color:#fff}
-.sec-title .eyebrow{color:#d6e6fd}
+.sec-title .eyebrow{color:#dfeaf7}
 .sec-title h3{font-size:clamp(30px,3.6vw,46px);line-height:1.05;color:#fff;margin-top:6px}
 .sec-body{padding:30px 30px 32px;display:flex;flex-direction:column;gap:14px;justify-content:center}
 .sec-body p{font-size:17px;color:var(--ink-soft);line-height:1.5}
@@ -419,9 +419,9 @@ p,li,h4,.t,.tip,.hint{overflow-wrap:break-word}
 }
 
 /* ---------- Цвет каждого раздела ---------- */
-.sec-tile--green{--acc:#000087;--acc-bg:#eef3fd}
+.sec-tile--green{--acc:#1f3a5f;--acc-bg:#eef3fd}
 .sec-tile--coral{--acc:#575a5d;--acc-bg:#e8eef1}
-.sec-tile--lilac{--acc:#000087;--acc-bg:#d6e6fd}
+.sec-tile--lilac{--acc:#1f3a5f;--acc-bg:#dfeaf7}
 .sec-tile[class*="sec-tile--"]{border-top:8px solid var(--acc)}
 .sec-tile[class*="sec-tile--"] .sec-body{background:var(--acc-bg)}
 .sec-tile[class*="sec-tile--"] .see{color:var(--acc)}
@@ -429,12 +429,12 @@ p,li,h4,.t,.tip,.hint{overflow-wrap:break-word}
 .sec-tile[class*="sec-tile--"] .sec-media .count{background:var(--acc);color:#fff}
 .sec-tile[class*="sec-tile--"] .mini img{border-color:var(--acc)}
 .sec-tile--coral .minis--chips span{background:#fff;color:var(--acc)}
-.sec-tile--lilac .sec-title .eyebrow{color:#d6e6fd}
-.sec-tile--green .sec-title .eyebrow{color:#d6e6fd}
+.sec-tile--lilac .sec-title .eyebrow{color:#dfeaf7}
+.sec-tile--green .sec-title .eyebrow{color:#dfeaf7}
 /* страницы разделов в цвет своей плитки */
-.theme-green{--acc:#000087;--acc-bg:#eef3fd}
+.theme-green{--acc:#1f3a5f;--acc-bg:#eef3fd}
 .theme-coral{--acc:#575a5d;--acc-bg:#e8eef1}
-.theme-lilac{--acc:#000087;--acc-bg:#d6e6fd}
+.theme-lilac{--acc:#1f3a5f;--acc-bg:#dfeaf7}
 [class^="theme-"] .series-hero--section{background:var(--acc-bg)}
 [class^="theme-"] .series-hero--section .blob1{background:#fff;opacity:.55}
 [class^="theme-"] .series-hero--section h1 em,[class^="theme-"] .series-hero--section .eyebrow{color:var(--acc)}
@@ -483,7 +483,7 @@ p,li,h4,.t,.tip,.hint{overflow-wrap:break-word}
 .ex-sec h3{text-shadow:0 2px 14px rgba(0,0,0,.35);color:#fff;font-size:clamp(26px,2.6vw,34px);line-height:1.05;margin:12px 0 8px}
 .ex-sec p{font-size:15.5px;color:rgba(255,255,255,.88);line-height:1.45}
 .ex-tag{display:inline-block;padding:6px 12px;border-radius:999px;font-size:12.5px;font-weight:800;color:#fff;background:var(--acc,var(--coral))}
-.ex-sec--green{--acc:#000087}.ex-sec--coral{--acc:#575a5d}.ex-sec--lilac{--acc:#000087}
+.ex-sec--green{--acc:#1f3a5f}.ex-sec--coral{--acc:#575a5d}.ex-sec--lilac{--acc:#1f3a5f}
 .ex-sec{border-bottom:8px solid var(--acc)}
 .ex-more{display:inline-flex;align-items:center;gap:8px;margin-top:14px;font-weight:800}
 
@@ -622,7 +622,7 @@ b,strong{color:var(--ink);font-weight:700}
 
 /* кнопки как у VE: капсула, капслок, синий */
 .btn{background:var(--navy);color:#fff;text-transform:uppercase;font-size:14px;letter-spacing:.5px;font-weight:700;padding:13px 26px}
-.btn:hover{box-shadow:none;transform:none;background:#00006a}
+.btn:hover{box-shadow:none;transform:none;background:#16304f}
 .btn--ghost,.btn--light{background:#fff;color:var(--navy);border:2px solid var(--navy)}
 .btn--ghost:hover,.btn--light:hover{background:var(--sky)}
 
@@ -715,10 +715,10 @@ b,strong{color:var(--ink);font-weight:700}
 .city-intro{border-bottom:0}
 .city-intro h2{font-size:32px;color:var(--ink)}
 .cta-bar{background:var(--sky);color:var(--ink);border-radius:var(--org1)}
-.cta-bar:hover{background:#cadcf8}
+.cta-bar:hover{background:#d2e2f3}
 .cta-bar .big{color:var(--navy);font-weight:500}
 .cta-bar .ico{stroke:var(--navy)}
-.cta-bar .sep{background:rgba(0,0,135,.25)}
+.cta-bar .sep{background:rgba(31,58,95,.25)}
 .chapters-nav a{border-color:var(--stone);color:var(--ink)}
 .chapters-nav a.active{background:var(--navy);border-color:var(--navy)}
 .chapters-nav a .n,.chapters-nav a.active .n{background:var(--sky);color:var(--navy)}
@@ -822,3 +822,21 @@ main#chapters>.chapter:nth-child(even) .rub--fact{background:#fff}
 .rubric .ico-bubble.ico-bubble--txt{font-size:28px;font-weight:800;color:var(--navy);line-height:1}
 @media (max-width:860px){.rubrics{grid-template-columns:minmax(0,1fr)}}
 .ex-head .wow-badge{display:inline-block;font-size:14px;padding:6px 14px;margin-bottom:14px}.wow-big{margin-top:0}
+
+/* Вариант A «Ночное море»: белый фон, голубой только акцентом, жёлтый маркер */
+main#chapters>.chapter:nth-child(even){background:transparent;box-shadow:none;clip-path:none}
+.chapter{border-top:1px solid var(--line)}
+main#chapters>.chapter:first-child{border-top:0}
+.rub--fact,main#chapters>.chapter:nth-child(even) .rub--fact{background:#fff;border:1.5px solid var(--line);border-left:6px solid var(--teal);border-radius:var(--r-sm)}
+.rub--remember{background:#fff;border:1.5px solid var(--line);border-radius:var(--r-sm)}
+.rub--think{background:var(--sky);border:0}
+.cta-bar{background:#fff;border:1.5px solid var(--line)}
+.cta-bar:hover{background:var(--green-100)}
+.block .hook{font-weight:600}
+.text strong,.block .text b.mk{font-weight:800;color:var(--ink);background:linear-gradient(transparent 55%,var(--mark) 55%);padding:0 2px}
+.ex #facts{background:#fff;box-shadow:none;clip-path:none;border-top:1px solid var(--line)}
+.wow{border:1.5px solid var(--line)}
+.wow-big{color:var(--navy)}
+.wow-big::after{content:"";display:block;width:56px;height:8px;background:var(--mark);border-radius:4px;margin-top:10px}
+.rubric,.rubric:nth-child(even){background:#fff;border:1.5px solid var(--line)}
+.rubric .ico-bubble{background:var(--sky)}
