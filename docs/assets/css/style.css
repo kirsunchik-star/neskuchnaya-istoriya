@@ -990,3 +990,8 @@ main#chapters .rub.rub--legend,main#chapters .block .rub.rub--legend{background:
 main#chapters .rub.rub--time,main#chapters .block .rub.rub--time{background:#fff!important;border-color:var(--navy)!important}
 main#chapters .rub.rub--think,main#chapters .block .rub.rub--think{background:#fff!important;border-color:var(--navy)!important;border-style:dashed!important}
 .rub strong{font-weight:800;color:var(--ink)}
+/* «Найди сам» — мягкий оранжевый, как табличка «Киргетова» */
+:root{--rub-find:#fde3cf;--rub-find-b:#f2a873}
+/* карточки «Легенда или правда?» (Подземелье): белые, без зелёного */
+.flip:not(.flip--card) .flip-front{background:#fff;color:var(--ink);border:1.5px solid var(--stone)}
+.flip:not(.flip--card) .flip-front .qmark{color:var(--navy)}
