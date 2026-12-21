@@ -796,6 +796,44 @@ main#chapters>.chapter:nth-child(even) .rub--fact{background:#fff}
 .chapter-head h2,.city-intro h2,.finale h2,.series-hero--section h1{color:var(--ink)}
 .ex-credit{font-size:12.5px;margin-top:12px;color:var(--ink-soft)}.ex-footer .ex-credit a{display:inline;font-weight:400;color:var(--ink-soft);text-decoration:underline}
 
+/* Главная: единые рубрики, «вау»-факты, плашка квеста */
+.rubric{background:var(--sky);border:0;border-radius:var(--org1)}
+.rubric:nth-child(even){background:var(--mist);border-radius:var(--org3)}
+.rubric .ico-bubble{background:#fff}
+.rubric .ico-bubble .ico{stroke:var(--navy)}
+.ico-bubble--txt{color:var(--navy);font-weight:800;font-size:26px}
+.rubric h3{font-weight:700;color:var(--ink)}
+
+.wow-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.wow{position:relative;background:#fff;border-radius:var(--org1);padding:26px 26px 22px;display:flex;flex-direction:column;gap:10px;transition:transform .2s}
+.wow:nth-child(3n+2){border-radius:var(--org2)}
+.wow:nth-child(3n){border-radius:var(--org3)}
+.wow:hover{transform:translateY(-4px) rotate(-.4deg)}
+.wow-badge{align-self:flex-start;background:var(--navy);color:#fff;font-size:12.5px;font-weight:700;padding:5px 12px;border-radius:100px;letter-spacing:.02em}
+.wow-big{font-size:clamp(38px,4vw,54px);font-weight:300;color:var(--navy);line-height:1;letter-spacing:-.02em;margin-top:6px}
+.wow p{font-size:18px;line-height:1.4;color:var(--ink)}
+.wow-city{margin-top:auto;padding-top:8px;font-size:14px;font-weight:700;color:var(--teal)}
+
+.quest-plaque{display:flex;align-items:center;gap:28px;background:var(--sky);border-radius:var(--org4);padding:30px 36px}
+.qp-ico{flex:none;width:72px;height:72px;border-radius:50%;background:#fff;display:grid;place-items:center}
+.qp-ico .ico{width:36px;height:36px;stroke:var(--navy)}
+.qp-text{flex:1;min-width:0}
+.qp-text h2{font-size:clamp(24px,2.6vw,32px);font-weight:300;line-height:1.2}
+.qp-text p{margin-top:6px;color:var(--ink)}
+.quest-plaque .btn{flex:none}
+
+.ex-hero::after{background:linear-gradient(90deg,rgba(0,0,30,.62) 0%,rgba(0,0,30,.45) 45%,rgba(0,0,30,.1) 80%),linear-gradient(180deg,rgba(0,0,0,0) 50%,rgba(0,0,0,.35) 100%)}
+.ex-hero h1,.ex-hero p,.ex-kicker,.ex-age{text-shadow:0 1px 12px rgba(0,0,0,.35)}
+.ex-hero p{color:#fff}
+@media (max-width:860px){
+  .wow-grid{grid-template-columns:minmax(0,1fr)}
+  .quest-plaque{flex-direction:column;align-items:flex-start;padding:26px 22px}
+  .ex-hero::after{background:linear-gradient(180deg,rgba(0,0,30,.5) 0%,rgba(0,0,30,.55) 100%)}
+}
+.rubrics{grid-template-columns:repeat(3,minmax(0,1fr))}
+.rubric .ico-bubble.ico-bubble--txt{font-size:28px;font-weight:800;color:var(--navy);line-height:1}
+@media (max-width:860px){.rubrics{grid-template-columns:minmax(0,1fr)}}
+
 </style>
 </head>
 <body class="theme-coral">
