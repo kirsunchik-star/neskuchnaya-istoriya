@@ -1028,3 +1028,22 @@ main#chapters .rub.rub--think,main#chapters .block .rub.rub--think{background:#f
 .ex-places .ex-scroll-track{background:rgba(50,51,52,.2)}
 .ex-places .ex-scroll-btn:hover{background:rgba(255,255,255,.6)}
 @media (max-width:600px){.ex-place-tab{font-size:17px;padding:14px 22px 12px 18px}}
+/* ===== Главная: факты — шесть разных светлых цветов, одна форма ===== */
+.wow,.wow:nth-child(n){border-radius:var(--r-md)!important;border:1.5px solid transparent}
+.wow:nth-child(1){background:var(--rub-rem);border-color:var(--rub-rem-b)}
+.wow:nth-child(2){background:var(--rub-fact);border-color:var(--rub-fact-b)}
+.wow:nth-child(3){background:var(--p-sky);border-color:#9fc0f0}
+.wow:nth-child(4){background:var(--rub-legend);border-color:var(--rub-legend-b)}
+.wow:nth-child(5){background:var(--rub-find);border-color:var(--rub-find-b)}
+.wow:nth-child(6){background:#d4eef0;border-color:#8ccfd4}
+/* «Как читать»: та же форма и те же цвета, что у рубрик на страницах городов */
+.rubric,.rubric:nth-child(n){border-radius:var(--r-md)!important;border:1.5px solid}
+.rubric:nth-child(1){background:var(--rub-fact);border-color:var(--rub-fact-b)}
+.rubric:nth-child(2){background:var(--rub-legend);border-color:var(--rub-legend-b)}
+.rubric:nth-child(3){background:#fff;border-color:var(--navy)}
+.rubric:nth-child(4){background:var(--rub-find);border-color:var(--rub-find-b)}
+.rubric:nth-child(5){background:var(--rub-rem);border-color:var(--rub-rem-b)}
+.rubric:nth-child(6){background:#fff;border-color:var(--navy);border-style:dashed}
+.rubric:nth-child(3) .ico-bubble,.rubric:nth-child(6) .ico-bubble{background:var(--mist)}
+.rubric .ico-bubble .ico{stroke:var(--ico-ink)}
+.rubric .ico-bubble.ico-bubble--txt{color:var(--ico-ink)}
