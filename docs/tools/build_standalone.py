@@ -24,18 +24,14 @@ def inline(html, base, link_map):
         html = html.replace(f'href="{a}', f'href="{b}')
     return html
 
-g = inline((ROOT / "gatchina/index.html").read_text(encoding="utf-8"), ROOT / "gatchina", {"../index.html": "index.html"})
-(OUT / "gatchina.html").write_text(g, encoding="utf-8")
-pu = inline((ROOT / "pushkin/index.html").read_text(encoding="utf-8"), ROOT / "pushkin", {"../index.html": "index.html"})
-(OUT / "pushkin.html").write_text(pu, encoding="utf-8")  # фото Пушкина грузятся с Wikimedia Commons
-kr = inline((ROOT / "kronstadt/index.html").read_text(encoding="utf-8"), ROOT / "kronstadt", {"../index.html": "index.html"})
-(OUT / "kronstadt.html").write_text(kr, encoding="utf-8")  # фото Кронштадта грузятся с Wikimedia Commons
-pe = inline((ROOT / "peterhof/index.html").read_text(encoding="utf-8"), ROOT / "peterhof", {"../index.html": "index.html"})
-(OUT / "peterhof.html").write_text(pe, encoding="utf-8")  # фото Петергофа грузятся с Wikimedia Commons
-vy = inline((ROOT / "vyborg/index.html").read_text(encoding="utf-8"), ROOT / "vyborg", {"../index.html": "index.html"})
-(OUT / "vyborg.html").write_text(vy, encoding="utf-8")  # фото Выборга грузятся с Wikimedia Commons
-sl = inline((ROOT / "staraya-ladoga/index.html").read_text(encoding="utf-8"), ROOT / "staraya-ladoga", {"../index.html": "index.html"})
-(OUT / "staraya-ladoga.html").write_text(sl, encoding="utf-8")  # фото Старой Ладоги грузятся с Wikimedia Commons
-h = inline((ROOT / "index.html").read_text(encoding="utf-8"), ROOT, {"gatchina/index.html": "gatchina.html", "pushkin/index.html": "pushkin.html", "kronstadt/index.html": "kronstadt.html", "peterhof/index.html": "peterhof.html", "vyborg/index.html": "vyborg.html", "staraya-ladoga/index.html": "staraya-ladoga.html"})
+SECTIONS = ["lenoblast", "spb", "ancient"]
+CITIES = ["gatchina", "pushkin", "kronstadt", "peterhof", "vyborg", "staraya-ladoga"]  # фото всех городов, кроме Гатчины, грузятся с Wikimedia Commons
+# ссылки между страницами: в standalone/ все файлы лежат рядом
+up = {"../index.html": "index.html"}
+up.update({f"../{x}/index.html": f"{x}.html" for x in SECTIONS + CITIES})
+for x in SECTIONS + CITIES:
+    html = inline((ROOT / x / "index.html").read_text(encoding="utf-8"), ROOT / x, up)
+    (OUT / f"{x}.html").write_text(html, encoding="utf-8")
+h = inline((ROOT / "index.html").read_text(encoding="utf-8"), ROOT, {f"{x}/index.html": f"{x}.html" for x in SECTIONS + CITIES})
 (OUT / "index.html").write_text(h, encoding="utf-8")
 print("готово:", OUT)
