@@ -10,6 +10,15 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/css/style.css?v=20261221i">
+<style>
+/* Башню и колонну показываем полностью, не искажая пропорции. */
+.park-card .ph img[alt="Белая башня"],
+.park-card .ph img[alt="Чесменская колонна"] {
+  object-fit: contain;
+  object-position: center;
+  background: #f3f1e9;
+}
+</style>
 </head>
 <body>
 
@@ -86,7 +95,7 @@
   </div>
 </footer>
 
-<script src="../data/pushkin.js?v=20261221photos"></script>
+<script src="../data/pushkin.js?v=20261221photo-fit"></script>
 <script src="../assets/js/site.js?v=20261221i"></script>
 <script src="../assets/js/fontsize.js?v=20261221i"></script>
 </body>
