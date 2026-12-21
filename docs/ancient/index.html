@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Древние города России — Нескучная история городов</title>
+<meta name="claude:search" content="Раздел «Древние города России» серии «Нескучная история городов»: карточки городов с фото и кратким описанием.">
+<meta name="description" content="Древние города России в серии «Нескучная история городов»: Старая Ладога и скоро Великий Новгород, Псков и Изборск.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="../index.html"><span class="brand-mark">НИ</span><span>Нескучная история<small>городов</small></span></a>
+    <nav class="topnav" aria-label="Разделы"><a href="../index.html">Все разделы</a><a href="../lenoblast/index.html">Ленобласть</a><a href="../spb/index.html">Петербург</a><a href="../ancient/index.html">Древние города</a></nav>
+  </div>
+  <div class="progress" aria-hidden="true"></div>
+</header>
+
+<section class="series-hero series-hero--section">
+  <div class="blob1"></div>
+  <div class="wrap">
+    <a class="back" href="../index.html">← Все разделы</a>
+    <span class="eyebrow">Раздел 3</span>
+    <h1 style="margin-top:14px"><em>Древние</em> города России</h1>
+    <p class="lead">Самые старые города страны: здесь начиналась история Руси. Варяги, князья, летописи и находки археологов.</p>
+  </div>
+</section>
+
+<section class="wrap block-region">
+  <div class="section-head"><div><span class="eyebrow">Уже можно читать</span><h2>Города</h2></div></div>
+  <div class="cities">
+    <a class="city-card" href="../staraya-ladoga/index.html">
+      <div class="pic"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Staraya_Ladoga_Fortress_P7103780_2200.jpg/1280px-Staraya_Ladoga_Fortress_P7103780_2200.jpg" alt="Староладожская крепость на берегу Волхова"></div>
+      <div class="body">
+        <span class="eyebrow">Ленинградская область · река Волхов</span>
+        <h3>Старая Ладога</h3>
+        <p>Город, который старше Руси: год рождения по кольцам деревьев, варяги и Рюрик, могила Вещего Олега и фрески XII века.</p>
+      </div>
+    </a>
+    <div class="city-card city-card--soon city-card--mini"><span class="tag tag--soon">Скоро</span><h3>Великий Новгород</h3><p class="note">Вече, берестяные грамоты и кремль на Волхове. Текст уже готовится.</p></div>
+    <div class="city-card city-card--soon city-card--mini"><span class="tag tag--soon">Скоро</span><h3>Псков</h3><p class="note">Кром, псковские стены и древние храмы.</p></div>
+    <div class="city-card city-card--soon city-card--mini"><span class="tag tag--soon">Скоро</span><h3>Изборск</h3><p class="note">Одна из самых древних крепостей Северо-Запада.</p></div>
+  </div>
+</section>
+
+<section class="wrap block-region">
+  <div class="section-head"><div><span class="eyebrow">Дальше</span><h2>Кто следующий?</h2></div></div>
+  <ul class="chips"><li>Ростов Великий</li><li>Суздаль</li><li>Владимир</li><li>Муром</li><li>Смоленск</li></ul>
+</section>
+
+<footer class="footer">
+  <div class="wrap">
+    <span>Нескучная история городов · Древние города России</span>
+    <a href="../index.html">← Все разделы</a>
+  </div>
+</footer>
+
+<script>
+  const bar = document.querySelector(".progress");
+  addEventListener("scroll", () => { const h = document.documentElement; bar.style.width = (h.scrollTop / Math.max(1, h.scrollHeight - h.clientHeight)) * 100 + "%"; }, { passive: true });
+</script>
+<script src="../assets/js/fontsize.js"></script>
+</body>
+</html>

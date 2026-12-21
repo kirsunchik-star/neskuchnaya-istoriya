@@ -27,6 +27,7 @@
 
 window.CITY = {
   "slug": "peterhof",
+  "region": "Пригороды Петербурга",
   "number": "4",
   "name": "Петергоф",
   "tagline": "Столица фонтанов",

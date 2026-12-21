@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Города Ленинградской области — Нескучная история городов</title>
+<meta name="claude:search" content="Раздел «Города Ленинградской области» серии «Нескучная история городов»: карточки городов с фото и кратким описанием.">
+<meta name="description" content="Города Ленинградской области в серии «Нескучная история городов»: Гатчина, Выборг и места, куда съездить на день.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="../index.html"><span class="brand-mark">НИ</span><span>Нескучная история<small>городов</small></span></a>
+    <nav class="topnav" aria-label="Разделы"><a href="../index.html">Все разделы</a><a href="../lenoblast/index.html">Ленобласть</a><a href="../spb/index.html">Петербург</a><a href="../ancient/index.html">Древние города</a></nav>
+  </div>
+  <div class="progress" aria-hidden="true"></div>
+</header>
+
+<section class="series-hero series-hero--section">
+  <div class="blob1"></div>
+  <div class="wrap">
+    <a class="back" href="../index.html">← Все разделы</a>
+    <span class="eyebrow">Раздел 1</span>
+    <h1 style="margin-top:14px">Города <em>Ленинградской области</em></h1>
+    <p class="lead">Императорские дворцы, средневековые замки и крепости, которые веками охраняли северо-запад страны.</p>
+  </div>
+</section>
+
+<section class="wrap block-region">
+  <div class="section-head"><div><span class="eyebrow">Уже можно читать</span><h2>Города</h2></div></div>
+  <div class="cities">
+    <a class="city-card" href="../gatchina/index.html">
+      <div class="pic"><img src="../assets/img/gatchina/p01_palace_lake.jpg" alt="Гатчинский дворец"></div>
+      <div class="body">
+        <span class="eyebrow">Ленинградская область</span>
+        <h3>Гатчина</h3>
+        <p>Город с секретами: подземный ход, дворец из земли, подводная лодка на педалях и первые военные лётчики.</p>
+      </div>
+    </a>
+    <a class="city-card" href="../vyborg/index.html">
+      <div class="pic"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Vyborg_06-2012_Castle_01.jpg/1280px-Vyborg_06-2012_Castle_01.jpg" alt="Выборгский замок с башней Святого Олафа"></div>
+      <div class="body">
+        <span class="eyebrow">Ленинградская область · Выборгский залив</span>
+        <h3>Выборг</h3>
+        <p>Замок на краю залива: башня Святого Олафа, загадочный «Выборгский гром», город трёх стран и парк из гранитных скал.</p>
+      </div>
+    </a>
+    <div class="city-card city-card--soon city-card--mini"><span class="tag tag--soon">Скоро</span><h3>Шлиссельбург</h3><p class="note">Крепость Орешек на острове в истоке Невы.</p></div>
+    <div class="city-card city-card--soon city-card--mini"><span class="tag tag--soon">Скоро</span><h3>Тихвин</h3><p class="note">Монастырь, дом-музей Римского-Корсакова и древний торговый путь.</p></div>
+    <div class="city-card city-card--soon city-card--mini"><span class="tag tag--soon">Скоро</span><h3>Ивангород</h3><p class="note">Крепость напротив эстонской Нарвы, через реку.</p></div>
+    <div class="city-card city-card--soon city-card--mini"><span class="tag tag--soon">Скоро</span><h3>Приозерск</h3><p class="note">Крепость Корела на берегу Вуоксы.</p></div>
+  </div>
+</section>
+
+<section class="wrap block-region">
+  <div class="section-head"><div><span class="eyebrow">Скоро</span><h2>Куда съездить в Ленобласти</h2></div></div>
+  <p class="region-lead">Места, ради которых стоит выбраться за город на день: крепости, пещеры, озёра и леса. Каждое получит свою страницу с историей и маршрутом.</p>
+  <ul class="chips"><li>Крепость Копорье</li><li>Саблинские пещеры</li><li>Линдуловская роща</li><li>Дорога жизни</li><li>Лодейное Поле и Свирь</li><li>Вепсский лес</li><li>Монастыри Тихвина</li><li>Парк Монрепо в Выборге</li></ul>
+</section>
+
+<footer class="footer">
+  <div class="wrap">
+    <span>Нескучная история городов · Города Ленинградской области</span>
+    <a href="../index.html">← Все разделы</a>
+  </div>
+</footer>
+
+<script>
+  const bar = document.querySelector(".progress");
+  addEventListener("scroll", () => { const h = document.documentElement; bar.style.width = (h.scrollTop / Math.max(1, h.scrollHeight - h.clientHeight)) * 100 + "%"; }, { passive: true });
+</script>
+<script src="../assets/js/fontsize.js"></script>
+</body>
+</html>

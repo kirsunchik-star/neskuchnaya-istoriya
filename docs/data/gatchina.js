@@ -28,6 +28,7 @@ const IMG = {
 
 window.CITY = {
   slug: "gatchina",
+  region: "Ленинградская область",
   number: "1",
   name: "Гатчина",
   tagline: "Город с секретами",
