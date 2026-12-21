@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css?v=20261221e">
+<link rel="stylesheet" href="assets/css/style.css?v=20261221f">
 </head>
 <body class="ex">
 
@@ -42,22 +42,14 @@
   </div>
 </section>
 
-<section class="wrap ex-block" id="sections">
-  <div class="ex-head"><h2>Куда отправимся?</h2><p>Три больших раздела. Выбирай любой — в каждом свои тайны.</p></div>
-  <div class="ex-secs">
-    <a class="ex-sec ex-sec--green" href="lenoblast/index.html">
-        <div class="ex-sec-media"><img src="assets/img/gatchina/p01_palace_lake.jpg" alt="Гатчинский дворец над озером"></div>
-        <div class="ex-sec-over"><h3>Пригороды Петербурга и Ленобласть</h3><p>Дворцы, фонтаны, морская крепость и средневековый замок.</p><span class="ex-more">Открыть <svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M4 24h38M32 14l10 10-10 10"/></svg></span></div>
-      </a>
-    <a class="ex-sec ex-sec--coral" href="spb/index.html">
-        <div class="ex-sec-media"><img src="assets/img/spb/peter_paul_fortress.jpg" alt="Петропавловская крепость над Невой" style="object-position:50% 40%"></div>
-        <div class="ex-sec-over"><span class="ex-tag ex-tag--soon">Скоро</span><h3>Санкт-Петербург</h3><p>Сам город, район за районом: от Петропавловки до окраин.</p><span class="ex-more">Открыть <svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M4 24h38M32 14l10 10-10 10"/></svg></span></div>
-      </a>
-    <a class="ex-sec ex-sec--lilac" href="ancient/index.html">
-        <div class="ex-sec-media"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Staraya_Ladoga_Fortress_P7103780_2200.jpg/1280px-Staraya_Ladoga_Fortress_P7103780_2200.jpg" alt="Староладожская крепость"></div>
-        <div class="ex-sec-over"><h3>Древние города России</h3><p>Варяги, князья и летописи. Здесь начиналась Русь.</p><span class="ex-more">Открыть <svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M4 24h38M32 14l10 10-10 10"/></svg></span></div>
-      </a>
+<section class="ex-block ex-places" id="sections">
+  <div class="wrap ex-head"><h2>Куда отправимся?</h2><p>Три больших раздела. Выбирай любой — в каждом свои тайны.</p></div>
+  <div class="ex-place-row" id="sec-row">
+    <a class="ex-place" href="lenoblast/index.html"><img src="assets/img/gatchina/p01_palace_lake.jpg" alt="Гатчинский дворец над озером"><span class="ex-place-tab">Пригороды и Ленобласть</span></a>
+    <a class="ex-place" href="spb/index.html"><img src="assets/img/spb/peter_paul_fortress.jpg" alt="Петропавловская крепость над Невой" style="object-position:50% 40%"><span class="ex-place-tab"><span class="ex-tag ex-tag--soon">Скоро</span>Санкт-Петербург</span></a>
+    <a class="ex-place" href="ancient/index.html"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Staraya_Ladoga_Fortress_P7103780_2200.jpg/1280px-Staraya_Ladoga_Fortress_P7103780_2200.jpg" alt="Староладожская крепость"><span class="ex-place-tab">Древние города России</span></a>
   </div>
+  <div class="wrap ex-scroll" data-for="#sec-row"><div class="ex-scroll-track"><i></i></div><button type="button" class="ex-scroll-btn" data-d="-1" aria-label="Назад"><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M44 24H6M16 14 6 24l10 10"/></svg></button><button type="button" class="ex-scroll-btn" data-d="1" aria-label="Вперёд"><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M4 24h38M32 14l10 10-10 10"/></svg></button></div>
 </section>
 
 <section class="ex-block ex-cities-wrap" id="cities">
@@ -159,26 +151,26 @@
 </footer>
 
 <script>
-  (function () {
-    const row = document.querySelector(".ex-cities"), thumb = document.querySelector(".ex-scroll-track i");
+  document.querySelectorAll(".ex-scroll").forEach((ctl) => {
+    const row = document.querySelector(ctl.dataset.for || ".ex-cities"), thumb = ctl.querySelector(".ex-scroll-track i");
     if (!row || !thumb) return;
     const upd = () => {
-      const vis = row.clientWidth / row.scrollWidth, max = row.scrollWidth - row.clientWidth;
-      thumb.style.width = Math.max(10, vis * 100) + "%";
-      thumb.style.marginLeft = (max > 0 ? (row.scrollLeft / max) * (100 - Math.max(10, vis * 100)) : 0) + "%";
+      const vis = Math.min(1, row.clientWidth / row.scrollWidth), max = row.scrollWidth - row.clientWidth, w = Math.max(10, vis * 100);
+      thumb.style.width = w + "%";
+      thumb.style.marginLeft = (max > 0 ? (row.scrollLeft / max) * (100 - w) : 0) + "%";
     };
-    row.addEventListener("scroll", upd, { passive: true }); addEventListener("resize", upd); upd();
-    document.querySelectorAll(".ex-scroll-btn").forEach((b) => b.addEventListener("click", () => {
-      const card = row.querySelector(".ex-city"); const step = card ? card.getBoundingClientRect().width + 22 : 300;
+    row.addEventListener("scroll", upd, { passive: true }); addEventListener("resize", upd); addEventListener("load", upd); upd();
+    ctl.querySelectorAll(".ex-scroll-btn").forEach((b) => b.addEventListener("click", () => {
+      const card = row.firstElementChild; const step = card ? card.getBoundingClientRect().width + 20 : 300;
       row.scrollBy({ left: step * +b.dataset.d, behavior: "smooth" });
     }));
-  })();
+  });
 </script>
 <script>
   const bar = document.querySelector(".progress");
   const top_ = document.querySelector(".ex-topbar");
   addEventListener("scroll", () => { const h = document.documentElement; bar.style.width = (h.scrollTop / Math.max(1, h.scrollHeight - h.clientHeight)) * 100 + "%"; top_.classList.toggle("solid", h.scrollTop > 40); }, { passive: true });
 </script>
-<script src="assets/js/fontsize.js?v=20261221e"></script>
+<script src="assets/js/fontsize.js?v=20261221f"></script>
 </body>
 </html>
