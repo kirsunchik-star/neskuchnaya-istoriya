@@ -378,3 +378,61 @@ p,li,h4,.t,.tip,.hint{overflow-wrap:break-word}
 .series-hero--section h1{font-size:clamp(38px,6vw,72px)}
 .back{display:table;margin-bottom:18px;font-weight:700;text-decoration:none;color:var(--green-700)}
 @media (max-width:860px){.about-grid{grid-template-columns:minmax(0,1fr)}}
+
+/* ---------- Главная: большие наглядные разделы ---------- */
+.sec-tiles{display:grid;gap:30px;padding-bottom:60px}
+.sec-tile{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);background:var(--card);border-radius:var(--r-lg);overflow:hidden;box-shadow:var(--shadow);text-decoration:none;color:inherit;transition:transform .2s}
+.sec-tile:nth-child(even){grid-template-columns:minmax(0,1fr) minmax(0,1.35fr)}
+.sec-tile:nth-child(even) .sec-media{order:2}
+.sec-tile:hover{transform:translateY(-4px)}
+.sec-media{position:relative;min-height:380px;overflow:hidden;background:var(--mint)}
+.sec-media>img,.sec-media>.skyline{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.sec-tile:hover .sec-media>img{transform:scale(1.04)}
+.sec-media::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,30,20,0) 40%,rgba(10,30,20,.78) 100%)}
+.sec-media .count{position:absolute;z-index:2;top:18px;left:18px;background:#fff;color:var(--green-900);font-size:13px;font-weight:800;padding:7px 14px;border-radius:999px}
+.sec-tile--soon .sec-media .count{background:var(--coral);color:#fff}
+.sec-title{position:absolute;z-index:2;left:26px;right:26px;bottom:24px;color:#fff}
+.sec-title .eyebrow{color:#ffd9cd}
+.sec-title h3{font-size:clamp(30px,3.6vw,46px);line-height:1.05;color:#fff;margin-top:6px}
+.sec-body{padding:30px 30px 32px;display:flex;flex-direction:column;gap:14px;justify-content:center}
+.sec-body p{font-size:17px;color:var(--ink-soft);line-height:1.5}
+.sec-body .see{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--green-700)}
+.minis{display:grid;grid-template-columns:repeat(auto-fill,minmax(84px,1fr));gap:14px 10px}
+.mini{display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center}
+.mini img,.mini i{width:72px;height:72px;border-radius:50%;object-fit:cover;border:3px solid #fff;box-shadow:0 4px 14px rgba(20,50,35,.18)}
+.mini i{display:grid;place-items:center;font-style:normal;font-weight:800;font-size:24px;color:var(--green-700);background:repeating-linear-gradient(-45deg,#f3f1ea,#f3f1ea 6px,#e9e6dc 6px,#e9e6dc 12px);box-shadow:none;border:2px dashed var(--line)}
+.mini b{font-size:13.5px;line-height:1.2;color:var(--green-900)}
+.mini--soon b{color:var(--ink-soft);font-weight:600}
+.minis--chips{display:flex;flex-wrap:wrap;gap:8px}
+.minis--chips span{padding:8px 14px;border-radius:999px;background:var(--mint);font-weight:700;font-size:14px;color:var(--green-900)}
+.sec-go{align-self:flex-start;margin-top:6px}
+@media (max-width:860px){
+  .sec-tile,.sec-tile:nth-child(even){grid-template-columns:minmax(0,1fr)}
+  .sec-tile:nth-child(even) .sec-media{order:0}
+  .sec-media{min-height:260px}
+  .sec-body{padding:22px 20px 26px}
+  .mini img,.mini i{width:60px;height:60px}
+  .minis{grid-template-columns:repeat(auto-fill,minmax(70px,1fr))}
+}
+
+/* ---------- Цвет каждого раздела ---------- */
+.sec-tile--green{--acc:#2d7a52;--acc-bg:#e4f2e8}
+.sec-tile--coral{--acc:#d9604a;--acc-bg:#fdebe5}
+.sec-tile--lilac{--acc:#7a5fa8;--acc-bg:#eee7f6}
+.sec-tile[class*="sec-tile--"]{border-top:8px solid var(--acc)}
+.sec-tile[class*="sec-tile--"] .sec-body{background:var(--acc-bg)}
+.sec-tile[class*="sec-tile--"] .see{color:var(--acc)}
+.sec-tile[class*="sec-tile--"] .sec-go{background:var(--acc)}
+.sec-tile[class*="sec-tile--"] .sec-media .count{background:var(--acc);color:#fff}
+.sec-tile[class*="sec-tile--"] .mini img{border-color:var(--acc)}
+.sec-tile--coral .minis--chips span{background:#fff;color:var(--acc)}
+.sec-tile--lilac .sec-title .eyebrow{color:#e6dbff}
+.sec-tile--green .sec-title .eyebrow{color:#c9f0d6}
+/* страницы разделов в цвет своей плитки */
+.theme-green{--acc:#2d7a52;--acc-bg:#e4f2e8}
+.theme-coral{--acc:#d9604a;--acc-bg:#fdebe5}
+.theme-lilac{--acc:#7a5fa8;--acc-bg:#eee7f6}
+[class^="theme-"] .series-hero--section{background:var(--acc-bg)}
+[class^="theme-"] .series-hero--section .blob1{background:#fff;opacity:.55}
+[class^="theme-"] .series-hero--section h1 em,[class^="theme-"] .series-hero--section .eyebrow{color:var(--acc)}
+[class^="theme-"] .progress{background:var(--acc)}
