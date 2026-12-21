@@ -11,83 +11,132 @@
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/style.css">
 </head>
-<body>
+<body class="ex">
 
-<header class="topbar">
+<header class="topbar ex-topbar">
   <div class="wrap">
     <a class="brand" href="index.html"><span class="brand-mark">НИ</span><span>Нескучная история<small>городов</small></span></a>
-    <nav class="topnav" aria-label="Разделы"><a href="#sections">Разделы</a><a href="#about">О проекте</a><a href="#how">Как читать</a></nav>
+    <nav class="topnav" aria-label="Разделы">
+      <a href="#sections">Куда отправиться</a>
+      <a href="#cities">Города</a>
+      <a href="#facts">Факты</a>
+      <a href="#about">О проекте</a>
+    </nav>
   </div>
   <div class="progress" aria-hidden="true"></div>
 </header>
 
-<section class="series-hero">
-  <div class="blob1"></div><div class="blob2"></div>
-  <div class="wrap">
-    <span class="eyebrow">Исторический детектив · дневник путешественника</span>
-    <h1 style="margin-top:14px">У каждого города есть <em>секреты</em>. Раскроем их вместе.</h1>
-    <p class="lead">Нескучная история городов — короткие главы, настоящие факты, разоблачённые легенды, квесты для прогулок и викторины. Главный исследователь здесь — ты.</p>
-    <p class="lead lead--small">Для исследователей 12–17 лет. Взрослым тоже будет интересно.</p>
-    <div class="actions">
-      <a class="btn" href="#sections">Выбрать раздел <svg class="ico" style="stroke:#fff" viewBox="0 0 48 48" aria-hidden="true"><path d="M4 24h38M32 14l10 10-10 10"/></svg></a>
-      <a class="btn btn--ghost" href="#about">О проекте</a>
+<section class="ex-hero">
+  <img class="ex-hero-img" src="assets/img/gatchina/palace_fortress.jpg" alt="Гатчинский дворец">
+  <div class="ex-hero-in wrap">
+    <span class="ex-kicker">Исторический детектив · дневник путешественника</span>
+    <h1>У каждого города<br>есть секреты.</h1>
+    <p>Короткие главы, настоящие факты, разоблачённые легенды и квесты для прогулок. Главный исследователь здесь — ты.</p>
+    <div class="ex-filters">
+      <a href="lenoblast/index.html">Пригороды и Ленобласть</a>
+      <a href="spb/index.html">Санкт-Петербург</a>
+      <a href="ancient/index.html">Древние города</a>
+      <a href="#cities">Все города</a>
     </div>
+    <span class="ex-age">Для исследователей 12–17 лет. Взрослым тоже будет интересно.</span>
   </div>
 </section>
 
-<section class="wrap" id="sections">
-  <div class="section-head"><h2>Разделы</h2><span class="eyebrow">Выбирай, с чего начать</span></div>
-  <div class="sec-tiles">
-    <a class="sec-tile sec-tile--green" href="lenoblast/index.html">
-      <div class="sec-media"><img src="assets/img/gatchina/p01_palace_lake.jpg" alt="Гатчинский дворец над озером"><span class="count">5 городов</span>
-        <div class="sec-title"><span class="eyebrow">Раздел 1</span><h3>Пригороды Петербурга и Ленобласть</h3></div></div>
-      <div class="sec-body">
-        <p>Императорские дворцы, фонтаны, морская крепость и средневековый замок. Всё, куда можно доехать из Петербурга за час-два.</p>
-        <b class="see">Что ты увидишь</b>
-        <div class="minis"><span class="mini"><img src="assets/img/gatchina/p01_palace_lake.jpg" alt=""><b>Гатчина</b></span><span class="mini"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Catherine_Palace_in_Tsarskoe_Selo.jpg/1280px-Catherine_Palace_in_Tsarskoe_Selo.jpg" alt=""><b>Пушкин</b></span><span class="mini"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Grand_Cascade_of_Peterhof_01.jpg/1280px-Grand_Cascade_of_Peterhof_01.jpg" alt=""><b>Петергоф</b></span><span class="mini"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Naval_Cathedral_of_St_Nicholas_in_Kronstadt_01.jpg/1280px-Naval_Cathedral_of_St_Nicholas_in_Kronstadt_01.jpg" alt=""><b>Кронштадт</b></span><span class="mini"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Vyborg_06-2012_Castle_01.jpg/1280px-Vyborg_06-2012_Castle_01.jpg" alt=""><b>Выборг</b></span></div>
-        <span class="btn sec-go">Открыть раздел →</span>
-      </div>
-    </a>
-    <a class="sec-tile sec-tile--soon sec-tile--coral" href="spb/index.html">
-      <div class="sec-media"><svg class="skyline" viewBox="0 0 400 300" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><rect width="400" height="300" fill="#cfe5d8"/><circle cx="318" cy="70" r="34" fill="#f6b8a6"/><path d="M0 230h400v70H0z" fill="#9cc5ae"/><path d="M0 214 30 214 30 180 60 180 60 214 92 214 92 160 100 150 108 160 108 214 130 214 130 120 136 40 142 120 142 214 170 214 170 170 230 170 230 214 252 214 252 150 262 112 272 150 272 214 300 214 300 176 340 176 340 214 400 214 400 232 0 232z" fill="#163a29"/><path d="M40 252c40-14 80-14 120 0s80 14 120 0 80-14 120 0" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".75"/><path d="M168 232c14-22 50-22 64 0" fill="none" stroke="#163a29" stroke-width="7"/></svg><span class="count">Скоро</span>
-        <div class="sec-title"><span class="eyebrow">Раздел 2</span><h3>Санкт-Петербург</h3></div></div>
-      <div class="sec-body">
-        <p>Сам город, район за районом: от Петропавловской крепости до рабочих окраин. У каждого района свои тайны и маршруты.</p>
-        <b class="see">Что ты увидишь</b>
-        <div class="minis minis--chips"><span>Центр</span><span>Васильевский остров</span><span>Петроградская сторона</span><span>Коломна</span><span>Выборгская сторона</span></div>
-        <span class="btn sec-go">Открыть раздел →</span>
-      </div>
-    </a>
-    <a class="sec-tile sec-tile--lilac" href="ancient/index.html">
-      <div class="sec-media"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Staraya_Ladoga_Fortress_P7103780_2200.jpg/1280px-Staraya_Ladoga_Fortress_P7103780_2200.jpg" alt="Староладожская крепость на Волхове"><span class="count">1 город</span>
-        <div class="sec-title"><span class="eyebrow">Раздел 3</span><h3>Древние города России</h3></div></div>
-      <div class="sec-body">
-        <p>Города, с которых начиналась Русь: варяги, князья, летописи и находки археологов.</p>
-        <b class="see">Что ты увидишь</b>
-        <div class="minis"><span class="mini"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Staraya_Ladoga_Fortress_P7103780_2200.jpg/1280px-Staraya_Ladoga_Fortress_P7103780_2200.jpg" alt=""><b>Старая Ладога</b></span><span class="mini mini--soon"><i>?</i><b>Новгород</b></span><span class="mini mini--soon"><i>?</i><b>Псков</b></span><span class="mini mini--soon"><i>?</i><b>Изборск</b></span></div>
-        <span class="btn sec-go">Открыть раздел →</span>
-      </div>
-    </a>
+<section class="wrap ex-block" id="sections">
+  <div class="ex-head"><h2>Куда отправимся?</h2><p>Три больших раздела. Выбирай любой — в каждом свои тайны.</p></div>
+  <div class="ex-secs">
+    <a class="ex-sec ex-sec--green" href="lenoblast/index.html">
+        <div class="ex-sec-media"><img src="assets/img/gatchina/p01_palace_lake.jpg" alt="Гатчинский дворец над озером"></div>
+        <div class="ex-sec-over"><span class="ex-tag">5 городов</span><h3>Пригороды Петербурга и Ленобласть</h3><p>Дворцы, фонтаны, морская крепость и средневековый замок.</p><span class="ex-more">Открыть <svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M4 24h38M32 14l10 10-10 10"/></svg></span></div>
+      </a>
+    <a class="ex-sec ex-sec--coral" href="spb/index.html">
+        <div class="ex-sec-media"><svg class="skyline" viewBox="0 0 400 300" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><rect width="400" height="300" fill="#f7d3c8"/><circle cx="318" cy="70" r="34" fill="#ec7b66"/><path d="M0 230h400v70H0z" fill="#e9a796"/><path d="M0 214 30 214 30 180 60 180 60 214 92 214 92 160 100 150 108 160 108 214 130 214 130 120 136 40 142 120 142 214 170 214 170 170 230 170 230 214 252 214 252 150 262 112 272 150 272 214 300 214 300 176 340 176 340 214 400 214 400 232 0 232z" fill="#163a29"/><path d="M40 252c40-14 80-14 120 0s80 14 120 0 80-14 120 0" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".75"/></svg></div>
+        <div class="ex-sec-over"><span class="ex-tag">Скоро</span><h3>Санкт-Петербург</h3><p>Сам город, район за районом: от Петропавловки до окраин.</p><span class="ex-more">Открыть <svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M4 24h38M32 14l10 10-10 10"/></svg></span></div>
+      </a>
+    <a class="ex-sec ex-sec--lilac" href="ancient/index.html">
+        <div class="ex-sec-media"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Staraya_Ladoga_Fortress_P7103780_2200.jpg/1280px-Staraya_Ladoga_Fortress_P7103780_2200.jpg" alt="Староладожская крепость"></div>
+        <div class="ex-sec-over"><span class="ex-tag">1 город</span><h3>Древние города России</h3><p>Варяги, князья и летописи. Здесь начиналась Русь.</p><span class="ex-more">Открыть <svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M4 24h38M32 14l10 10-10 10"/></svg></span></div>
+      </a>
   </div>
 </section>
 
-<section class="wrap about" id="about">
-  <div class="section-head"><h2>О проекте</h2></div>
-  <div class="about-grid">
-    <div class="about-text">
+<section class="ex-block ex-cities-wrap" id="cities">
+  <div class="wrap ex-head ex-head--row"><div><h2>Уже можно читать</h2><p>Шесть городов, у каждого свой квест и викторина.</p></div><a class="ex-link" href="lenoblast/index.html">Все разделы <svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M4 24h38M32 14l10 10-10 10"/></svg></a></div>
+  <div class="ex-cities">
+    <a class="ex-city" href="gatchina/index.html">
+        <div class="ex-city-pic"><img src="assets/img/gatchina/p01_palace_lake.jpg" alt="Гатчина" loading="lazy"></div>
+        <span class="ex-city-region">Ленинградская область</span>
+        <h3>Гатчина</h3>
+        <p>Подземный ход, дворец из земли и подводная лодка на педалях.</p>
+      </a>
+    <a class="ex-city" href="pushkin/index.html">
+        <div class="ex-city-pic"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Catherine_Palace_in_Tsarskoe_Selo.jpg/1280px-Catherine_Palace_in_Tsarskoe_Selo.jpg" alt="Пушкин" loading="lazy"></div>
+        <span class="ex-city-region">Пригород Петербурга</span>
+        <h3>Пушкин</h3>
+        <p>Янтарная комната, лицей юного Пушкина и первый поезд России.</p>
+      </a>
+    <a class="ex-city" href="peterhof/index.html">
+        <div class="ex-city-pic"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Grand_Cascade_of_Peterhof_01.jpg/1280px-Grand_Cascade_of_Peterhof_01.jpg" alt="Петергоф" loading="lazy"></div>
+        <span class="ex-city-region">Пригород Петербурга</span>
+        <h3>Петергоф</h3>
+        <p>Фонтаны без единого насоса и стол, который сам ездил за едой.</p>
+      </a>
+    <a class="ex-city" href="kronstadt/index.html">
+        <div class="ex-city-pic"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Naval_Cathedral_of_St_Nicholas_in_Kronstadt_01.jpg/1280px-Naval_Cathedral_of_St_Nicholas_in_Kronstadt_01.jpg" alt="Кронштадт" loading="lazy"></div>
+        <span class="ex-city-region">Пригород Петербурга</span>
+        <h3>Кронштадт</h3>
+        <p>Форт, построенный со льда, и нуль всех высот страны.</p>
+      </a>
+    <a class="ex-city" href="vyborg/index.html">
+        <div class="ex-city-pic"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Vyborg_06-2012_Castle_01.jpg/1280px-Vyborg_06-2012_Castle_01.jpg" alt="Выборг" loading="lazy"></div>
+        <span class="ex-city-region">Ленинградская область</span>
+        <h3>Выборг</h3>
+        <p>Замок, башня Святого Олафа и загадочный «Выборгский гром».</p>
+      </a>
+    <a class="ex-city" href="staraya-ladoga/index.html">
+        <div class="ex-city-pic"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Staraya_Ladoga_Fortress_P7103780_2200.jpg/1280px-Staraya_Ladoga_Fortress_P7103780_2200.jpg" alt="Старая Ладога" loading="lazy"></div>
+        <span class="ex-city-region">Древние города</span>
+        <h3>Старая Ладога</h3>
+        <p>Год рождения по кольцам деревьев и могила Вещего Олега.</p>
+      </a>
+  </div>
+</section>
+
+<section class="ex-banner">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Grand_Cascade_of_Peterhof_01.jpg/1280px-Grand_Cascade_of_Peterhof_01.jpg" alt="Большой каскад Петергофа" loading="lazy">
+  <div class="wrap ex-banner-in">
+    <h2>История рядом.<br>Выйди и найди её сам.</h2>
+    <p>В каждом городе есть квест для прогулки: отмечай найденные места прямо на телефоне.</p>
+    <a class="btn btn--light" href="gatchina/index.html#part-5">Начать с Гатчины <svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M4 24h38M32 14l10 10-10 10"/></svg></a>
+  </div>
+</section>
+
+<section class="wrap ex-block" id="facts">
+  <div class="ex-head"><h2>Ты точно этого не знал</h2><p>Несколько фактов из наших городов. Остальные — внутри.</p></div>
+  <dl class="ex-facts">
+    <div><dt>Гатчина</dt><dd>Подводную лодку Джевецкого приводили в движение педалями, как велосипед.</dd></div>
+    <div><dt>Петергоф</dt><dd>Фонтаны работают без единого насоса: вода сама течёт с возвышенности.</dd></div>
+    <div><dt>Кронштадт</dt><dd>Здесь находится нуль, от которого считают высоты по всей стране.</dd></div>
+    <div><dt>Старая Ладога</dt><dd>Год её рождения, 753-й, узнали по годичным кольцам брёвен.</dd></div>
+    <div><dt>Пушкин</dt><dd>В 1837 году сюда из Петербурга пришёл первый в России пассажирский поезд.</dd></div>
+    <div><dt>Выборг</dt><dd>За свою историю город успел побывать шведским, финским и русским.</dd></div>
+  </dl>
+</section>
+
+<section class="wrap ex-block ex-about" id="about">
+  <div class="ex-head"><h2>О проекте</h2></div>
+  <div class="ex-about-grid">
+    <div>
       <p>Мы рассказываем историю городов так, чтобы её было интересно читать. Без длинных параграфов из учебника, зато с тайнами, легендами и вопросами, на которые хочется найти ответ.</p>
-      <p>Каждый город — это маленькое расследование. Ты пройдёшь путь от первых поселений до наших дней, проверишь, какие легенды правдивы, откроешь факты, о которых не пишут в учебниках, а потом выйдешь на прогулку с квестом.</p>
-      <p>Все факты мы сверяем с музеями, энциклопедиями и научными работами. Список источников есть внизу каждой страницы.</p>
+      <p>Каждый город — маленькое расследование: от первых поселений до наших дней, с проверкой легенд, квестом и викториной. Все факты мы сверяем с музеями, энциклопедиями и научными работами.</p>
     </div>
-    <ul class="about-points">
-      <li><b>Короткие главы</b><span>Читается за 25–35 минут, можно по кусочку.</span></li>
-      <li><b>Интерактив</b><span>Карточки, шкала времени, квест и викторина.</span></li>
-      <li><b>С собой на прогулку</b><span>Задания «Найди сам» для настоящих мест.</span></li>
-      <li><b>Крупный текст</b><span>Кнопки «А− / А+» в правом нижнем углу.</span></li>
+    <ul class="ex-points">
+      <li><b>25–35 минут</b><span>столько читается один город</span></li>
+      <li><b>6 рубрик</b><span>от «Вот это факт!» до «А ты как думаешь?»</span></li>
+      <li><b>А− / А+</b><span>крупный текст в правом нижнем углу</span></li>
     </ul>
   </div>
 </section>
-
 
 <section class="wrap" id="how" style="padding-top:40px">
   <div class="section-head"><h2>Как читать</h2></div>
@@ -101,16 +150,18 @@
   </div>
 </section>
 
-<footer class="footer">
+<footer class="footer ex-footer">
   <div class="wrap">
-    <span>Нескучная история городов</span>
-    <span>Для исследователей 12–17 лет · взрослым тоже интересно</span>
+    <div><b class="ex-foot-brand">Нескучная история городов</b><p>Для исследователей 12–17 лет. Взрослым тоже интересно.</p></div>
+    <div><b>Разделы</b><a href="lenoblast/index.html">Пригороды и Ленобласть</a><a href="spb/index.html">Санкт-Петербург</a><a href="ancient/index.html">Древние города России</a></div>
+    <div><b>Города</b><a href="gatchina/index.html">Гатчина</a><a href="pushkin/index.html">Пушкин</a><a href="peterhof/index.html">Петергоф</a><a href="kronstadt/index.html">Кронштадт</a><a href="vyborg/index.html">Выборг</a><a href="staraya-ladoga/index.html">Старая Ладога</a></div>
   </div>
 </footer>
 
 <script>
   const bar = document.querySelector(".progress");
-  addEventListener("scroll", () => { const h = document.documentElement; bar.style.width = (h.scrollTop / Math.max(1, h.scrollHeight - h.clientHeight)) * 100 + "%"; }, { passive: true });
+  const top_ = document.querySelector(".ex-topbar");
+  addEventListener("scroll", () => { const h = document.documentElement; bar.style.width = (h.scrollTop / Math.max(1, h.scrollHeight - h.clientHeight)) * 100 + "%"; top_.classList.toggle("solid", h.scrollTop > 40); }, { passive: true });
 </script>
 <script src="assets/js/fontsize.js"></script>
 </body>
