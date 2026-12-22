@@ -125,6 +125,11 @@ body{overflow-x:clip}
 .who div:nth-child(2){background:var(--rub-rem);border-color:var(--rub-rem-b)}
 .who div:nth-child(3){background:var(--rub-find);border-color:var(--rub-find-b)}
 
+/* Миссия */
+.mission{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:64px;align-items:center}
+.mission p{font-size:clamp(18px,1.7vw,21px);line-height:1.5;margin-top:20px}
+.mission img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:50%;display:block}
+
 /* Как получить доступ */
 .steps{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px}
 .steps i{display:grid;place-items:center;width:64px;height:64px;border-radius:50%;font-style:normal;font-size:26px;font-weight:300}
@@ -177,12 +182,12 @@ body{overflow-x:clip}
   .cover-act .btn{width:100%;justify-content:center;text-align:center}
   .params,.plus{grid-template-columns:repeat(2,minmax(0,1fr))}
   .deal .btn{width:100%;justify-content:center;text-align:center}
-  .what,.game,.qa,.offer,.who,.steps{grid-template-columns:minmax(0,1fr)}
+  .what,.game,.qa,.offer,.who,.steps,.mission{grid-template-columns:minmax(0,1fr)}
   .what,.game,.qa{gap:30px}
   .offer>div{padding:32px 26px}
   .g-card{padding:26px 24px}
   .game>img{height:240px;object-position:50% 45%}
-  .steps{gap:30px}
+  .steps{gap:30px}.mission{gap:32px}.mission img{max-width:320px;margin:0 auto}
   .bento{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
   .bento>*{min-height:0}.bento .pic{grid-column:1/-1;grid-row:auto;aspect-ratio:4/3.6}
   .fact{padding:22px 20px;min-height:230px}
@@ -225,7 +230,7 @@ body{overflow-x:clip}
   <div class="cover-pic"><img src="img/hero.jpg" alt="Большой каскад фонтанов в Петергофе"></div>
   <div class="wrap">
     <div class="cover-card">
-      <span class="where">Пригороды Петербурга и Ленобласть</span>
+      <span class="where">Санкт-Петербург и Ленинградская область</span>
       <h1>Открой 12 городов вокруг Петербурга заново</h1>
       <p>Онлайн-путеводитель с тайнами, легендами и квестами. Читай по дороге, отличай правду от выдумки и ищи секреты прямо на месте.</p>
       <div class="cover-act">
@@ -328,7 +333,18 @@ body{overflow-x:clip}
   </div>
 </section>
 
-<section class="band" style="padding-top:0">
+<section class="band sky" id="mission">
+  <div class="wrap mission">
+    <div>
+      <h2>Историю своего края стоит знать каждому</h2>
+      <p>Мы любим Санкт-Петербург и Ленинградскую область и считаем, что узнавать их историю должно быть просто. Без толстых учебников, сложных слов и долгих сборов.</p>
+      <p>Поэтому мы сделали понятный и удобный проект, который <mark>всегда с собой</mark>. Достал телефон, и история города уже рядом.</p>
+    </div>
+    <img src="img/mission.jpg" alt="Приоратский дворец в Гатчине">
+  </div>
+</section>
+
+<section class="band">
   <div class="wrap what">
     <img src="img/grotto.jpg" alt="Грот «Эхо» в Гатчинском парке">
     <div>
