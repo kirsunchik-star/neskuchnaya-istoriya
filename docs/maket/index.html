@@ -2,138 +2,143 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Нескучная история городов: онлайн-путеводитель с квестами</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Нескучная история городов: онлайн-путеводитель по 12 городам вокруг Петербурга</title>
+<meta name="claude:search" content="Главная страница онлайн-путеводителя «Нескучная история городов»: 12 городов вокруг Петербурга за 990 рублей. Обложка с Выборгским замком, рассказ о проекте, пример главы о Морском соборе в Кронштадте, список городов с вопросами, короткая викторина, покупка и вопросы. Журнальный стиль, белый, небесный и чернильный цвета.">
 <meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/css/style.css?v=20261221i">
-<link rel="stylesheet" href="maket.css?v=2">
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="glavnaya.css?v=1">
 </head>
-<body class="ex sp">
+<body>
+<a class="skip" href="#top">К содержанию</a>
 
-<header class="topbar">
+<header class="head">
   <div class="wrap">
-    <a class="brand" href="#top"><span class="brand-mark">НИ</span><span>Нескучная история<small>городов</small></span></a>
-    <nav class="topnav" aria-label="Разделы">
-      <a class="nav" href="#weekend">Пример поездки</a>
-      <a class="nav" href="#cities">Города</a>
-      <a class="nav" href="#faq">Вопросы</a>
-      <button type="button" class="enter" data-login>Войти</button>
-      <a class="btn" href="#price">Купить доступ</a>
+    <a class="brand" href="#top"><span class="mark" aria-hidden="true">НИ</span><span class="name">Нескучная история городов</span></a>
+    <nav class="nav" id="nav" aria-label="Разделы">
+      <a href="#about">О проекте</a>
+      <a href="#cities">Города</a>
+      <a href="#faq">Вопросы</a>
     </nav>
+    <button type="button" class="enter" data-login>Войти</button>
+    <a class="btn" href="#price" data-buy="header">Купить доступ</a>
+    <button type="button" class="menu" id="menu" aria-expanded="false" aria-controls="nav">Меню</button>
   </div>
 </header>
 
 <main id="top">
-<section class="cov">
-  <div class="cov-text">
-    <p class="where">Онлайн-путеводитель по 12 городам вокруг Петербурга · 12+</p>
-    <h1>Откройте свой край — город за&nbsp;городом</h1>
-    <p class="lead">Мы хотим, чтобы история родного края была понятна каждому. Перед поездкой почитайте о городе, а на прогулке найдите места, о которых только что читали.</p>
+<section class="cover">
+  <div class="cover-text">
+    <p class="over">Онлайн-путеводитель по 12 городам вокруг Петербурга • 12+</p>
+    <h1>Путешествовать интереснее, когда знаешь историю</h1>
+    <p class="lead">Прочитайте о городе перед поездкой. А&nbsp;на прогулке рассмотрите детали знакомого дворца, найдите следы прошлого и расскажите близким, что здесь происходило.</p>
     <div class="act">
-      <a class="btn big" href="#price">Открыть все города за 990 ₽</a>
-      <a class="btn btn--ghost big" href="gatchina.html">Гатчина бесплатно</a>
+      <a class="btn" id="main-buy" href="#price" data-buy="cover">Купить доступ за 990 ₽</a>
+      <a class="link" href="#inside">Заглянуть внутрь</a>
     </div>
+    <p class="terms">Один платёж за все 12 городов. Доступ&nbsp;навсегда.</p>
   </div>
-  <div class="cov-pic">
-    <img class="palace" src="img/final.jpg" alt="Гатчинский дворец на берегу пруда">
-    <div class="ph"><img src="img/screen-story.jpg" alt="Глава о подводной лодке на педалях"></div>
+  <picture class="cover-pic">
+    <source media="(max-width:900px)" srcset="img/vyborg-castle-m.jpg" width="900" height="913">
+    <img src="img/vyborg-castle.jpg" width="1600" height="1217" alt="Башня Святого Олафа и стены Выборгского замка у воды" fetchpriority="high">
+  </picture>
+  <p class="place">Выборг / Ленинградская область</p>
+</section>
+
+<section class="about wrap" id="about">
+  <h2>Мы хотим, чтобы каждый знал историю своего края</h2>
+  <div class="note">
+    <p>«Нескучная история городов» — наш путеводитель для взрослых и подростков. Мы рассказываем, как росли города, кто в них жил и почему они выглядят так сегодня. Проверяем легенды по источникам и предлагаем задания для прогулки.</p>
+    <p>В коллекции 62 исторических раздела и 121 задание. Читать можно дома, в дороге и прямо на прогулке.</p>
+    <p class="sign">Авторы «Нескучной истории городов»</p>
+    <a class="link" href="#price" data-buy="about">Все 12 городов за 990 ₽</a>
   </div>
 </section>
 
-<section class="band" id="weekend">
+<section class="inside" id="inside">
   <div class="wrap">
-    <h2>Куда ведёт подземный ход в&nbsp;Гатчине?</h2>
-    <div class="leg">
-      <div class="leg-text">
-        <p class="when">Перед поездкой</p>
-        <h3>Загляните в прошлое дворца</h3>
-        <p>Кто жил за этими стенами? Правда ли, что подземный ход построили для спасения императора? В больших исторических главах собраны фотографии, рассказы о людях и событиях. Легенды мы сверяем с историческими источниками.</p>
-        <p class="when" style="margin-top:2em">На прогулке</p>
-        <h3>Найдите грот «Эхо»</h3>
-        <p>У воды присмотритесь к берегу. Сможете разглядеть выход из дворцового подземелья? В квесте по Гатчине вас ждут и другие подсказки для прогулки.</p>
-        <a class="btn" style="margin-top:1.5em" href="gatchina.html">Открыть Гатчину бесплатно</a>
-      </div>
-      <div class="leg-show"><img src="img/gatchina.jpg" alt="Гатчина" loading="lazy"></div>
+    <div class="story">
+      <h2>В Кронштадте море даже под ногами</h2>
+      <p>Когда войдёте в Морской собор, на минуту отведите взгляд от купола. На полу можно разглядеть морских звёзд, рыб и корабли.</p>
+    </div>
+    <div class="screens">
+      <img src="img/screen-sobor.jpg" width="585" height="1008" loading="lazy" alt="Экран главы «Собор, в котором даже пол напоминает о море» с фотографией Морского собора">
+      <img src="img/screen-sobor-pol.jpg" width="585" height="1008" loading="lazy" alt="Продолжение главы: на мозаичном полу можно разглядеть рыб, морских звёзд и корабли">
+    </div>
+    <div class="task">
+      <h3>Задание для прогулки</h3>
+      <p>Кто первым найдёт морскую звезду?</p>
     </div>
   </div>
 </section>
 
-<section class="band sky" id="cities">
+<section class="cities wrap" id="cities">
+  <h2>Все 12 городов в одном путеводителе</h2>
+  <ul class="towns" id="towns" role="list" data-src="../data/"></ul>
+  <a class="btn" href="#price" data-buy="cities">Купить доступ за 990 ₽</a>
+</section>
+
+<section class="quiz" id="quiz">
   <div class="wrap">
-    <h2>Куда поедете в выходные?</h2>
-    <div class="atlas">
-      <div class="names" id="names" role="tablist" aria-label="Города"></div>
-      <article class="city" id="city" role="tabpanel"></article>
-    </div>
+    <h2>Насколько хорошо вы знаете окрестности Петербурга?</h2>
+    <div class="q" id="q" aria-live="polite"></div>
   </div>
 </section>
 
 <section class="buy" id="price">
-  <div class="wrap offer">
+  <div class="wrap">
     <div>
-      <h2>Все 12 городов в одном путеводителе</h2>
-      <p class="lead">В коллекции 62 исторических раздела и 121 задание для прогулок. У каждого города своя лента времени и викторина.</p>
+      <h2>Все 12 городов останутся с вами</h2>
+      <p>Исторические главы, ленты времени, проверенные легенды, квесты и викторины в одном онлайн-путеводителе.</p>
     </div>
-    <div class="pay">
-      <div class="price">990 ₽</div>
-      <p>Один раз за все 12 городов. Доступ навсегда, без подписки.</p>
-      <form class="mailform" id="buy">
-        <label for="mail">Электронная почта</label>
-        <input id="mail" type="email" required autocomplete="email" placeholder="name@mail.ru">
-        <button class="btn big" type="submit">Открыть все города</button>
-        <p class="note" id="buy-note" role="status">После оплаты на эту почту придёт личная ссылка. Пароль не нужен.</p>
-      </form>
-      <button type="button" class="textlink" data-login>Уже купили? Войти</button>
-    </div>
+    <form id="buy" novalidate>
+      <p class="price"><b>990 ₽</b> за всю коллекцию. Один платёж, без подписки.</p>
+      <label for="mail">Электронная почта</label>
+      <input id="mail" name="email" type="email" inputmode="email" autocomplete="email" required aria-describedby="mail-note">
+      <p class="hint" id="mail-note" role="status">По этому адресу вы будете входить в путеводитель.</p>
+      <button class="btn light" type="submit">Перейти к оплате • 990 ₽</button>
+      <p class="already">Уже покупали? <button type="button" class="link" data-login>Войти</button></p>
+    </form>
   </div>
 </section>
 
-<section class="band" id="faq">
-  <div class="wrap qa">
-    <h2>Частые вопросы</h2>
-    <div class="faq">
-      <details><summary>Можно ли сначала попробовать?</summary><p>Да, <a href="gatchina.html">Гатчина</a> открыта целиком и бесплатно. Остальные города устроены так же.</p></details>
-      <details><summary>Сколько времени это займёт?</summary><p>Прочитать один город можно за 25–35 минут. Прогулка с квестом может занять несколько часов: всё зависит от города и вашего темпа.</p></details>
-      <details><summary>С какого возраста будет интересно?</summary><p>С 12 лет. Путеводитель подойдёт и подросткам, и взрослым.</p></details>
-      <details><summary>Нужно ли ехать в город?</summary><p>Не обязательно. Читать, угадывать легенды и проходить викторины можно дома. Квест пригодится, когда соберётесь на прогулку.</p></details>
-      <details><summary>Входят ли билеты в музеи?</summary><p>Нет. Билеты в музеи и парки покупаются отдельно. Часы работы лучше проверить перед поездкой.</p></details>
-      <details><summary>Нужны ли приложение и интернет?</summary><p>Приложение не нужно, путеводитель открывается в браузере телефона, планшета или компьютера. Интернет понадобится.</p></details>
-      <details><summary>Это подписка?</summary><p>Нет. Вы платите один раз, и доступ остаётся навсегда.</p></details>
-      <details><summary>Как войти с другого телефона?</summary><p>Нажмите «Войти» и введите почту, указанную при оплате. На неё придёт новая ссылка.</p></details>
-    </div>
-  </div>
+<section class="faq wrap" id="faq">
+  <h2>Вопросы</h2>
+  <dl>
+    <div><dt>Для кого путеводитель?</dt><dd>Для взрослых и подростков от 12 лет.</dd></div>
+    <div><dt>Можно читать дома?</dt><dd>Да. Задания для прогулки можно оставить до поездки.</dd></div>
+    <div><dt>Что понадобится?</dt><dd>Устройство с браузером и интернет. Скачивать приложение не&nbsp;нужно.</dd></div>
+    <div><dt>Входят ли билеты?</dt><dd>Билеты в музеи и парки покупаются отдельно.</dd></div>
+    <div><dt>Это подписка?</dt><dd>Нет. Вы платите один раз за все 12 городов.</dd></div>
+  </dl>
 </section>
-
-
 </main>
 
-<footer class="footer ex-footer">
+<footer class="foot">
   <div class="wrap">
-    <div><b class="ex-foot-brand">Нескучная история городов</b><p>Онлайн-путеводитель по городам вокруг Петербурга.</p><details class="credit"><summary>Авторы фотографий</summary><p id="credit"></p></details></div>
-    <div><b>Путеводитель</b><a href="#weekend">Пример поездки</a><a href="#cities">Все города</a><a href="gatchina.html">Гатчина</a></div>
-    <div><b>Покупателям</b><a href="#price">Купить доступ</a><a href="#faq">Частые вопросы</a><button type="button" class="textlink" data-login>Войти</button></div>
+    <a class="brand" href="#top"><span class="mark" aria-hidden="true">НИ</span><span class="name">Нескучная история городов</span></a>
+    <p>Онлайн-путеводитель • 12+</p>
+    <details><summary>Авторы фотографий</summary><p id="credit"></p></details>
   </div>
 </footer>
 
-<div class="bar" id="bar"><span><b>12 городов</b>990 ₽, навсегда</span><a class="btn" href="#price">Купить доступ</a></div>
+<div class="bar" id="bar"><a class="btn" href="#price" data-buy="bar">Купить доступ за 990 ₽</a></div>
 
 <dialog id="login" aria-labelledby="login-h">
-  <form class="mailform" id="login-form">
-    <h2 id="login-h">С возвращением!</h2>
-    <p>Введите почту, указанную при оплате. Пришлём новую ссылку для входа.</p>
-    <label for="login-mail">Электронная почта</label>
-    <input id="login-mail" type="email" required autocomplete="email" placeholder="name@mail.ru">
-    <button class="btn big" type="submit">Получить ссылку</button>
-    <p class="note" id="login-note" role="status"></p>
-    <button type="button" class="textlink" id="login-close">Закрыть</button>
+  <form id="login-form" novalidate>
+    <h2 id="login-h">Вход</h2>
+    <label for="login-mail">Электронная почта, указанная при покупке</label>
+    <input id="login-mail" name="email" type="email" inputmode="email" autocomplete="email" required aria-describedby="login-note">
+    <p class="hint" id="login-note" role="status"></p>
+    <button class="btn" type="submit">Войти</button>
+    <button type="button" class="link" id="login-close">Закрыть</button>
   </form>
 </dialog>
 
-<script src="cities.js?v=2"></script>
-<script src="maket.js?v=3"></script>
+<script src="cities.js?v=3"></script>
+<script src="glavnaya.js?v=1"></script>
 <script src="../assets/js/fontsize.js?v=20261221i"></script>
 </body>
 </html>
