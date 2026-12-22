@@ -4,7 +4,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Нескучная история городов: онлайн-путеводитель с квестами</title>
-<meta name="claude:search" content="Макет главной страницы онлайн-путеводителя «Нескучная история городов»: 12 городов вокруг Петербурга, квесты, игра «Правда или легенда», сценарий выходного дня и покупка доступа за 990 рублей. Белый и нежно-голубой фон, тёмно-синие кнопки, крупные фотографии, экраны путеводителя в телефоне.">
 <meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -18,7 +17,7 @@
   <div class="wrap">
     <a class="brand" href="#top"><span class="brand-mark">НИ</span><span>Нескучная история<small>городов</small></span></a>
     <nav class="topnav" aria-label="Разделы">
-      <a class="nav" href="#weekend">Как это работает</a>
+      <a class="nav" href="#weekend">Пример поездки</a>
       <a class="nav" href="#cities">Города</a>
       <a class="nav" href="#faq">Вопросы</a>
       <button type="button" class="enter" data-login>Войти</button>
@@ -30,106 +29,41 @@
 <main id="top">
 <section class="cov">
   <div class="cov-text">
-    <p class="where">Онлайн-путеводитель, 12+</p>
-    <h1>12 городов вокруг Петербурга&nbsp;— и в&nbsp;каждом свой квест</h1>
-    <p class="lead"><b>Куда ведёт подземный ход в Гатчине? Как в Петергофе накрывали стол этажом ниже?</b></p>
-    <p class="lead">По дороге угадывайте, где правда, а где легенда. На месте ищите детали, которые легко пропустить.</p>
+    <p class="where">Онлайн-путеводитель по 12 городам вокруг Петербурга · 12+</p>
+    <h1>Откройте свой край — город за&nbsp;городом</h1>
+    <p class="lead">Мы хотим, чтобы история родного края была понятна каждому. Перед поездкой почитайте о городе, а на прогулке найдите места, о которых только что читали.</p>
     <div class="act">
       <a class="btn big" href="#price">Открыть все города за 990 ₽</a>
-      <a class="btn btn--ghost big" href="gatchina.html#quest">Попробовать квест бесплатно</a>
+      <a class="btn btn--ghost big" href="gatchina.html">Гатчина бесплатно</a>
     </div>
-    <ul class="ticks"><li>Один платёж</li><li>Доступ навсегда</li><li>Без приложения</li></ul>
   </div>
   <div class="cov-pic">
     <img class="palace" src="img/final.jpg" alt="Гатчинский дворец на берегу пруда">
-    <div class="ph"><img src="img/screen-tasks.jpg" alt="Задания квеста по Гатчине на экране телефона: найти две башни, отыскать грот «Эхо», рассмотреть Приорат"></div>
-  </div>
-</section>
-
-<section class="game" id="game">
-  <div class="game-pic"><img id="lg-img" src="img/gatchina.jpg" alt="Гатчина"></div>
-  <div class="game-in">
-    <h2>А вы отличите правду от легенды?</h2>
-    <div class="ask" aria-live="polite">
-      <p class="city-name" id="lg-city"></p>
-      <p class="q" id="lg-q"></p>
-      <div class="opts" id="lg-opts"><button type="button" data-v="1">Правда</button><button type="button" data-v="0">Легенда</button></div>
-      <div id="lg-a" hidden>
-        <p class="verdict" id="lg-v"></p>
-        <p class="ans" id="lg-t"></p>
-        <p class="walk">Задание для прогулки</p>
-        <div class="task"><span class="box" aria-hidden="true"></span><p><b id="lg-task"></b><span id="lg-tip"></span></p></div>
-        <button type="button" class="next" id="lg-next">Следующая загадка</button>
-      </div>
-    </div>
-  </div>
-  <div class="pitch" id="pitch" hidden>
-    <div><h3>Это только один секрет Гатчины</h3>
-    <p>Впереди ещё 11 городов, 121 задание на всю коллекцию и десятки историй, которые захочется рассказать друзьям.</p></div>
-    <a class="btn big" href="#price">Открыть все города за 990 ₽</a>
+    <div class="ph"><img src="img/screen-story.jpg" alt="Глава о подводной лодке на педалях"></div>
   </div>
 </section>
 
 <section class="band" id="weekend">
   <div class="wrap">
-    <h2>Интересная суббота, которую не нужно придумывать</h2>
-    <p>Выберите город. Остальное уже готово: что рассказать в дороге, что искать на прогулке и о чём поспорить вечером.</p>
-
+    <h2>Куда ведёт подземный ход в&nbsp;Гатчине?</h2>
     <div class="leg">
       <div class="leg-text">
-        <p class="when">Утром, в дороге</p>
-        <h3>Узнайте, куда едете</h3>
-        <p>История города разбита на короткие главы с фотографиями, фактами и лентой времени. На чтение уйдёт 25–35&nbsp;минут, как раз на поездку в электричке.</p>
+        <p class="when">Перед поездкой</p>
+        <h3>Загляните в прошлое дворца</h3>
+        <p>Кто жил за этими стенами? Правда ли, что подземный ход построили для спасения императора? В больших исторических главах собраны фотографии, рассказы о людях и событиях. Легенды мы сверяем с историческими источниками.</p>
+        <p class="when" style="margin-top:2em">На прогулке</p>
+        <h3>Найдите грот «Эхо»</h3>
+        <p>У воды присмотритесь к берегу. Сможете разглядеть выход из дворцового подземелья? В квесте по Гатчине вас ждут и другие подсказки для прогулки.</p>
+        <a class="btn" style="margin-top:1.5em" href="gatchina.html">Открыть Гатчину бесплатно</a>
       </div>
-      <div class="leg-show phones">
-        <div class="ph"><img src="img/screen-story.jpg" alt="Глава о подводной лодке на педалях на экране телефона" loading="lazy"></div>
-        <div class="ph"><img src="img/screen-time.jpg" alt="Лента времени Гатчины на экране телефона" loading="lazy"></div>
-      </div>
+      <div class="leg-show"><img src="img/gatchina.jpg" alt="Гатчина" loading="lazy"></div>
     </div>
-
-    <div class="leg rev">
-      <div class="leg-text">
-        <p class="when">Днём, на прогулке</p>
-        <h3>Ищите то, мимо чего все проходят</h3>
-        <p>Это настоящий квест по Гатчине. Отметьте, что вы уже видели. На саму прогулку заложите несколько часов: парки большие, и торопиться не захочется.</p>
-        <div class="checks" id="qs"></div>
-        <p class="found" id="qs-n" aria-live="polite"></p>
-      </div>
-      <div class="leg-show"><img src="img/mission.jpg" alt="Приоратский дворец в Гатчине" loading="lazy"></div>
-    </div>
-
-    <div class="leg">
-      <div class="leg-text">
-        <p class="when">Вечером, дома</p>
-        <h3>Проверьте, кто слушал внимательнее</h3>
-        <p>В конце каждого города есть викторина. Можно играть вдвоём, всей семьёй или позвать друзей.</p>
-      </div>
-      <div class="leg-show quiz" aria-live="polite">
-        <p class="meta"><b id="qz-city"></b><span id="qz-n"></span></p>
-        <p class="q" id="qz-q"></p>
-        <div class="opts col" id="qz-opts"></div>
-        <p class="ans" id="qz-a" hidden></p>
-        <button type="button" class="next" id="qz-next" hidden>Дальше</button>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="who">
-  <img src="img/sobornaya.jpg" alt="Соборная улица в Гатчине" loading="lazy">
-  <div class="who-in">
-    <h2>С кем поедете?</h2>
-    <dl>
-      <div><dt>С ребёнком</dt><dd>Он ищет тайный ход и спорит о легендах, а не спрашивает, когда домой.</dd></div>
-      <div><dt>Вдвоём</dt><dd>Свидание, на котором есть чем удивить и о чём поговорить.</dd></div>
-      <div><dt>В своём темпе</dt><dd>Без группы и расписания. Знакомый город, увиденный другими глазами.</dd></div>
-    </dl>
   </div>
 </section>
 
 <section class="band sky" id="cities">
   <div class="wrap">
-    <h2>О чём спросить каждый город</h2>
+    <h2>Куда поедете в выходные?</h2>
     <div class="atlas">
       <div class="names" id="names" role="tablist" aria-label="Города"></div>
       <article class="city" id="city" role="tabpanel"></article>
@@ -137,34 +71,11 @@
   </div>
 </section>
 
-<section class="band">
-  <div class="wrap proof">
-    <div>
-      <h2>Легенды мы проверяем</h2>
-      <p>Красивую историю рассказать легко. Мы сверяем её с музеями, энциклопедиями и научными работами и честно пишем, что вышло.</p>
-      <p>Под каждым городом есть список источников. Всего их больше 400, и каждый можно открыть.</p>
-    </div>
-    <ul>
-      <li><span class="v v1">Правда</span><p>В Кронштадте есть улица с чугунной мостовой.</p></li>
-      <li><span class="v v2">Легенда</span><p>В гроте «Эхо» живёт призрак Павла I.</p></li>
-      <li><span class="v v3">Не доказано</span><p>Подземный ход в Гатчине построили, чтобы спасать императора.</p></li>
-    </ul>
-  </div>
-</section>
-
 <section class="buy" id="price">
   <div class="wrap offer">
     <div>
-      <h2>12 поводов уехать на выходные</h2>
-      <p class="lead">Один платёж открывает всю коллекцию.</p>
-      <dl class="nums">
-        <div><dt>62</dt><dd>тематические части</dd></div>
-        <div><dt>121</dt><dd>задание для прогулок</dd></div>
-        <div><dt>67</dt><dd>легенд с проверкой</dd></div>
-        <div><dt>152</dt><dd>исторических факта</dd></div>
-        <div><dt>12</dt><dd>викторин, 134 вопроса</dd></div>
-        <div><dt>12</dt><dd>лент времени</dd></div>
-      </dl>
+      <h2>Все 12 городов в одном путеводителе</h2>
+      <p class="lead">В коллекции 62 исторических раздела и 121 задание для прогулок. У каждого города своя лента времени и викторина.</p>
     </div>
     <div class="pay">
       <div class="price">990 ₽</div>
@@ -184,10 +95,9 @@
   <div class="wrap qa">
     <h2>Частые вопросы</h2>
     <div class="faq">
-      <details open><summary>Что я получу после оплаты?</summary><p>Доступ к 12 городам на этом сайте: главы, факты, легенды, ленты времени, викторины и квесты для прогулок. Это не файл для скачивания, не видеокурс и не экскурсия с гидом.</p></details>
       <details><summary>Можно ли сначала попробовать?</summary><p>Да, <a href="gatchina.html">Гатчина</a> открыта целиком и бесплатно. Остальные города устроены так же.</p></details>
       <details><summary>Сколько времени это займёт?</summary><p>Прочитать один город можно за 25–35 минут. Прогулка с квестом может занять несколько часов: всё зависит от города и вашего темпа.</p></details>
-      <details><summary>С какого возраста будет интересно?</summary><p>С 12 лет. Текст написан просто, но без сюсюканья, поэтому взрослым тоже нескучно.</p></details>
+      <details><summary>С какого возраста будет интересно?</summary><p>С 12 лет. Путеводитель подойдёт и подросткам, и взрослым.</p></details>
       <details><summary>Нужно ли ехать в город?</summary><p>Не обязательно. Читать, угадывать легенды и проходить викторины можно дома. Квест пригодится, когда соберётесь на прогулку.</p></details>
       <details><summary>Входят ли билеты в музеи?</summary><p>Нет. Билеты в музеи и парки покупаются отдельно. Часы работы лучше проверить перед поездкой.</p></details>
       <details><summary>Нужны ли приложение и интернет?</summary><p>Приложение не нужно, путеводитель открывается в браузере телефона, планшета или компьютера. Интернет понадобится.</p></details>
@@ -197,19 +107,13 @@
   </div>
 </section>
 
-<section class="fin">
-  <img src="img/vyborg.jpg" alt="Выборгский замок" loading="lazy">
-  <div class="fin-card">
-    <h2>Куда поедете в&nbsp;эти выходные?</h2>
-    <div class="act"><a class="btn big" href="#price">Открыть все города за 990 ₽</a><a class="btn btn--ghost big" href="gatchina.html#quest">Попробовать квест бесплатно</a></div>
-  </div>
-</section>
+
 </main>
 
 <footer class="footer ex-footer">
   <div class="wrap">
     <div><b class="ex-foot-brand">Нескучная история городов</b><p>Онлайн-путеводитель по городам вокруг Петербурга.</p><details class="credit"><summary>Авторы фотографий</summary><p id="credit"></p></details></div>
-    <div><b>Путеводитель</b><a href="#weekend">Как это работает</a><a href="#cities">Все города</a><a href="gatchina.html">Гатчина</a></div>
+    <div><b>Путеводитель</b><a href="#weekend">Пример поездки</a><a href="#cities">Все города</a><a href="gatchina.html">Гатчина</a></div>
     <div><b>Покупателям</b><a href="#price">Купить доступ</a><a href="#faq">Частые вопросы</a><button type="button" class="textlink" data-login>Войти</button></div>
   </div>
 </footer>
@@ -229,7 +133,7 @@
 </dialog>
 
 <script src="cities.js?v=2"></script>
-<script src="maket.js?v=2"></script>
+<script src="maket.js?v=3"></script>
 <script src="../assets/js/fontsize.js?v=20261221i"></script>
 </body>
 </html>
