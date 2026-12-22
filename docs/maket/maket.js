@@ -6,6 +6,7 @@
   const { towns, legends, quiz, quest } = window.MAKET;
 
   /* Правда или легенда */
+  if ($("lg-opts")) {
   let ln = 0;
   const picture = (id, alt) => { const img = $("lg-img"); if (img.getAttribute("src") === `img/${id}.jpg`) return; img.classList.remove("in"); void img.offsetWidth; img.classList.add("in"); img.src = `img/${id}.jpg`; img.alt = alt; };
   const askLegend = () => {
@@ -29,6 +30,7 @@
   });
   askLegend();
 
+  }
   /* Города */
   const lock = '<svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M12 22h24v18H12zM17 22v-6a7 7 0 0 1 14 0v6M24 29v5"/></svg>';
   const names = $("names");
@@ -39,7 +41,7 @@
     $("city").setAttribute("aria-labelledby", "c-" + t.id);
     $("city").innerHTML = `<img src="img/${t.id}.jpg" alt="${esc(t.name)}">
       <div class="body"><p class="city-name">${esc(t.name)}</p><h3>${esc(t.ask)}</h3>
-        <details><summary>Что ещё внутри</summary><ol>${t.parts.map((p) => `<li>${esc(p)}</li>`).join("")}</ol></details>
+        <details><summary>Исторические разделы</summary><ol>${t.parts.map((p) => `<li>${esc(p)}</li>`).join("")}</ol></details>
         <p class="sum">Заданий для прогулки: ${t.quest}. Легенд: ${t.legends}.</p>
         <a class="btn" href="${open ? "gatchina.html" : "#price"}">${open ? "" : lock}${open ? "Узнать ответ" : "Открыть все города"}</a></div>`;
   };
@@ -53,9 +55,10 @@
     e.preventDefault(); const all = [...names.children], i = (all.indexOf(document.activeElement) + d + all.length) % all.length;
     showTown(i); all[i].focus();
   });
-  showTown(towns.findIndex((t) => t.id === "pushkin"));
+  showTown(towns.findIndex((t) => t.id === "gatchina"));
 
   /* Викторина */
+  if ($("qz-opts")) {
   let qn = 0, qok = 0;
   const askQuiz = () => {
     const q = quiz[qn];
@@ -79,13 +82,16 @@
   });
   askQuiz();
 
+  }
   /* Квест */
+  if ($("qs")) {
   $("qs").innerHTML = quest.map((q, i) => `<label for="qs-${i}"><input type="checkbox" id="qs-${i}">${esc(q)}</label>`).join("");
   const countQuest = () => { $("qs-n").textContent = `Найдено ${$("qs").querySelectorAll(":checked").length} из ${quest.length}`; };
   $("qs").addEventListener("change", countQuest); countQuest();
 
+  }
   /* Оплата и вход ещё не подключены */
-  $("buy").addEventListener("submit", (e) => { e.preventDefault(); $("buy-note").innerHTML = 'Оплата скоро заработает. А пока <a href="gatchina.html#quest">пройдите квест по Гатчине</a>.'; });
+  $("buy").addEventListener("submit", (e) => { e.preventDefault(); $("buy-note").innerHTML = 'Оплата скоро заработает. А пока <a href="gatchina.html">откройте Гатчину бесплатно</a>.'; });
   const dlg = $("login");
   document.querySelectorAll("[data-login]").forEach((b) => b.addEventListener("click", () => { $("login-note").textContent = ""; dlg.showModal(); }));
   $("login-close").addEventListener("click", () => dlg.close());
