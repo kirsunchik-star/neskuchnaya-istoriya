@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Нескучная история городов: главная</title>
-<meta name="claude:search" content="Макет главной страницы интерактивной коллекции «Нескучная история городов»: 12 городов Санкт-Петербурга и Ленинградской области. Можно листать удивительные истории, выбирать город, угадывать легенды, пройти викторину, полистать ленту времени и отметить задания квеста. Светлый журнальный стиль с голубым, жёлтым и пастельными цветами.">
+<title>Нескучная история городов: онлайн-путеводитель с квестами</title>
+<meta name="claude:search" content="Макет главной страницы онлайн-путеводителя «Нескучная история городов»: 12 городов вокруг Петербурга, квесты, игра «Правда или легенда», сценарий выходного дня и покупка доступа за 990 рублей. Белый и нежно-голубой фон, тёмно-синие кнопки, крупные фотографии, экраны путеводителя в телефоне.">
 <meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/css/style.css?v=20261221i">
-<link rel="stylesheet" href="maket.css">
+<link rel="stylesheet" href="maket.css?v=2">
 </head>
 <body class="ex sp">
 
@@ -18,8 +18,8 @@
   <div class="wrap">
     <a class="brand" href="#top"><span class="brand-mark">НИ</span><span>Нескучная история<small>городов</small></span></a>
     <nav class="topnav" aria-label="Разделы">
+      <a class="nav" href="#weekend">Как это работает</a>
       <a class="nav" href="#cities">Города</a>
-      <a class="nav" href="#try">Попробовать</a>
       <a class="nav" href="#faq">Вопросы</a>
       <button type="button" class="enter" data-login>Войти</button>
       <a class="btn" href="#price">Купить доступ</a>
@@ -30,42 +30,106 @@
 <main id="top">
 <section class="cov">
   <div class="cov-text">
-    <p class="where">Санкт-Петербург и Ленинградская область</p>
-    <h1>Знакомые города. Незнакомые истории.</h1>
-    <p class="lead">Интерактивная коллекция историй о 12 городах. Читай дома, по дороге или прямо на месте и замечай то, мимо чего раньше проходил.</p>
+    <p class="where">Онлайн-путеводитель, 12+</p>
+    <h1>12 городов вокруг Петербурга&nbsp;— и в&nbsp;каждом свой квест</h1>
+    <p class="lead"><b>Куда ведёт подземный ход в Гатчине? Как в Петергофе накрывали стол этажом ниже?</b></p>
+    <p class="lead">По дороге угадывайте, где правда, а где легенда. На месте ищите детали, которые легко пропустить.</p>
     <div class="act">
-      <a class="btn big" href="#price">Открыть все города</a>
-      <a class="btn btn--ghost big" href="../gatchina/index.html">Попробовать на Гатчине</a>
+      <a class="btn big" href="#price">Открыть все города за 990 ₽</a>
+      <a class="btn btn--ghost big" href="gatchina.html#quest">Попробовать квест бесплатно</a>
     </div>
-    <p class="terms">990 ₽ один раз. Доступ навсегда, без подписки.</p>
+    <ul class="ticks"><li>Один платёж</li><li>Доступ навсегда</li><li>Без приложения</li></ul>
   </div>
-  <div class="stage" aria-live="polite">
-    <img id="st-img" src="img/peterhof.jpg" alt="Петергоф">
-    <div class="st-card">
-      <p class="st-city" id="st-city">Петергоф</p>
-      <p class="st-hook" id="st-hook">Здесь душ спрятали в нарядной люстре</p>
-      <p class="st-more" id="st-more">В Банном корпусе его замаскировали под люстру из бронзы и стекла с виноградными гроздьями.</p>
-      <button type="button" class="next" id="st-next">Ещё история <svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M4 24h38M32 14l10 10-10 10"/></svg></button>
+  <div class="cov-pic">
+    <img class="palace" src="img/final.jpg" alt="Гатчинский дворец на берегу пруда">
+    <div class="ph"><img src="img/screen-tasks.jpg" alt="Задания квеста по Гатчине на экране телефона: найти две башни, отыскать грот «Эхо», рассмотреть Приорат"></div>
+  </div>
+</section>
+
+<section class="game" id="game">
+  <div class="game-pic"><img id="lg-img" src="img/gatchina.jpg" alt="Гатчина"></div>
+  <div class="game-in">
+    <h2>А вы отличите правду от легенды?</h2>
+    <div class="ask" aria-live="polite">
+      <p class="city-name" id="lg-city"></p>
+      <p class="q" id="lg-q"></p>
+      <div class="opts" id="lg-opts"><button type="button" data-v="1">Правда</button><button type="button" data-v="0">Легенда</button></div>
+      <div id="lg-a" hidden>
+        <p class="verdict" id="lg-v"></p>
+        <p class="ans" id="lg-t"></p>
+        <p class="walk">Задание для прогулки</p>
+        <div class="task"><span class="box" aria-hidden="true"></span><p><b id="lg-task"></b><span id="lg-tip"></span></p></div>
+        <button type="button" class="next" id="lg-next">Следующая загадка</button>
+      </div>
+    </div>
+  </div>
+  <div class="pitch" id="pitch" hidden>
+    <div><h3>Это только один секрет Гатчины</h3>
+    <p>Впереди ещё 11 городов, 121 задание на всю коллекцию и десятки историй, которые захочется рассказать друзьям.</p></div>
+    <a class="btn big" href="#price">Открыть все города за 990 ₽</a>
+  </div>
+</section>
+
+<section class="band" id="weekend">
+  <div class="wrap">
+    <h2>Интересная суббота, которую не нужно придумывать</h2>
+    <p>Выберите город. Остальное уже готово: что рассказать в дороге, что искать на прогулке и о чём поспорить вечером.</p>
+
+    <div class="leg">
+      <div class="leg-text">
+        <p class="when">Утром, в дороге</p>
+        <h3>Узнайте, куда едете</h3>
+        <p>История города разбита на короткие главы с фотографиями, фактами и лентой времени. На чтение уйдёт 25–35&nbsp;минут, как раз на поездку в электричке.</p>
+      </div>
+      <div class="leg-show phones">
+        <div class="ph"><img src="img/screen-story.jpg" alt="Глава о подводной лодке на педалях на экране телефона" loading="lazy"></div>
+        <div class="ph"><img src="img/screen-time.jpg" alt="Лента времени Гатчины на экране телефона" loading="lazy"></div>
+      </div>
+    </div>
+
+    <div class="leg rev">
+      <div class="leg-text">
+        <p class="when">Днём, на прогулке</p>
+        <h3>Ищите то, мимо чего все проходят</h3>
+        <p>Это настоящий квест по Гатчине. Отметьте, что вы уже видели. На саму прогулку заложите несколько часов: парки большие, и торопиться не захочется.</p>
+        <div class="checks" id="qs"></div>
+        <p class="found" id="qs-n" aria-live="polite"></p>
+      </div>
+      <div class="leg-show"><img src="img/mission.jpg" alt="Приоратский дворец в Гатчине" loading="lazy"></div>
+    </div>
+
+    <div class="leg">
+      <div class="leg-text">
+        <p class="when">Вечером, дома</p>
+        <h3>Проверьте, кто слушал внимательнее</h3>
+        <p>В конце каждого города есть викторина. Можно играть вдвоём, всей семьёй или позвать друзей.</p>
+      </div>
+      <div class="leg-show quiz" aria-live="polite">
+        <p class="meta"><b id="qz-city"></b><span id="qz-n"></span></p>
+        <p class="q" id="qz-q"></p>
+        <div class="opts col" id="qz-opts"></div>
+        <p class="ans" id="qz-a" hidden></p>
+        <button type="button" class="next" id="qz-next" hidden>Дальше</button>
+      </div>
     </div>
   </div>
 </section>
 
-<section class="band">
-  <div class="wrap">
-    <h2>Одна коллекция, три способа ею пользоваться</h2>
-    <p>Всё открывается в браузере. Ничего скачивать и устанавливать не нужно.</p>
-    <div class="modes">
-      <article class="m1"><div><h3>Дома</h3><p>Вечером на диване: отгадывать легенды и проходить викторину всей семьёй.</p></div><div class="ph"><img src="img/screen-quiz.jpg" alt="Викторина на экране телефона" loading="lazy"></div></article>
-      <article class="m2"><div><h3>По дороге</h3><p>В электричке или в машине: историю одного города можно прочитать за 25–35 минут.</p></div><div class="ph"><img src="img/screen-story.jpg" alt="Глава на экране телефона" loading="lazy"></div></article>
-      <article class="m3"><div><h3>На месте</h3><p>На прогулке: искать детали по списку и отмечать найденное в телефоне.</p></div><div class="ph"><img src="img/screen-quest.jpg" alt="Квест на экране телефона" loading="lazy"></div></article>
-    </div>
+<section class="who">
+  <img src="img/sobornaya.jpg" alt="Соборная улица в Гатчине" loading="lazy">
+  <div class="who-in">
+    <h2>С кем поедете?</h2>
+    <dl>
+      <div><dt>С ребёнком</dt><dd>Он ищет тайный ход и спорит о легендах, а не спрашивает, когда домой.</dd></div>
+      <div><dt>Вдвоём</dt><dd>Свидание, на котором есть чем удивить и о чём поговорить.</dd></div>
+      <div><dt>В своём темпе</dt><dd>Без группы и расписания. Знакомый город, увиденный другими глазами.</dd></div>
+    </dl>
   </div>
 </section>
 
 <section class="band sky" id="cities">
   <div class="wrap">
-    <h2>Куда отправимся?</h2>
-    <p>Выбери город и посмотри, что спрятано внутри.</p>
+    <h2>О чём спросить каждый город</h2>
     <div class="atlas">
       <div class="names" id="names" role="tablist" aria-label="Города"></div>
       <article class="city" id="city" role="tabpanel"></article>
@@ -73,130 +137,45 @@
   </div>
 </section>
 
-<section class="band" id="try">
-  <div class="wrap">
-    <h2>Попробуй прямо здесь</h2>
-    <p>Это настоящие задания из коллекции.</p>
-    <div class="play" id="play" data-tab="legend">
-      <div class="tabs" role="tablist" aria-label="Что попробовать">
-        <button type="button" role="tab" id="t-legend" data-t="legend" aria-controls="p-legend" aria-selected="true">Легенда или правда?</button>
-        <button type="button" role="tab" id="t-time" data-t="time" aria-controls="p-time" aria-selected="false" tabindex="-1">Лента времени</button>
-        <button type="button" role="tab" id="t-quiz" data-t="quiz" aria-controls="p-quiz" aria-selected="false" tabindex="-1">Викторина</button>
-        <button type="button" role="tab" id="t-quest" data-t="quest" aria-controls="p-quest" aria-selected="false" tabindex="-1">Квест</button>
-      </div>
-
-      <div class="pane" id="p-legend" role="tabpanel" aria-labelledby="t-legend">
-        <img src="img/tunnel.jpg" alt="Подземный ход Гатчинского дворца">
-        <div class="in" aria-live="polite">
-          <p class="meta"><b id="lg-city"></b><span id="lg-n"></span></p>
-          <p class="q" id="lg-q"></p>
-          <div class="opts" id="lg-opts"><button type="button" data-v="1">Правда</button><button type="button" data-v="0">Легенда</button></div>
-          <p class="ans" id="lg-a" hidden></p>
-          <button type="button" class="next" id="lg-next" hidden>Дальше</button>
-        </div>
-      </div>
-
-      <div class="pane" id="p-time" role="tabpanel" aria-labelledby="t-time" hidden>
-        <img src="img/final.jpg" alt="Гатчинский дворец и Карпин пруд">
-        <div class="in">
-          <p class="meta"><b>Гатчина</b><span>Двигай ползунок</span></p>
-          <p class="year" id="tm-year"></p>
-          <p class="q" id="tm-title"></p>
-          <p class="ans" id="tm-text"></p>
-          <input type="range" id="tm" min="0" value="0" aria-label="Год в истории Гатчины">
-          <p class="ends"><span id="tm-from"></span><span id="tm-to"></span></p>
-        </div>
-      </div>
-
-      <div class="pane" id="p-quiz" role="tabpanel" aria-labelledby="t-quiz" hidden>
-        <img src="img/mission.jpg" alt="Приоратский дворец">
-        <div class="in" aria-live="polite">
-          <p class="meta"><b id="qz-city"></b><span id="qz-n"></span></p>
-          <p class="q" id="qz-q"></p>
-          <div class="opts col" id="qz-opts"></div>
-          <p class="ans" id="qz-a" hidden></p>
-          <button type="button" class="next" id="qz-next" hidden>Дальше</button>
-        </div>
-      </div>
-
-      <div class="pane" id="p-quest" role="tabpanel" aria-labelledby="t-quest" hidden>
-        <img src="img/grotto.jpg" alt="Грот «Эхо» в Гатчинском парке">
-        <div class="in">
-          <p class="meta"><b>Гатчина</b><span id="qs-n" aria-live="polite"></span></p>
-          <p class="q">Шесть находок для прогулки. Что из этого ты уже видел?</p>
-          <div class="checks" id="qs"></div>
-        </div>
-      </div>
-    </div>
-    <div class="after"><p>Понравилось? В Гатчине таких открытий ещё много.</p><a class="btn" href="../gatchina/index.html">Продолжить в Гатчине</a></div>
-  </div>
-</section>
-
-<section class="count">
-  <div class="wrap">
-    <h2>Всё это уже внутри</h2>
-    <dl>
-      <div><dt>12</dt><dd>городов</dd></div>
-      <div><dt>62</dt><dd>тематические части</dd></div>
-      <div><dt>152</dt><dd>исторических факта</dd></div>
-      <div><dt>67</dt><dd>легенд с проверкой</dd></div>
-      <div><dt>121</dt><dd>задание для прогулок</dd></div>
-      <div><dt>134</dt><dd>вопроса в 12 викторинах</dd></div>
-    </dl>
-    <a class="btn big" href="#price">Открыть всё за 990 ₽</a>
-  </div>
-</section>
-
 <section class="band">
-  <div class="wrap people">
-    <img src="img/sobornaya.jpg" alt="Соборная улица в Гатчине" loading="lazy">
+  <div class="wrap proof">
     <div>
-      <h2>Для тех, кому любопытно</h2>
-      <dl>
-        <div><dt>Семьям с детьми и подростками</dt><dd>Выходные, на которых интересно всем, а не только взрослым.</dd></div>
-        <div><dt>Тем, кому от 12</dt><dd>Загадки, странные изобретения и вопросы без единственного правильного ответа.</dd></div>
-        <div><dt>Местным</dt><dd>Повод заново посмотреть на город, который видишь каждый день.</dd></div>
-        <div><dt>Тем, кто ездит без экскурсовода</dt><dd>Свой темп, свой маршрут и квест, который подскажет, что искать.</dd></div>
+      <h2>Легенды мы проверяем</h2>
+      <p>Красивую историю рассказать легко. Мы сверяем её с музеями, энциклопедиями и научными работами и честно пишем, что вышло.</p>
+      <p>Под каждым городом есть список источников. Всего их больше 400, и каждый можно открыть.</p>
+    </div>
+    <ul>
+      <li><span class="v v1">Правда</span><p>В Кронштадте есть улица с чугунной мостовой.</p></li>
+      <li><span class="v v2">Легенда</span><p>В гроте «Эхо» живёт призрак Павла I.</p></li>
+      <li><span class="v v3">Не доказано</span><p>Подземный ход в Гатчине построили, чтобы спасать императора.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="buy" id="price">
+  <div class="wrap offer">
+    <div>
+      <h2>12 поводов уехать на выходные</h2>
+      <p class="lead">Один платёж открывает всю коллекцию.</p>
+      <dl class="nums">
+        <div><dt>62</dt><dd>тематические части</dd></div>
+        <div><dt>121</dt><dd>задание для прогулок</dd></div>
+        <div><dt>67</dt><dd>легенд с проверкой</dd></div>
+        <div><dt>152</dt><dd>исторических факта</dd></div>
+        <div><dt>12</dt><dd>викторин, 134 вопроса</dd></div>
+        <div><dt>12</dt><dd>лент времени</dd></div>
       </dl>
     </div>
-  </div>
-</section>
-
-<section class="band sky">
-  <div class="wrap mission">
-    <div>
-      <h2>Историю своего края стоит знать каждому</h2>
-      <p>Мы любим Санкт-Петербург и Ленинградскую область и считаем, что узнавать их историю должно быть просто. Поэтому сделали понятный и удобный проект, который <mark>всегда с собой</mark>.</p>
-      <p>Факты сверяем с музеями, энциклопедиями и научными работами. Источники есть на странице каждого города. Если историки спорят, так и пишем: «не доказано».</p>
-    </div>
-    <img src="img/shlisselburg.jpg" alt="Крепость Орешек" loading="lazy">
-  </div>
-</section>
-
-<section class="band" id="price">
-  <div class="wrap">
-    <div class="offer">
-      <div>
-        <h2>Вся коллекция твоя</h2>
-        <p>Один платёж открывает все 12 городов вместе с легендами, лентами времени, викторинами и квестами.</p>
-        <ol>
-          <li><b>Оставь почту и оплати</b>Через ЮKassa, без автоматических списаний.</li>
-          <li><b>Открой письмо</b>В нём личная ссылка на все города.</li>
-          <li><b>Читай где угодно</b>Для входа с другого устройства хватит почты, пароль не нужен.</li>
-        </ol>
-      </div>
-      <div class="pay">
-        <b>Доступ навсегда, без подписки</b>
-        <div class="price">990 ₽</div>
-        <p>Цена на старте. Потом будет 1800 ₽</p>
-        <form class="mailform" id="buy">
-          <label for="mail">Почта, на которую прислать ссылку</label>
-          <input id="mail" type="email" required autocomplete="email" placeholder="name@mail.ru">
-          <button class="btn big" type="submit">Купить доступ</button>
-          <p class="note" id="buy-note" role="status">Ссылка придёт сразу после оплаты.</p>
-        </form>
-        <button type="button" class="textlink" data-login>Уже покупал? Войти</button>
-      </div>
+    <div class="pay">
+      <div class="price">990 ₽</div>
+      <p>Один раз за все 12 городов. Доступ навсегда, без подписки.</p>
+      <form class="mailform" id="buy">
+        <label for="mail">Электронная почта</label>
+        <input id="mail" type="email" required autocomplete="email" placeholder="name@mail.ru">
+        <button class="btn big" type="submit">Открыть все города</button>
+        <p class="note" id="buy-note" role="status">После оплаты на эту почту придёт личная ссылка. Пароль не нужен.</p>
+      </form>
+      <button type="button" class="textlink" data-login>Уже купили? Войти</button>
     </div>
   </div>
 </section>
@@ -205,12 +184,15 @@
   <div class="wrap qa">
     <h2>Частые вопросы</h2>
     <div class="faq">
-      <details open><summary>Что именно я покупаю?</summary><p>Доступ к материалам внутри сайта: истории 12 городов, факты, легенды, ленты времени, викторины и квесты. Это не PDF-книга, не видеокурс и не экскурсия с гидом.</p></details>
-      <details><summary>Можно ли сначала попробовать?</summary><p>Да, <a href="../gatchina/index.html">Гатчину</a> можно бесплатно прочитать целиком. Остальные города устроены так же.</p></details>
-      <details><summary>Нужно ли ехать в город, чтобы было интересно?</summary><p>Нет. Главы, легенды и викторину можно пройти дома. Квест пригодится, когда соберёшься на прогулку.</p></details>
-      <details><summary>Нужно ли что-то устанавливать?</summary><p>Нет. Это сайт, он открывается в браузере на телефоне, планшете или компьютере.</p></details>
-      <details><summary>Это подписка?</summary><p>Нет. Платишь один раз, и доступ остаётся навсегда.</p></details>
-      <details><summary>Как войти с другого телефона?</summary><p>Нажми «Войти» и введи почту, указанную при оплате. Придёт новая ссылка.</p></details>
+      <details open><summary>Что я получу после оплаты?</summary><p>Доступ к 12 городам на этом сайте: главы, факты, легенды, ленты времени, викторины и квесты для прогулок. Это не файл для скачивания, не видеокурс и не экскурсия с гидом.</p></details>
+      <details><summary>Можно ли сначала попробовать?</summary><p>Да, <a href="gatchina.html">Гатчина</a> открыта целиком и бесплатно. Остальные города устроены так же.</p></details>
+      <details><summary>Сколько времени это займёт?</summary><p>Прочитать один город можно за 25–35 минут. Прогулка с квестом может занять несколько часов: всё зависит от города и вашего темпа.</p></details>
+      <details><summary>С какого возраста будет интересно?</summary><p>С 12 лет. Текст написан просто, но без сюсюканья, поэтому взрослым тоже нескучно.</p></details>
+      <details><summary>Нужно ли ехать в город?</summary><p>Не обязательно. Читать, угадывать легенды и проходить викторины можно дома. Квест пригодится, когда соберётесь на прогулку.</p></details>
+      <details><summary>Входят ли билеты в музеи?</summary><p>Нет. Билеты в музеи и парки покупаются отдельно. Часы работы лучше проверить перед поездкой.</p></details>
+      <details><summary>Нужны ли приложение и интернет?</summary><p>Приложение не нужно, путеводитель открывается в браузере телефона, планшета или компьютера. Интернет понадобится.</p></details>
+      <details><summary>Это подписка?</summary><p>Нет. Вы платите один раз, и доступ остаётся навсегда.</p></details>
+      <details><summary>Как войти с другого телефона?</summary><p>Нажмите «Войти» и введите почту, указанную при оплате. На неё придёт новая ссылка.</p></details>
     </div>
   </div>
 </section>
@@ -218,27 +200,27 @@
 <section class="fin">
   <img src="img/vyborg.jpg" alt="Выборгский замок" loading="lazy">
   <div class="fin-card">
-    <h2>Какой город удивит тебя первым?</h2>
-    <div class="act"><a class="btn big" href="#price">Открыть все города</a><a class="btn btn--ghost big" href="../gatchina/index.html">Попробовать на Гатчине</a></div>
+    <h2>Куда поедете в&nbsp;эти выходные?</h2>
+    <div class="act"><a class="btn big" href="#price">Открыть все города за 990 ₽</a><a class="btn btn--ghost big" href="gatchina.html#quest">Попробовать квест бесплатно</a></div>
   </div>
 </section>
 </main>
 
 <footer class="footer ex-footer">
   <div class="wrap">
-    <div><b class="ex-foot-brand">Нескучная история городов</b><p>Для любопытных от 12 до 90+ лет.</p><details class="credit"><summary>Авторы фотографий</summary><p id="credit"></p></details></div>
-    <div><b>Коллекция</b><a href="#cities">Все города</a><a href="#try">Попробовать</a><a href="../gatchina/index.html">Гатчина</a></div>
-    <div><b>Покупателям</b><button type="button" class="textlink" data-login>Войти</button><p>Контакты продавца, оферту и условия возврата добавим перед запуском оплаты.</p></div>
+    <div><b class="ex-foot-brand">Нескучная история городов</b><p>Онлайн-путеводитель по городам вокруг Петербурга.</p><details class="credit"><summary>Авторы фотографий</summary><p id="credit"></p></details></div>
+    <div><b>Путеводитель</b><a href="#weekend">Как это работает</a><a href="#cities">Все города</a><a href="gatchina.html">Гатчина</a></div>
+    <div><b>Покупателям</b><a href="#price">Купить доступ</a><a href="#faq">Частые вопросы</a><button type="button" class="textlink" data-login>Войти</button></div>
   </div>
 </footer>
 
-<div class="bar" id="bar"><span><b>12 городов</b> за 990 ₽</span><a class="btn" href="#price">Купить</a></div>
+<div class="bar" id="bar"><span><b>12 городов</b>990 ₽, навсегда</span><a class="btn" href="#price">Купить доступ</a></div>
 
 <dialog id="login" aria-labelledby="login-h">
   <form class="mailform" id="login-form">
     <h2 id="login-h">С возвращением!</h2>
-    <p>Введи почту, указанную при оплате. Пришлём новую ссылку для входа.</p>
-    <label for="login-mail">Почта</label>
+    <p>Введите почту, указанную при оплате. Пришлём новую ссылку для входа.</p>
+    <label for="login-mail">Электронная почта</label>
     <input id="login-mail" type="email" required autocomplete="email" placeholder="name@mail.ru">
     <button class="btn big" type="submit">Получить ссылку</button>
     <p class="note" id="login-note" role="status"></p>
@@ -246,8 +228,8 @@
   </form>
 </dialog>
 
-<script src="cities.js"></script>
-<script src="maket.js"></script>
+<script src="cities.js?v=2"></script>
+<script src="maket.js?v=2"></script>
 <script src="../assets/js/fontsize.js?v=20261221i"></script>
 </body>
 </html>
