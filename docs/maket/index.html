@@ -14,7 +14,7 @@
 /* Стили только этой страницы. Цвета и шрифт берутся из общего style.css */
 html{scroll-padding-top:84px;overflow-x:clip}
 body{overflow-x:clip}
-.sp h2{font-weight:300;font-size:clamp(32px,4vw,48px);line-height:1.15;letter-spacing:-.01em;text-wrap:balance}
+.sp h2{font-weight:500;letter-spacing:-.02em!important;font-size:clamp(32px,4vw,48px);line-height:1.15;letter-spacing:-.01em;text-wrap:balance}
 .sp section>.wrap>h2+p{font-size:18px;margin-top:12px;max-width:640px}
 .sp .band{padding:88px 0}
 .sp .sky{background:var(--p-sky)}
@@ -25,20 +25,48 @@ body{overflow-x:clip}
 
 /* Обложка */
 .cover{position:relative;padding-bottom:40px}
-.cover-pic{height:min(68vh,600px);margin-right:24px;border-radius:0 40px 40px 0;overflow:hidden;background:var(--mist)}
+.cover-pic{height:min(74vh,660px);margin-right:24px;border-radius:0 40px 40px 0;overflow:hidden;background:var(--mist)}
 .cover-pic img{width:100%;height:100%;object-fit:cover;object-position:60% 40%;display:block}
-.cover-card{position:relative;z-index:1;background:var(--p-sky);border-radius:32px 48px 32px 72px;max-width:760px;margin-top:-300px;padding:44px 52px 46px}
+.cover-card{position:relative;z-index:1;background:var(--p-sky);border-radius:32px 48px 32px 72px;max-width:740px;margin-top:-410px;padding:44px 52px 46px}
 .cover-card .where{font-weight:700;color:var(--ink)}
-.cover-card h1{font-weight:300;font-size:clamp(36px,4.6vw,58px);line-height:1.08;letter-spacing:-.02em;margin:12px 0 16px;text-wrap:balance}
+.cover-card h1{font-weight:600;font-size:clamp(36px,4.6vw,58px);line-height:1.08;letter-spacing:-.03em;margin:12px 0 16px;text-wrap:balance}
 .cover-card p{font-size:18px;line-height:1.55}
 .cover-act{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
 
-/* Цифры */
-.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;padding:28px 0 0}
-.nums b{display:block;font-weight:300;font-size:clamp(40px,5vw,64px);line-height:1;letter-spacing:-.02em}
-.nums span{display:block;margin-top:8px;font-size:16px}
+/* Главное о покупке, сразу под обложкой */
+.params{list-style:none;margin:0;padding:44px 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.params li{font-size:16px;line-height:1.4;border-top:2px solid var(--ink);padding-top:16px}
+.params b{display:block;font-size:clamp(20px,2vw,25px);line-height:1.2;margin-bottom:4px;letter-spacing:-.01em}
+
+/* Предложение в середине страницы */
+.deal{background:#ffe08a;padding:52px 0}
+.deal .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px 40px;flex-wrap:wrap}
+.deal p{font-size:18px;margin-top:10px}
+.deal .btn,.cover-act .btn:first-child,.fin-card .btn{padding:18px 32px;font-size:16px}
+
+/* Плюсы */
+.plus{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px 44px;margin-top:40px}
+.plus h3{font-weight:600;font-size:22px;line-height:1.25;margin-bottom:8px}
+.plus i{display:grid;place-items:center;width:64px;height:64px;border-radius:50%;margin-bottom:16px}
+.plus .ico{width:30px;height:30px;stroke:var(--ico-ink)}
+.plus p{font-size:17px;line-height:1.5}
+.plus div:nth-child(1) i{background:var(--rub-legend)}.plus div:nth-child(2) i{background:var(--rub-find)}.plus div:nth-child(3) i{background:var(--rub-fact)}
+.plus div:nth-child(4) i{background:var(--rub-rem)}.plus div:nth-child(5) i{background:var(--p-sky)}.plus div:nth-child(6) i{background:var(--p-coral)}
+
+/* Кнопка покупки, которая едет внизу экрана телефона */
+.bar{display:none}
 
 /* Что это */
+.bento{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr) minmax(0,1fr);gap:20px;margin-top:40px}
+.bento>*{border-radius:24px;overflow:hidden;min-height:300px}
+.bento .pic{position:relative;grid-row:span 2;border-radius:32px 32px 32px 88px}
+.bento .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.bento .pic p{position:absolute;right:0;bottom:0;background:#fff;border-radius:40px 0 0 0;padding:20px 26px 18px 30px;max-width:84%;font-size:17px;line-height:1.45}
+.fact{padding:28px 30px;display:flex;flex-direction:column}
+.fact b{font-weight:600;font-size:clamp(30px,3.2vw,44px);line-height:1.08;letter-spacing:-.02em}
+.fact p{font-size:16px;line-height:1.5;margin-top:14px}
+.fact span{margin-top:auto;padding-top:16px;font-size:15px;font-weight:700}
+.f1{background:var(--rub-fact)}.f2{background:var(--rub-rem)}.f3{background:var(--rub-find)}.f4{background:var(--rub-legend)}
 .what{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:64px;align-items:center}
 .what p{font-size:18px;margin-top:18px}
 .what img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:32px 32px 32px 88px;display:block}
@@ -52,12 +80,18 @@ body{overflow-x:clip}
 .screens h3{font-size:20px;font-weight:700;margin:20px 0 6px}
 .screens figcaption p{font-size:16px;line-height:1.5}
 
-/* Программа */
-.prog{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 24px;margin-top:40px}
-.town img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:24px 24px 24px 56px;display:block;background:var(--mist)}
-.town h3{font-weight:400;font-size:26px;margin:16px 0 4px}
-.town>p{font-size:16px;line-height:1.5}
-.town details{margin-top:8px}
+/* Программа: ряды по два и по три города */
+.prog{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:44px 24px;margin-top:40px}
+.town{grid-column:span 2}
+.town:nth-child(5n+1),.town:nth-child(5n+2){grid-column:span 3}
+.shot{position:relative;border-radius:24px 24px 56px 24px;overflow:hidden;aspect-ratio:4/3;background:var(--mist)}
+.town:nth-child(5n+1) .shot,.town:nth-child(5n+2) .shot{aspect-ratio:16/10}
+.shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.town:hover .shot img{transform:scale(1.04)}
+.shot h3{position:absolute;left:0;bottom:0;margin:0;background:#fff;border-radius:0 36px 0 0;padding:14px 28px 4px 2px;font-weight:400;font-size:clamp(24px,2.4vw,32px);line-height:1.2}
+.free{position:absolute;right:16px;top:16px;background:var(--p-sun);border-radius:999px;padding:7px 14px;font-size:14px;font-weight:700}
+.town>p{font-size:16px;line-height:1.5;margin-top:8px}
+.town details{margin-top:4px}
 .town summary{cursor:pointer;list-style:none;font-weight:700;color:var(--navy);font-size:15px;padding:10px 0;display:flex;align-items:center;gap:8px}
 .town summary::-webkit-details-marker{display:none}
 .town summary::after,.faq summary::after{content:"";width:8px;height:8px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg) translate(-2px,-2px);transition:transform .2s;flex:none}
@@ -67,7 +101,9 @@ body{overflow-x:clip}
 .town li::marker{color:var(--ink-soft)}
 
 /* Игра */
-.game{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:56px;align-items:center}
+.game{display:grid;grid-template-columns:minmax(0,.62fr) minmax(0,1.6fr);gap:56px;align-items:stretch}
+.game>img{width:100%;height:100%;max-height:600px;object-fit:cover;border-radius:32px 88px 32px 32px;display:block}
+.game .g-card{margin-top:30px}
 .game p{font-size:18px;margin-top:14px}
 .g-card{background:var(--rub-legend);border:1.5px solid var(--rub-legend-b);border-radius:24px;padding:34px 36px;min-height:290px;display:flex;flex-direction:column}
 .g-card .g-top{display:flex;justify-content:space-between;font-size:15px;font-weight:700;margin:0}
@@ -88,15 +124,26 @@ body{overflow-x:clip}
 .who div:nth-child(2){background:var(--rub-rem);border-color:var(--rub-rem-b)}
 .who div:nth-child(3){background:var(--rub-find);border-color:var(--rub-find-b)}
 
+/* Как получить доступ */
+.steps{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px}
+.steps i{display:grid;place-items:center;width:64px;height:64px;border-radius:50%;font-style:normal;font-size:26px;font-weight:300}
+.steps li:nth-child(1) i{background:var(--rub-rem)}.steps li:nth-child(2) i{background:var(--rub-fact)}.steps li:nth-child(3) i{background:var(--rub-legend)}
+.steps h3{font-weight:500;font-size:23px;margin:18px 0 8px}
+.steps p{font-size:17px;line-height:1.5}
+
 /* Цена */
+.buy{width:100%;margin-top:24px}
+.buy label{display:block;font-size:15px;font-weight:700;margin-bottom:8px}
+.buy input{width:100%;font:500 17px var(--font);min-height:52px;padding:0 20px;border-radius:999px;border:1.5px solid var(--ink);background:#fff;color:var(--ink)}
+.buy .btn{width:100%;justify-content:center;margin-top:12px;min-height:52px;border:0;cursor:pointer}
+.buy p{font-size:14.5px;line-height:1.45;margin-top:12px}
 .offer{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);background:#fff;border-radius:32px 48px 32px 72px;overflow:hidden}
 .offer>div{padding:48px 52px}
 .offer .pay{background:var(--p-sun);display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
 .offer ul{list-style:none;margin:26px 0 0;padding:0;display:grid;gap:13px;font-size:17px;line-height:1.45}
 .offer li{padding-left:32px;position:relative}
 .offer li::before{content:"";position:absolute;left:4px;top:4px;width:7px;height:13px;border:solid var(--ico-ink);border-width:0 2px 2px 0;transform:rotate(45deg)}
-.price{font-weight:300;font-size:clamp(48px,6vw,76px);line-height:1;letter-spacing:-.02em;margin:12px 0 16px}
-.pay .btn{margin:22px 0 0}
+.price{font-weight:600;font-size:clamp(48px,6vw,76px);line-height:1;letter-spacing:-.03em;margin:12px 0 16px}
 .todo{display:inline-block;border:1.5px dashed var(--ink);border-radius:10px;background:#fff;padding:5px 11px;font-size:14px;font-weight:600;line-height:1.4;color:var(--ink)}
 
 /* Отзывы, вопросы, финал */
@@ -117,25 +164,40 @@ body{overflow-x:clip}
 .sp .ex-footer .ex-credit a{text-decoration:underline}
 .sp :focus-visible{outline:3px solid var(--navy);outline-offset:3px}
 
-@media(max-width:1000px){.prog{grid-template-columns:repeat(2,minmax(0,1fr))}.topnav a:not(.btn){display:none}.sp .topnav{display:flex}}
+@media(max-width:1000px){.topnav a:not(.btn){display:none}.sp .topnav{display:flex}}
 @media(max-width:860px){
   .sp .band{padding:60px 0}
-  .cover-pic{height:34vh;min-height:240px;margin-right:12px}
-  .cover-card{margin:-72px 12px 0;padding:28px 24px 30px;border-radius:28px 36px 28px 52px}
+  .cover-pic{height:28vh;min-height:190px;margin-right:12px}
+  .cover-card{margin:-76px 12px 0;padding:22px 22px 26px;border-radius:28px 36px 28px 52px}
   .cover-card p{font-size:17px}
   .cover-card h1{font-size:clamp(29px,8vw,38px)}
   .brand-mark{flex:none}
   .cover-act .btn{width:100%;justify-content:center;text-align:center}
-  .nums{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .what,.game,.qa,.offer,.who{grid-template-columns:minmax(0,1fr)}
+  .params,.plus{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .deal .btn{width:100%;justify-content:center;text-align:center}
+  .what,.game,.qa,.offer,.who,.steps{grid-template-columns:minmax(0,1fr)}
   .what,.game,.qa{gap:30px}
   .offer>div{padding:32px 26px}
   .g-card{padding:26px 24px}
+  .game>img{height:240px;object-position:50% 45%}
+  .steps{gap:30px}
+  .bento{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+  .bento>*{min-height:0}.bento .pic{grid-column:1/-1;grid-row:auto;aspect-ratio:4/3.6}
+  .fact{padding:22px 20px;min-height:230px}
+  .town,.town:nth-child(5n+1),.town:nth-child(5n+2){grid-column:span 3}
+  .font-ctl{transition:opacity .2s}body:not(.moved) .font-ctl{opacity:0;pointer-events:none}
+  .cover-card .where{font-size:14px}.cover-card h1{margin:8px 0 10px}.cover-act{margin-top:18px}
+  .moved .topbar .btn{visibility:hidden}
+  .bar{position:fixed;z-index:50;left:0;right:0;bottom:0;display:flex;align-items:center;justify-content:space-between;gap:16px;background:#fff;border-top:1px solid var(--line);padding:10px 20px;transform:translateY(110%);transition:transform .25s}
+  .moved:not(.at-price) .bar{transform:none}
+  .moved:not(.at-price) .font-ctl{bottom:84px}
   .fin{margin-right:12px}.fin-card{padding:28px 24px}
   .screens{padding-left:20px;padding-right:20px;scroll-padding-left:20px}
 }
 @media(max-width:600px){
-  .prog{grid-template-columns:minmax(0,1fr);gap:32px}
+  .plus{grid-template-columns:minmax(0,1fr);gap:28px}
+  .prog{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin:32px -20px 0;padding:0 20px;scroll-padding-left:20px}.prog::-webkit-scrollbar{display:none}.town{flex:0 0 80%;scroll-snap-align:start}.town,.town:nth-child(5n+1),.town:nth-child(5n+2){grid-column:auto}.town .shot,.town:nth-child(5n+1) .shot,.town:nth-child(5n+2) .shot{aspect-ratio:3/2}
+  .bento .fact{grid-column:1/-1;min-height:190px}
   .topbar .brand small{display:none}
   .topbar .btn{padding:10px 14px;font-size:13px}
 }
@@ -151,7 +213,7 @@ body{overflow-x:clip}
       <a href="#inside">Что внутри</a>
       <a href="#program">Города</a>
       <a href="#faq">Вопросы</a>
-      <a class="btn" href="#price" style="color:#fff">Получить доступ</a>
+      <a class="btn" href="#price" style="color:#fff">Купить доступ</a>
     </nav>
   </div>
 </header>
@@ -162,36 +224,39 @@ body{overflow-x:clip}
   <div class="wrap">
     <div class="cover-card">
       <span class="where">Пригороды Петербурга и Ленобласть</span>
-      <h1>12 городов рядом с Петербургом, у каждого свои секреты</h1>
-      <p>Онлайн-путеводитель для любопытных от 12 до 90+ лет. Читай короткие главы, отличай правду от легенд и выходи на прогулку с готовым квестом.</p>
+      <h1>Открой 12 городов вокруг Петербурга заново</h1>
+      <p>Онлайн-путеводитель с тайнами, легендами и квестами. Читай по дороге, отличай правду от выдумки и ищи секреты прямо на месте.</p>
       <div class="cover-act">
-        <a class="btn" href="#price">Получить доступ</a>
-        <a class="btn btn--ghost" href="../gatchina/index.html">Посмотреть Гатчину</a>
+        <a class="btn" href="#price"><span>Купить за 000 ₽</span></a>
+        <a class="btn btn--ghost" href="../gatchina/index.html">Гатчина бесплатно</a>
       </div>
     </div>
-    <div class="nums">
-      <div><b>12</b><span>городов с историей от первых поселений до наших дней</span></div>
-      <div><b>152</b><span>необычных факта о дворцах, крепостях и людях</span></div>
-      <div><b>67</b><span>городских легенд с проверкой</span></div>
-      <div><b>121</b><span>задание для прогулок</span></div>
-    </div>
+    <ul class="params">
+      <li><b>12 городов</b>и квест в каждом</li>
+      <li><b>25–35 минут</b>на историю одного города</li>
+      <li><b>Прямо в телефоне</b>приложение не нужно</li>
+      <li><b>Один платёж</b>без подписки</li>
+    </ul>
   </div>
 </section>
 
 <section class="band">
-  <div class="wrap what">
-    <div>
-      <h2>История, которую не хочется пролистать</h2>
-      <p>По озеру в Гатчине плавала <mark>подводная лодка на педалях</mark>. В Петергофе стол <mark>сам ездил вниз за едой</mark>. В Кронштадте до сих пор отсчитывают <mark>высоты всей страны</mark>.</p>
-      <p>«Нескучная история городов» собрана из таких историй. Это сайт, который удобно читать с телефона: дома перед поездкой, в электричке или прямо у стен дворца. Один город занимает <span style="white-space:nowrap">25–35</span> минут.</p>
+  <div class="wrap">
+    <h2>История, которую не хочется пролистать</h2>
+    <p>Это сайт для чтения и прогулок. Один город занимает <span style="white-space:nowrap">25–35</span> минут: дома перед поездкой, в электричке или прямо у стен дворца.</p>
+    <div class="bento">
+      <div class="pic"><img src="../assets/img/gatchina/submarine.jpg" alt="Подводная лодка Джевецкого"><p>По озеру в Гатчине плавала <mark>подводная лодка на педалях</mark></p></div>
+      <div class="fact f1"><b>Стол ездил за едой</b><p>Его середину опускали вниз, накрывали и поднимали обратно к гостям.</p><span>Петергоф</span></div>
+      <div class="fact f2"><b>0 метров</b><p>От этого нуля отсчитывают высоты по всей стране.</p><span>Кронштадт</span></div>
+      <div class="fact f3"><b>36 часов</b><p>За столько в 1941 году разобрали Янтарную комнату, чтобы увезти её в Кёнигсберг.</p><span>Пушкин</span></div>
+      <div class="fact f4"><b>3 страны</b><p>Город успел побывать шведским, финским и русским.</p><span>Выборг</span></div>
     </div>
-    <img src="../assets/img/gatchina/submarine.jpg" alt="Подводная лодка Джевецкого">
   </div>
 </section>
 
 <section class="band sky" id="inside">
   <div class="wrap">
-    <h2>Что внутри каждого города</h2>
+    <h2>Что ты получишь в каждом городе</h2>
     <p>Это настоящие страницы Гатчины. Остальные города устроены так же.</p>
   </div>
   <div class="screens" id="screens" tabindex="0" aria-label="Примеры страниц">
@@ -204,23 +269,7 @@ body{overflow-x:clip}
   <div class="wrap ex-scroll" data-for="#screens"><div class="ex-scroll-track"><i></i></div><button type="button" class="ex-scroll-btn" data-d="-1" aria-label="Назад"><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M44 24H6M16 14 6 24l10 10"/></svg></button><button type="button" class="ex-scroll-btn" data-d="1" aria-label="Вперёд"><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M4 24h38M32 14l10 10-10 10"/></svg></button></div>
 </section>
 
-<section class="band">
-  <div class="wrap game">
-    <div>
-      <h2>Попробуй прямо сейчас</h2>
-      <p>Четыре истории из четырёх городов. Какие из них правда, а какие придумали?</p>
-    </div>
-    <div class="g-card" aria-live="polite">
-      <p class="g-top"><span id="g-city"></span><span id="g-n"></span></p>
-      <p class="g-q" id="g-q"></p>
-      <div class="g-btns" id="g-btns"><button type="button" data-v="1">Правда</button><button type="button" data-v="0">Легенда</button></div>
-      <p class="g-a" id="g-a" hidden></p>
-      <button type="button" class="g-next" id="g-next" hidden>Дальше</button>
-    </div>
-  </div>
-</section>
-
-<section class="band" id="program" style="padding-top:0">
+<section class="band" id="program">
   <div class="wrap">
     <h2>12 городов, которые ты откроешь</h2>
     <p>Дворцы, крепости, монастыри и курорты. Нажми «Части», чтобы увидеть, о чём рассказывает каждый город.</p>
@@ -228,24 +277,82 @@ body{overflow-x:clip}
   </div>
 </section>
 
+<section class="deal">
+  <div class="wrap">
+    <div><h2>Все 12 городов одним платежом</h2><p>152 факта, 67 легенд, 121 задание для прогулок и 12 викторин.</p></div>
+    <a class="btn" href="#price"><span>Купить за 000 ₽</span></a>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>Почему с ним интереснее, чем просто гулять</h2>
+    <div class="plus">
+      <div><i><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 42a18 18 0 1 0 0-36 18 18 0 0 0 0 36zM24 14v10l7 5"/></svg></i><h3>Едешь в своём ритме</h3><p>Не нужно ждать группу и подстраиваться под расписание. Остановился, прочитал, пошёл дальше.</p></div>
+      <div><i><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 44S10 30 10 20a14 14 0 0 1 28 0c0 10-14 24-14 24zM24 25a5 5 0 1 0 0-10 5 5 0 0 0 0 10z"/></svg></i><h3>План прогулки уже готов</h3><p>Квест подскажет, что найти в городе. Найденное отмечаешь прямо в телефоне.</p></div>
+      <div><i><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M8 10h32v22H22l-9 8v-8H8zM16 18h16M16 24h10"/></svg></i><h3>Есть что рассказать</h3><p>Запоминаются не даты, а истории: про лодку на педалях, водяные лифты и забытого императора.</p></div>
+      <div><i><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M17 22a6 6 0 1 0 0-12 6 6 0 0 0 0 12zM6 40c0-8 5-13 11-13s11 5 11 13M34 25a4.500 4.500 0 1 0 0-9 4.500 4.500 0 0 0 0 9zM32 30c6-1 10 3 10 10"/></svg></i><h3>Подходит и детям, и взрослым</h3><p>Короткие главы читают с 12 лет, а викторину интересно проходить всей семьёй.</p></div>
+      <div><i><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M7 23 24 8l17 15M12 20v20h24V20M20 40V28h8v12"/></svg></i><h3>Работает и дома</h3><p>Истории, легенды и викторины можно открыть вечером на диване, без всякой поездки.</p></div>
+      <div><i><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 13c-5-4-11-4-18-3v27c7-1 13-1 18 3 5-4 11-4 18-3V10c-7-1-13-1-18 3zM24 13v27"/></svg></i><h3>Легко читать</h3><p>Главное выделено, а размер текста меняется кнопками А− и А+.</p></div>
+    </div>
+  </div>
+</section>
+
 <section class="band sky">
   <div class="wrap">
-    <h2>Кому это понравится</h2>
+    <h2>Кому подойдёт</h2>
     <div class="who">
       <div><h3>Подросткам от 12 лет</h3><p>Нет длинных параграфов и скучных дат. Есть тайны, странные изобретения и вопросы, на которые нет одного правильного ответа.</p></div>
       <div><h3>Семьям на выходных</h3><p>Выбираете город, читаете по дороге, а на месте вместе проходите квест. План прогулки уже готов.</p></div>
-      <div><h3>Всем, кто любит Петербург</h3><p>Даже в знакомом Пушкине или Петергофе найдётся то, мимо чего обычно проходят. Размер текста можно увеличить кнопкой А+.</p></div>
+      <div><h3>Всем, кто любит Петербург</h3><p>Даже в знакомом Пушкине или Петергофе найдётся то, мимо чего обычно проходят.</p></div>
     </div>
   </div>
 </section>
 
 <section class="band">
+  <div class="wrap game">
+    <img src="img/tunnel.jpg" alt="Подземный ход Гатчинского дворца">
+    <div>
+      <h2>Правда или легенда?</h2>
+      <p>Четыре истории из четырёх городов. Попробуй угадать, какие из них придумали.</p>
+    <div class="g-card" aria-live="polite">
+      <p class="g-top"><span id="g-city"></span><span id="g-n"></span></p>
+      <p class="g-q" id="g-q"></p>
+      <div class="g-btns" id="g-btns"><button type="button" data-v="1">Правда</button><button type="button" data-v="0">Легенда</button></div>
+      <p class="g-a" id="g-a" hidden></p>
+      <button type="button" class="g-next" id="g-next" hidden>Дальше</button>
+    </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
   <div class="wrap what">
-    <img src="img/vyborg.jpg" alt="Выборгский замок" style="object-position:50% 30%">
+    <img src="img/grotto.jpg" alt="Грот «Эхо» в Гатчинском парке">
     <div>
       <h2>Легенды мы проверяем</h2>
       <p>Красивую историю легко пересказать и трудно доказать. Поэтому мы сверяем факты с музеями, энциклопедиями и научными работами, а список источников есть <mark>на странице каждого города</mark>.</p>
-      <p>Если историки спорят, мы так и пишем: «не доказано».</p>
+      <p>Если историки спорят, мы так и пишем: «не доказано». А про призрака Павла I в гроте «Эхо» честно говорим: это предание.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="wrap">
+    <h2>Как получить доступ</h2>
+    <ol class="steps">
+      <li><i>1</i><h3>Оставь почту и оплати</h3><p>Один платёж через ЮKassa, без подписки и автоматических списаний.</p></li>
+      <li><i>2</i><h3>Открой письмо</h3><p>На почту сразу придёт личная ссылка. По ней открываются все города.</p></li>
+      <li><i>3</i><h3>Читай и отправляйся гулять</h3><p>Нужен вход с другого устройства? Введи почту и получи новую ссылку. Пароль не нужен.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="wrap">
+    <div class="voices">
+      <div><h2>Что говорят читатели</h2><p>Здесь появятся отзывы первых читателей с именем и городом, который они прошли.</p></div>
+      <span class="todo">Добавить: 3 настоящих отзыва</span>
     </div>
   </div>
 </section>
@@ -254,7 +361,7 @@ body{overflow-x:clip}
   <div class="wrap">
     <div class="offer">
       <div>
-        <h2>Все 12 городов сразу</h2>
+        <h2>Весь путеводитель сразу</h2>
         <ul>
           <li>12 полных историй, 62 части</li>
           <li>152 факта и 67 легенд с проверкой</li>
@@ -265,47 +372,47 @@ body{overflow-x:clip}
         </ul>
       </div>
       <div class="pay">
-        <b>Пригороды Петербурга и Ленобласть</b>
+        <b>Один платёж, без подписки</b>
         <div class="price">000 ₽</div>
         <span class="todo">Уточнить: цена и срок доступа</span>
-        <a class="btn" href="#price">Получить доступ</a>
+        <form class="buy" id="buy">
+          <label for="mail">Почта, на которую прислать ссылку</label>
+          <input id="mail" type="email" required autocomplete="email" placeholder="name@mail.ru">
+          <button class="btn" type="submit">Купить доступ</button>
+          <p id="buy-note" role="status">Сначала хочешь посмотреть? <a href="../gatchina/index.html">Гатчина открыта бесплатно</a></p>
+        </form>
       </div>
     </div>
   </div>
 </section>
 
-<section class="band">
-  <div class="wrap">
-    <div class="voices">
-      <div><h2>Что говорят читатели</h2><p>Здесь появятся отзывы первых читателей с именем и городом, который они прошли.</p></div>
-      <span class="todo">Добавить: 3 настоящих отзыва</span>
-    </div>
-  </div>
-</section>
-
-<section class="band" id="faq" style="padding-top:0">
+<section class="band" id="faq">
   <div class="wrap qa">
     <h2>Частые вопросы</h2>
     <div class="faq">
       <details open><summary>Нужно ли что-то устанавливать?</summary><p>Нет. Это обычный сайт, он открывается в браузере на телефоне, планшете или компьютере.</p></details>
       <details><summary>Нужно ли ехать в город, чтобы было интересно?</summary><p>Нет. Главы, легенды и викторину можно пройти дома. Квест пригодится, когда соберёшься на прогулку.</p></details>
       <details><summary>Сколько времени занимает один город?</summary><p>Чтение занимает <span style="white-space:nowrap">25–35</span> минут. Прогулка с квестом зависит от города: например, на дворцовый парк и Приорат в Гатчине лучше выделить несколько часов.</p></details>
-      <details><summary>Можно ли посмотреть пример?</summary><p>Да, открой <a href="../gatchina/index.html">страницу Гатчины</a>. Остальные города сделаны так же.</p></details>
-      <details><summary>Как я получу доступ после оплаты?</summary><p><span class="todo">Уточнить: ссылка на почту, пароль или личный кабинет</span></p></details>
+      <details><summary>Можно ли посмотреть пример?</summary><p>Да, <a href="../gatchina/index.html">Гатчина</a> открыта бесплатно и целиком. Остальные города сделаны так же.</p></details>
+      <details><summary>Как я получу доступ после оплаты?</summary><p>На почту придёт личная ссылка, по которой открываются все города. Пароль придумывать не нужно.</p></details>
+      <details><summary>А если я сменю телефон или потеряю письмо?</summary><p>Введи на сайте почту, указанную при оплате, и придёт новая ссылка.</p></details>
+      <details><summary>Это подписка?</summary><p>Нет. Платёж один, автоматических списаний не будет.</p></details>
       <details><summary>Появятся ли другие города?</summary><p>Да, готовим разделы «Санкт-Петербург» и «Древние города России». <span class="todo">Уточнить: войдут ли они в цену</span></p></details>
     </div>
   </div>
 </section>
 
 <section class="fin">
-  <img src="img/strelna.jpg" alt="Константиновский дворец в Стрельне">
+  <img src="img/final.jpg" alt="Гатчинский дворец и Карпин пруд">
   <div class="wrap"><div class="fin-card">
     <h2>Куда поедешь в эти выходные?</h2>
     <p>Выбери город, прочитай его историю по дороге и найди секреты на месте.</p>
-    <a class="btn" href="#price">Получить доступ</a>
+    <a class="btn" href="#price"><span>Купить за 000 ₽</span></a>
   </div></div>
 </section>
 </main>
+
+<div class="bar" id="bar"><span><b>12 городов</b> за 000 ₽</span><a class="btn" href="#price">Купить</a></div>
 
 <footer class="footer ex-footer">
   <div class="wrap">
@@ -334,7 +441,7 @@ body{overflow-x:clip}
   ];
   const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
   document.getElementById("prog").innerHTML = towns.map(([id, name, text, parts]) => `
-    <article class="town"><img src="img/${id}.jpg" alt="${esc(name)}" loading="lazy"><h3>${esc(name)}</h3><p>${esc(text)}</p>
+    <article class="town"><div class="shot"><img src="img/${id}.jpg" alt="" loading="lazy">${id === "gatchina" ? '<span class="free">Бесплатно</span>' : ""}<h3>${esc(name)}</h3></div><p>${esc(text)}</p>
     <details><summary>Части: ${parts.length}</summary><ol>${parts.map((p) => `<li>${esc(p)}</li>`).join("")}</ol></details></article>`).join("");
   document.getElementById("credit").innerHTML = "Фото с Wikimedia Commons: " + towns.filter((t) => t[4]).map((t) => `<a href="${esc(t[6])}">${esc(t[1])}</a>, ${esc(t[4])}, ${esc(t[5])}`).join("; ") + ".";
 
@@ -366,6 +473,14 @@ body{overflow-x:clip}
     $("g-a").textContent = "В путеводителе ждут ещё десятки таких историй."; $("g-next").textContent = "Сыграть ещё раз";
   });
   ask();
+
+  // Макет: оплата ещё не подключена
+  $("buy").addEventListener("submit", (e) => { e.preventDefault(); $("buy-note").textContent = "Это макет. Здесь откроется страница оплаты ЮKassa."; });
+  const moved = () => document.body.classList.toggle("moved", scrollY > 700);
+  addEventListener("scroll", moved, { passive: true }); moved();
+
+  const atPrice = new IntersectionObserver((es) => document.body.classList.toggle("at-price", es[0].isIntersecting));
+  atPrice.observe($("price"));
 
   // Полоса прокрутки, как на главной
   const ctl = document.querySelector(".ex-scroll"), row = $("screens"), thumb = ctl.querySelector("i");
