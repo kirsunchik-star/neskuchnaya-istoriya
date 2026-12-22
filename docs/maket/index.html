@@ -89,7 +89,8 @@ body{overflow-x:clip}
 .shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s}
 .town:hover .shot img{transform:scale(1.04)}
 .shot h3{position:absolute;left:0;bottom:0;margin:0;background:#fff;border-radius:0 36px 0 0;padding:14px 28px 4px 2px;font-weight:400;font-size:clamp(24px,2.4vw,32px);line-height:1.2}
-.free{position:absolute;right:16px;top:16px;background:var(--p-sun);border-radius:999px;padding:7px 14px;font-size:14px;font-weight:700}
+.lock{position:absolute;left:16px;top:16px;width:48px;height:48px;border-radius:50%;background:#fff;display:grid;place-items:center}
+.lock .ico{width:24px;height:24px;stroke:var(--ico-ink)}
 .town>p{font-size:16px;line-height:1.5;margin-top:8px}
 .town details{margin-top:4px}
 .town summary{cursor:pointer;list-style:none;font-weight:700;color:var(--navy);font-size:15px;padding:10px 0;display:flex;align-items:center;gap:8px}
@@ -132,6 +133,7 @@ body{overflow-x:clip}
 .steps p{font-size:17px;line-height:1.5}
 
 /* Цена */
+.later{font-size:17px;line-height:1.45}
 .buy{width:100%;margin-top:24px}
 .buy label{display:block;font-size:15px;font-weight:700;margin-bottom:8px}
 .buy input{width:100%;font:500 17px var(--font);min-height:52px;padding:0 20px;border-radius:999px;border:1.5px solid var(--ink);background:#fff;color:var(--ink)}
@@ -227,15 +229,15 @@ body{overflow-x:clip}
       <h1>Открой 12 городов вокруг Петербурга заново</h1>
       <p>Онлайн-путеводитель с тайнами, легендами и квестами. Читай по дороге, отличай правду от выдумки и ищи секреты прямо на месте.</p>
       <div class="cover-act">
-        <a class="btn" href="#price"><span>Купить за 000 ₽</span></a>
-        <a class="btn btn--ghost" href="../gatchina/index.html">Гатчина бесплатно</a>
+        <a class="btn" href="#price"><span>Купить за 990 ₽</span></a>
+        <a class="btn btn--ghost" href="../gatchina/index.html">Посмотреть пример</a>
       </div>
     </div>
     <ul class="params">
       <li><b>12 городов</b>и квест в каждом</li>
       <li><b>25–35 минут</b>на историю одного города</li>
       <li><b>Прямо в телефоне</b>приложение не нужно</li>
-      <li><b>Один платёж</b>без подписки</li>
+      <li><b>Доступ навсегда</b>один платёж, без подписки</li>
     </ul>
   </div>
 </section>
@@ -279,8 +281,8 @@ body{overflow-x:clip}
 
 <section class="deal">
   <div class="wrap">
-    <div><h2>Все 12 городов одним платежом</h2><p>152 факта, 67 легенд, 121 задание для прогулок и 12 викторин.</p></div>
-    <a class="btn" href="#price"><span>Купить за 000 ₽</span></a>
+    <div><h2>Все 12 городов навсегда</h2><p>Сейчас 990 ₽, потом 1800 ₽. 152 факта, 67 легенд, 121 задание для прогулок и 12 викторин.</p></div>
+    <a class="btn" href="#price"><span>Купить за 990 ₽</span></a>
   </div>
 </section>
 
@@ -368,18 +370,19 @@ body{overflow-x:clip}
           <li>Квест для прогулки в каждом городе, всего 121 задание</li>
           <li>12 викторин, 134 вопроса</li>
           <li>Лента времени и список источников для каждого города</li>
+          <li>Доступ навсегда после одного платежа</li>
           <li>Удобно на телефоне и компьютере, приложение не нужно</li>
         </ul>
       </div>
       <div class="pay">
-        <b>Один платёж, без подписки</b>
-        <div class="price">000 ₽</div>
-        <span class="todo">Уточнить: цена и срок доступа</span>
+        <b>Доступ навсегда, без подписки</b>
+        <div class="price">990 ₽</div>
+        <p class="later">Цена на старте. Потом будет 1800 ₽</p>
         <form class="buy" id="buy">
           <label for="mail">Почта, на которую прислать ссылку</label>
           <input id="mail" type="email" required autocomplete="email" placeholder="name@mail.ru">
           <button class="btn" type="submit">Купить доступ</button>
-          <p id="buy-note" role="status">Сначала хочешь посмотреть? <a href="../gatchina/index.html">Гатчина открыта бесплатно</a></p>
+          <p id="buy-note" role="status">Ссылка для входа придёт на эту почту сразу после оплаты.</p>
         </form>
       </div>
     </div>
@@ -393,10 +396,10 @@ body{overflow-x:clip}
       <details open><summary>Нужно ли что-то устанавливать?</summary><p>Нет. Это обычный сайт, он открывается в браузере на телефоне, планшете или компьютере.</p></details>
       <details><summary>Нужно ли ехать в город, чтобы было интересно?</summary><p>Нет. Главы, легенды и викторину можно пройти дома. Квест пригодится, когда соберёшься на прогулку.</p></details>
       <details><summary>Сколько времени занимает один город?</summary><p>Чтение занимает <span style="white-space:nowrap">25–35</span> минут. Прогулка с квестом зависит от города: например, на дворцовый парк и Приорат в Гатчине лучше выделить несколько часов.</p></details>
-      <details><summary>Можно ли посмотреть пример?</summary><p>Да, <a href="../gatchina/index.html">Гатчина</a> открыта бесплатно и целиком. Остальные города сделаны так же.</p></details>
+      <details><summary>Можно ли посмотреть пример?</summary><p>Да, <a href="../gatchina/index.html">Гатчину</a> можно бесплатно прочитать целиком. Остальные города сделаны так же.</p></details>
       <details><summary>Как я получу доступ после оплаты?</summary><p>На почту придёт личная ссылка, по которой открываются все города. Пароль придумывать не нужно.</p></details>
       <details><summary>А если я сменю телефон или потеряю письмо?</summary><p>Введи на сайте почту, указанную при оплате, и придёт новая ссылка.</p></details>
-      <details><summary>Это подписка?</summary><p>Нет. Платёж один, автоматических списаний не будет.</p></details>
+      <details><summary>Это подписка?</summary><p>Нет. Платишь один раз, и доступ остаётся навсегда. Автоматических списаний не будет.</p></details>
       <details><summary>Появятся ли другие города?</summary><p>Да, готовим разделы «Санкт-Петербург» и «Древние города России». <span class="todo">Уточнить: войдут ли они в цену</span></p></details>
     </div>
   </div>
@@ -407,12 +410,12 @@ body{overflow-x:clip}
   <div class="wrap"><div class="fin-card">
     <h2>Куда поедешь в эти выходные?</h2>
     <p>Выбери город, прочитай его историю по дороге и найди секреты на месте.</p>
-    <a class="btn" href="#price"><span>Купить за 000 ₽</span></a>
+    <a class="btn" href="#price"><span>Купить за 990 ₽</span></a>
   </div></div>
 </section>
 </main>
 
-<div class="bar" id="bar"><span><b>12 городов</b> за 000 ₽</span><a class="btn" href="#price">Купить</a></div>
+<div class="bar" id="bar"><span><b>12 городов</b> за 990 ₽</span><a class="btn" href="#price">Купить</a></div>
 
 <footer class="footer ex-footer">
   <div class="wrap">
@@ -439,9 +442,11 @@ body{overflow-x:clip}
     ["tikhvin", "Тихвин", "Два монастыря, водная дорога к Волге и детство великого композитора.", ["Город, которого ещё не было", "Монастыри, купцы и рождение города", "Как маленькая река стала большой дорогой", "Мальчик из дома у реки", "Испытания, возвращение и сегодняшний Тихвин"], "Tsyganov Sergey", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:%D0%A2%D0%B8%D1%85%D0%B2%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D0%BD%D0%B0%D1%81%D1%82%D1%8B%D1%80%D1%8C_%D0%9F%D0%B0%D0%BD%D0%BE%D1%80%D0%B0%D0%BC%D0%B0_02.jpg"],
     ["ivangorod", "Ивангород", "Крепость Ивана III, соседняя Нарва, текстильный район и мир русских сказок.", ["Город, который построили напротив замка", "Кому принадлежала крепость?", "Река, которая работала", "Как река снова разделила город", "Ивангород сегодня"], "KalervoK", "CC0 1.0", "https://commons.wikimedia.org/wiki/File:Ivangorod_fortress.jpg"]
   ];
+  // Замок на городах, которые откроются после покупки
+  const lock = '<span class="lock" role="img" aria-label="Откроется после покупки"><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M12 22h24v18H12zM17 22v-6a7 7 0 0 1 14 0v6M24 29v5"/></svg></span>';
   const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
   document.getElementById("prog").innerHTML = towns.map(([id, name, text, parts]) => `
-    <article class="town"><div class="shot"><img src="img/${id}.jpg" alt="" loading="lazy">${id === "gatchina" ? '<span class="free">Бесплатно</span>' : ""}<h3>${esc(name)}</h3></div><p>${esc(text)}</p>
+    <article class="town"><div class="shot"><img src="img/${id}.jpg" alt="" loading="lazy">${id === "gatchina" ? "" : lock}<h3>${esc(name)}</h3></div><p>${esc(text)}</p>
     <details><summary>Части: ${parts.length}</summary><ol>${parts.map((p) => `<li>${esc(p)}</li>`).join("")}</ol></details></article>`).join("");
   document.getElementById("credit").innerHTML = "Фото с Wikimedia Commons: " + towns.filter((t) => t[4]).map((t) => `<a href="${esc(t[6])}">${esc(t[1])}</a>, ${esc(t[4])}, ${esc(t[5])}`).join("; ") + ".";
 
