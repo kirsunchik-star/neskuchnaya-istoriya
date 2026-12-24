@@ -4,12 +4,24 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Нескучная история городов: онлайн-путеводитель по 12 городам вокруг Петербурга</title>
-<meta name="claude:search" content="Главная страница онлайн-путеводителя «Нескучная история городов»: 12 городов вокруг Петербурга за 990 рублей. Обложка с Выборгским замком, рассказ о проекте, пример главы о Морском соборе в Кронштадте, список городов с вопросами, короткая викторина, покупка и вопросы. Журнальный стиль, белый, небесный и чернильный цвета.">
 <meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lora:wght@500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="glavnaya.css?v=1">
+<style>
+:root{--gap:88px}h1,h2{font-family:var(--sans);font-weight:700;letter-spacing:-.045em}.btn{border-radius:16px}.hero,.promo,.offer2{display:grid;align-items:center;gap:4%;padding:4%;border-radius:36px;background:var(--sky);grid-template-columns:52% 44%}
+.hero{margin-top:16px}.hero h1{font-size:clamp(35px,3.8vw,54px);margin:18px 0}.hero em{font-style:normal;color:var(--blue)}.hero small,.promo small,.features small{font-weight:700;font-size:14px}.actions,.stripe{display:flex;align-items:center;flex-wrap:wrap;gap:20px}.actions{margin-top:28px}.actions a:last-child{font-weight:700;color:var(--blue)}
+figure{position:relative}figure img{width:100%;height:clamp(390px,36vw,500px);object-fit:cover;border-radius:48% 48% 24px 24px}figcaption,figure span{position:absolute;background:white;border-radius:40px;padding:10px 18px;font-size:14px;font-weight:700;left:16px;bottom:16px}figure span{bottom:auto;left:auto;top:2%;right:0;background:var(--blue);color:white;transform:rotate(9deg);border-radius:50%;width:108px;height:108px;text-align:center;padding:17px 0;font-size:44px;line-height:1}figure small{display:block;margin-top:5px}
+.stripe{justify-content:space-between;padding:24px 2%;border-bottom:1px solid var(--line);font-size:16px}
+.module{padding:var(--gap) 0}.module>p,.promo p,.offer2 p{margin-top:16px}.features,.places{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:34px}.features article,.place{padding:30px;border-radius:26px;background:var(--sky)}.features article:nth-child(2){background:var(--blue);color:white}.features h3{margin:28px 0 12px}.features p,.place span{font-size:16px}
+.promo,.offer2{background:var(--ink);color:white}.promo h2{margin-top:20px}.promo a{margin-top:24px}.shots{display:flex;justify-content:center;gap:4%}.shots img{width:44%;border-radius:20px;align-self:center;border:4px solid white}.shots img:first-child{transform:rotate(-5deg)}.shots img:last-child{transform:rotate(4deg) translateY(3%)}
+.place{border:1px solid var(--line);background:white;display:flex;flex-direction:column;text-decoration:none;color:var(--ink);padding:12px 12px 22px;transition:background .18s}.place:hover,.place:focus-visible{background:var(--sky)}.place img{width:100%;aspect-ratio:1.75;object-fit:cover;border-radius:17px}.place strong{font-size:25px;margin:16px 10px 6px}.place span{margin:0 10px 18px}.place b{margin:auto 10px 0;color:var(--blue);font-size:16px}
+.offer2{background:var(--blue);grid-template-columns:60% 36%}.offer2 .btn{width:100%}.offer2 div+div p{font-size:15px;text-align:center}.quiz{background:var(--sky);border:0;margin-bottom:var(--gap)}.quiz .wrap{padding-block:56px}.quiz button:not(.btn){background:white}.promo :focus-visible,.offer2 :focus-visible{outline-color:white}
+@media(max-width:1050px){.stripe{justify-content:center}.head .wrap{gap:14px}.nav{gap:12px}.nav a{font-size:15px}.features article{padding:22px}}
+@media(max-width:900px){.hero,.promo,.offer2{grid-template-columns:100%;gap:30px;padding:30px}.hero figure img{height:320px}.features{grid-template-columns:1fr}.features h3{margin:10px 0}.places{grid-template-columns:repeat(2,minmax(0,1fr))}.shots{max-width:430px;margin:auto}.head .wrap{justify-content:space-between}.head .btn{display:inline-flex;font-size:14px;min-height:42px;padding:0 14px}.nav{gap:0}.hero h1{font-size:clamp(30px,6vw,46px)}.foot{padding-bottom:85px}}
+@media(max-width:600px){.places{grid-template-columns:1fr}.hero,.promo,.offer2{padding:22px 18px;border-radius:24px}.hero{margin:4px -8px 0}.hero figure img{height:235px}.hero h1{font-size:clamp(25px,7vw,36px)}.hero small,.promo small{font-size:12px}.actions,.stripe{flex-direction:column;gap:12px}.actions .btn,.stripe .btn{width:100%;padding:0 8px}.stripe{font-size:15px}.head .wrap{padding:0 12px;gap:6px}.place strong{font-size:22px}figure span{width:84px;height:84px;font-size:32px;padding:13px 0}.module h2,.promo h2,.offer2 h2{font-size:29px}.shots img{border-radius:12px}.hero p{font-size:16px}.promo .btn{padding:0 14px}}
+</style>
 </head>
 <body>
 <a class="skip" href="#top">К содержанию</a>
@@ -18,68 +30,46 @@
   <div class="wrap">
     <a class="brand" href="#top"><span class="mark" aria-hidden="true">НИ</span><span class="name">Нескучная история городов</span></a>
     <nav class="nav" id="nav" aria-label="Разделы">
-      <a href="#about">О проекте</a>
-      <a href="#cities">Города</a>
+      <a href="#about">Как устроено</a>
+      <a href="#cities">Города</a><a href="#quiz">Викторина</a>
       <a href="#faq">Вопросы</a>
     </nav>
-    <button type="button" class="enter" data-login>Войти</button>
     <a class="btn" href="#price" data-buy="header">Купить доступ</a>
     <button type="button" class="menu" id="menu" aria-expanded="false" aria-controls="nav">Меню</button>
   </div>
 </header>
 
 <main id="top">
-<section class="cover">
-  <div class="cover-text">
-    <p class="over">Онлайн-путеводитель по 12 городам вокруг Петербурга • 12+</p>
-    <h1>Путешествовать интереснее, когда знаешь историю</h1>
-    <p class="lead">Прочитайте о городе перед поездкой. А&nbsp;на прогулке рассмотрите детали знакомого дворца, найдите следы прошлого и расскажите близким, что здесь происходило.</p>
-    <div class="act">
-      <a class="btn" id="main-buy" href="#price" data-buy="cover">Купить доступ за 990 ₽</a>
-      <a class="link" href="#inside">Заглянуть внутрь</a>
-    </div>
-    <p class="terms">Один платёж за все 12 городов. Доступ&nbsp;навсегда.</p>
-  </div>
-  <picture class="cover-pic">
-    <source media="(max-width:900px)" srcset="img/vyborg-castle-m.jpg" width="900" height="913">
-    <img src="img/vyborg-castle.jpg" width="1600" height="1217" alt="Башня Святого Олафа и стены Выборгского замка у воды" fetchpriority="high">
-  </picture>
-  <p class="place">Выборг / Ленинградская область</p>
+<div class="wrap">
+<section class="hero">
+<div><small>Онлайн-путеводитель　 /　 12+</small>
+<h1>Изучаем историю <em>Ленинградской области</em> и&nbsp;пригородов Петербурга</h1>
+<p>Выберите город, прочитайте его историю перед поездкой и отправляйтесь на прогулку с квестом.</p>
+<div class="actions"><a class="btn" href="../gatchina/" target="_blank" rel="noopener">Читать про Гатчину ↗</a><a href="#cities">Все 12 городов ↓</a></div></div>
+<figure><img src="img/vyborg-castle.jpg" alt="Выборгский замок у воды" fetchpriority="high"><figcaption>Выборгский замок</figcaption><span>12<br><small>городов</small></span></figure>
 </section>
-
-<section class="about wrap" id="about">
-  <h2>Мы хотим, чтобы каждый знал историю своего края</h2>
-  <div class="note">
-    <p>«Нескучная история городов» — наш путеводитель для взрослых и подростков. Мы рассказываем, как росли города, кто в них жил и почему они выглядят так сегодня. Проверяем легенды по источникам и предлагаем задания для прогулки.</p>
-    <p>В коллекции 62 исторических раздела и 121 задание. Читать можно дома, в дороге и прямо на прогулке.</p>
-    <p class="sign">Авторы «Нескучной истории городов»</p>
-    <a class="link" href="#price" data-buy="about">Все 12 городов за 990 ₽</a>
-  </div>
-</section>
-
-<section class="inside" id="inside">
-  <div class="wrap">
-    <div class="story">
-      <h2>В Кронштадте море даже под ногами</h2>
-      <p>Когда войдёте в Морской собор, на минуту отведите взгляд от купола. На полу можно разглядеть морских звёзд, рыб и корабли.</p>
-    </div>
-    <div class="screens">
-      <img src="img/screen-sobor.jpg" width="585" height="1008" loading="lazy" alt="Экран главы «Собор, в котором даже пол напоминает о море» с фотографией Морского собора">
-      <img src="img/screen-sobor-pol.jpg" width="585" height="1008" loading="lazy" alt="Продолжение главы: на мозаичном полу можно разглядеть рыб, морских звёзд и корабли">
-    </div>
-    <div class="task">
-      <h3>Задание для прогулки</h3>
-      <p>Кто первым найдёт морскую звезду?</p>
-    </div>
-  </div>
-</section>
-
-<section class="cities wrap" id="cities">
-  <h2>Все 12 городов в одном путеводителе</h2>
-  <ul class="towns" id="towns" role="list" data-src="../data/"></ul>
-  <a class="btn" href="#price" data-buy="cities">Купить доступ за 990 ₽</a>
-</section>
-
+<div class="stripe"><b>62 исторических раздела</b><b>121 задание для прогулок</b><b>12 викторин</b><a class="btn" id="main-buy" href="#price" data-buy="hero">Купить доступ за 990 ₽</a></div>
+<section class="module" id="about"><h2>Чем хорош такой формат?</h2>
+<p>Мы хотим, чтобы каждый знал историю своего края. Поэтому в каждом городе можно читать, исследовать и играть в своём темпе.</p>
+<div class="features">
+<article><small>01　/　До поездки</small><h3>Сложите события в одну историю</h3><p>Читайте большие главы о людях и городах. На ленте времени легко увидеть, что происходило в одну эпоху.</p></article>
+<article><small>02　/　В дороге</small><h3>Разберите легенды</h3><p>Попробуйте угадать, где правда. Мы сверили городские предания с источниками и объяснили, чему можно верить.</p></article>
+<article><small>03　/　На месте</small><h3>Поиграйте в следопытов</h3><p>Ищите детали на фасадах и во дворцах по подсказкам квеста. Потом устройте семейную викторину.</p></article>
+</div></section>
+<section class="promo"><div><small>Фрагмент путеводителя　 /　 Кронштадт</small><h2>Море под ногами</h2><p>В Морском соборе на минуту отведите взгляд от купола. На полу можно разглядеть рыб, корабли и морских звёзд. Кто первым найдёт звезду?</p><a class="btn light" href="../kronstadt/" target="_blank" rel="noopener">Читать дальше ↗</a></div><div class="shots"><img loading="lazy" src="img/screen-sobor.jpg" alt="Глава о Морском соборе"><img loading="lazy" src="img/screen-sobor-pol.jpg" alt="Мозаика на полу собора"></div></section>
+<section class="module" id="cities"><h2>Все 12 городов в одном путеводителе</h2><p>Начните с вопроса, который вас зацепил. Каждый город откроется в новой вкладке.</p><div class="places"><a class="place" href="../vyborg/" target="_blank" rel="noopener"><img src="img/vyborg.jpg" alt="Выборгский замок" loading="lazy"><strong>Выборг</strong><span>Как крепостная башня превратилась в ресторан?</span><b>Читать историю ↗</b></a>
+<a class="place" href="../gatchina/" target="_blank" rel="noopener"><img src="img/gatchina.jpg" alt="Гатчинский дворец на берегу озера" loading="lazy"><strong>Гатчина</strong><span>Как подводная лодка плавала на педалях?</span><b>Читать историю ↗</b></a>
+<a class="place" href="../pushkin/" target="_blank" rel="noopener"><img src="img/pushkin.jpg" alt="Екатерининский дворец в Пушкине" loading="lazy"><strong>Пушкин</strong><span>Почему в Лицее боялись заговорить по-русски?</span><b>Читать историю ↗</b></a>
+<a class="place" href="../peterhof/" target="_blank" rel="noopener"><img src="img/peterhof.jpg" alt="Большой каскад в Петергофе" loading="lazy"><strong>Петергоф</strong><span>Как накрыть стол, если он стоит этажом ниже?</span><b>Читать историю ↗</b></a>
+<a class="place" href="../kronstadt/" target="_blank" rel="noopener"><img src="img/kronstadt.jpg" alt="Морской Никольский собор в Кронштадте" loading="lazy"><strong>Кронштадт</strong><span>Зачем корабельные повара сходили на берег, чтобы сварить обед?</span><b>Читать историю ↗</b></a>
+<a class="place" href="../lomonosov/" target="_blank" rel="noopener"><img src="img/lomonosov.jpg" alt="Большой Меншиковский дворец в Ломоносове" loading="lazy"><strong>Ломоносов</strong><span>Как кататься с горки посреди лета?</span><b>Читать историю ↗</b></a>
+<a class="place" href="../strelna/" target="_blank" rel="noopener"><img src="img/strelna.jpg" alt="Константиновский дворец в Стрельне" loading="lazy"><strong>Стрельна</strong><span>Кто из хозяев Стрельны отказался стать императором?</span><b>Читать историю ↗</b></a>
+<a class="place" href="../sestroretsk/" target="_blank" rel="noopener"><img src="img/sestroretsk.jpg" alt="Берег Финского залива в Сестрорецке" loading="lazy"><strong>Сестрорецк</strong><span>Почему рубль здесь весил почти килограмм?</span><b>Читать историю ↗</b></a>
+<a class="place" href="../shlisselburg/" target="_blank" rel="noopener"><img src="img/shlisselburg.jpg" alt="Крепость Орешек у Шлиссельбурга" loading="lazy"><strong>Шлиссельбург</strong><span>Откуда у узников крепости десять тысяч книг?</span><b>Читать историю ↗</b></a>
+<a class="place" href="../priozersk/" target="_blank" rel="noopener"><img src="img/priozersk.jpg" alt="Крепость Корела в Приозерске" loading="lazy"><strong>Приозерск</strong><span>Как в северный город попали Маугли и Багира?</span><b>Читать историю ↗</b></a>
+<a class="place" href="../tikhvin/" target="_blank" rel="noopener"><img src="img/tikhvin.jpg" alt="Тихвинский Успенский монастырь" loading="lazy"><strong>Тихвин</strong><span>Почему автор «Полёта шмеля» сначала стал моряком?</span><b>Читать историю ↗</b></a>
+<a class="place" href="../ivangorod/" target="_blank" rel="noopener"><img src="img/ivangorod.jpg" alt="Ивангородская крепость" loading="lazy"><strong>Ивангород</strong><span>Зачем крепость построили в 150 метрах от чужого замка?</span><b>Читать историю ↗</b></a></div></section>
+</div>
 <section class="quiz" id="quiz">
   <div class="wrap">
     <h2>Насколько хорошо вы знаете окрестности Петербурга?</h2>
@@ -87,23 +77,7 @@
   </div>
 </section>
 
-<section class="buy" id="price">
-  <div class="wrap">
-    <div>
-      <h2>Все 12 городов останутся с вами</h2>
-      <p>Исторические главы, ленты времени, проверенные легенды, квесты и викторины в одном онлайн-путеводителе.</p>
-    </div>
-    <form id="buy" novalidate>
-      <p class="price"><b>990 ₽</b> за всю коллекцию. Один платёж, без подписки.</p>
-      <label for="mail">Электронная почта</label>
-      <input id="mail" name="email" type="email" inputmode="email" autocomplete="email" required aria-describedby="mail-note">
-      <p class="hint" id="mail-note" role="status">По этому адресу вы будете входить в путеводитель.</p>
-      <button class="btn light" type="submit">Перейти к оплате • 990 ₽</button>
-      <p class="already">Уже покупали? <button type="button" class="link" data-login>Войти</button></p>
-    </form>
-  </div>
-</section>
-
+<div class="wrap"><section class="offer2" id="price"><div><h2>Вся коллекция за 990 ₽</h2><p>Один платёж за 12 городов. Доступ навсегда, без подписки.</p></div><div><button class="btn light" onclick="document.getElementById('preview').showModal()">Купить доступ</button><p>Пока все города открыты без оплаты.</p></div></section></div>
 <section class="faq wrap" id="faq">
   <h2>Вопросы</h2>
   <dl>
@@ -111,7 +85,7 @@
     <div><dt>Можно читать дома?</dt><dd>Да. Задания для прогулки можно оставить до поездки.</dd></div>
     <div><dt>Что понадобится?</dt><dd>Устройство с браузером и интернет. Скачивать приложение не&nbsp;нужно.</dd></div>
     <div><dt>Входят ли билеты?</dt><dd>Билеты в музеи и парки покупаются отдельно.</dd></div>
-    <div><dt>Это подписка?</dt><dd>Нет. Вы платите один раз за все 12 городов.</dd></div>
+    <div><dt>Это подписка?</dt><dd>Нет. Планируется один платёж за всю коллекцию. Сейчас все города открыты.</dd></div>
   </dl>
 </section>
 </main>
@@ -126,19 +100,64 @@
 
 <div class="bar" id="bar"><a class="btn" href="#price" data-buy="bar">Купить доступ за 990 ₽</a></div>
 
-<dialog id="login" aria-labelledby="login-h">
-  <form id="login-form" novalidate>
-    <h2 id="login-h">Вход</h2>
-    <label for="login-mail">Электронная почта, указанная при покупке</label>
-    <input id="login-mail" name="email" type="email" inputmode="email" autocomplete="email" required aria-describedby="login-note">
-    <p class="hint" id="login-note" role="status"></p>
-    <button class="btn" type="submit">Войти</button>
-    <button type="button" class="link" id="login-close">Закрыть</button>
-  </form>
-</dialog>
+<dialog id="preview" aria-labelledby="pt"><h2 id="pt">Все города открыты</h2><p>Оплата пока не подключена. Уже сейчас можно читать все главы и проходить квесты без регистрации.</p><a class="btn" href="#cities" onclick="this.closest('dialog').close()">Выбрать город</a><form method="dialog"><button class="link">Закрыть</button></form></dialog>
 
 <script src="cities.js?v=3"></script>
-<script src="glavnaya.js?v=1"></script>
+<script>// Главная: меню, список городов, викторина, форма покупки, вход и нижняя панель на телефоне.
+{
+  const $ = (id) => document.getElementById(id);
+  const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+  const { towns, quiz } = window.MAKET;
+  const wide = matchMedia("(min-width:901px)");
+
+  /* События для будущей аналитики. Почту сюда не передаём. */
+  const track = (event, block) => (window.dataLayer = window.dataLayer || []).push(block ? { event, block } : { event });
+  track("view");
+  document.addEventListener("click", (e) => { const a = e.target.closest("[data-buy]"); if (a) track("to_price", a.dataset.buy); });
+
+  /* Меню на телефоне */
+  const menu = $("menu"), nav = $("nav");
+  const openMenu = (on) => { nav.classList.toggle("open", on); menu.setAttribute("aria-expanded", on); menu.textContent = on ? "Закрыть" : "Меню"; };
+  menu.addEventListener("click", () => openMenu(!nav.classList.contains("open")));
+  nav.addEventListener("click", (e) => { if (e.target.closest("a")) openMenu(false); });
+  addEventListener("keydown", (e) => { if (e.key === "Escape" && nav.classList.contains("open")) { openMenu(false); menu.focus(); } });
+
+  /* Викторина: один вопрос на экране, объяснение после любого ответа */
+  let n = 0, right = 0;
+  const ask = (focus) => {
+    const q = quiz[n];
+    $("q").innerHTML = `<p class="num">${n + 1} из ${quiz.length}</p><h3 tabindex="-1">${esc(q.q)}</h3>
+      <div class="opts">${q.options.map((o) => `<button type="button">${esc(o)}</button>`).join("")}</div><div class="exp" hidden></div>`;
+    if (focus) $("q").querySelector("h3").focus({ preventScroll: true });
+  };
+  $("q").addEventListener("click", (e) => {
+    const b = e.target.closest("button"); if (!b) return;
+    if (b.dataset.next !== undefined) {
+      if (++n < quiz.length) return ask(true);
+      $("q").innerHTML = `<h3 tabindex="-1">Верных ответов: ${right} из ${quiz.length}</h3><p>Выберите город и продолжайте знакомство с его историей.</p><a class="btn" href="#cities">Выбрать город</a>`;
+      return $("q").querySelector("h3").focus({ preventScroll: true });
+    }
+    const q = quiz[n], all = [...$("q").querySelectorAll(".opts button")], i = all.indexOf(b), hit = i === q.correct;
+    if (i < 0) return;
+    right += hit; all.forEach((x) => { x.disabled = true; });
+    all[q.correct].classList.add("yes"); all[q.correct].insertAdjacentHTML("beforeend", "<span>правильный ответ</span>");
+    if (!hit) { b.classList.add("no"); b.insertAdjacentHTML("beforeend", "<span>ваш ответ</span>"); }
+    const x = $("q").querySelector(".exp");
+    x.innerHTML = `<p><b>${hit ? "Верно." : "Не совсем."}</b> ${esc(q.explain)}</p><button type="button" class="btn ghost" data-next>${n < quiz.length - 1 ? "Следующий вопрос" : "Посмотреть итог"}</button>`;
+    x.hidden = false; x.querySelector("button").focus({ preventScroll: true });
+  });
+  ask();
+
+  /* Панель покупки на телефоне: прячется у главной кнопки, у формы и при открытой клавиатуре */
+  const seen = { main: true, form: false }, bar = $("bar");
+  const update = () => bar.classList.toggle("on", !seen.main && !seen.form && !document.activeElement?.matches("input"));
+  const watch = (el, key) => new IntersectionObserver((es) => { seen[key] = es.at(-1).isIntersecting; update(); }).observe(el);
+  watch($("main-buy"), "main"); watch($("price"), "form");
+  document.addEventListener("focusin", update); document.addEventListener("focusout", () => setTimeout(update));
+
+  $("credit").innerHTML = 'Викисклад. Обложка: <a href="https://commons.wikimedia.org/wiki/File:Vyborg_06-2012_Castle_06.jpg">Выборгский замок</a>, А.Савин, Википедия, лицензия Free Art, кадрировано. Города: ' + towns.filter((t) => t.photo).map((t) => `<a href="${esc(t.photo[2])}">${esc(t.name)}</a>, ${esc(t.photo[0])}, ${esc(t.photo[1])}`).join("; ") + ".";
+}
+</script>
 <script src="../assets/js/fontsize.js?v=20261221i"></script>
 </body>
 </html>
