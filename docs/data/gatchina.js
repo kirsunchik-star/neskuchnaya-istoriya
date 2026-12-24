@@ -380,7 +380,7 @@ window.CITY = {
           "type": "story",
           "title": "Подводный велосипед",
           "img": IMG.submarine,
-          "imgAlt": "Подлинная подводная лодка Джевецкого в Военно-морском музее Петербурга",
+          "imgAlt": "Подводная лодка Джевецкого в Военно-морском музее Петербурга",
           "hook": "Подводная лодка, у которой вместо мотора… педали.",
           "text": [
             "В конце XIX века инженер Степан Джевецкий искал способ двигаться под водой без привычного двигателя. В 1879 году построили его вторую подводную лодку: люди внутри **крутили педали**, а те приводили в движение винт.",
@@ -521,13 +521,13 @@ window.CITY = {
             {
               "title": "Музей истории военной авиации",
               "icon": "plane",
-              "img": IMG.aviation,
               "teaser": "Настоящие самолёты и вертолёты у первого аэродрома.",
               "text": "В музее рассказывают о зарождении авиации в Гатчине. Во дворе можно увидеть исторические самолёты и вертолёты; доступ к отдельным экспонатам лучше уточнить заранее. Балтийская ул., 4."
             },
             {
               "title": "Музей авиационных двигателей",
               "icon": "bolt",
+              "img": IMG.aviation,
               "teaser": "Музей при авиаремонтном заводе.",
               "text": "Музей при авиаремонтном предприятии знакомит с историей авиационных двигателей и их создателей. Условия посещения уточняй заранее: экскурсии организуют по записи. Ул. Григорина, 7."
             },
@@ -984,13 +984,13 @@ window.CITY = {
       "url": "https://commons.wikimedia.org/wiki/File:Berezoviy_domik_i_portal_Maska%2C_Gatchina.jpg"
     },
     {
-      "what": "Павильон Венеры",
+      "what": "Павильон Венеры (кадрировано)",
       "author": "Иван Стасюк",
       "license": "CC BY-SA 3.0",
       "url": "https://commons.wikimedia.org/wiki/File:%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%91%D0%B5%D0%BB%D0%BE%D0%B5_%D1%81_%D0%BE%D1%81%D1%82%D1%80%D0%BE%D0%B2%D0%BE%D0%BC_%D0%9B%D1%8E%D0%B1%D0%B2%D0%B8_%D0%B8_%D0%BF%D0%B0%D0%B2%D0%B8%D0%BB%D1%8C%D0%BE%D0%BD%D0%BE%D0%BC_%D0%92%D0%B5%D0%BD%D0%B5%D1%80%D1%8B.jpg"
     },
     {
-      "what": "Коннетабль",
+      "what": "Коннетабль (кадрировано)",
       "author": "Екатерина Борисова",
       "license": "CC BY-SA 4.0",
       "url": "https://commons.wikimedia.org/wiki/File:%D0%93%D0%B0%D1%82%D1%87%D0%B8%D0%BD%D0%B0._%D0%9A%D0%BE%D0%BD%D0%BD%D0%B5%D1%82%D0%B0%D0%B1%D0%BB%D1%8C%2C_%D0%BE%D0%B1%D0%B5%D0%BB%D0%B8%D1%81%D0%BA_02.jpg"
@@ -1002,7 +1002,7 @@ window.CITY = {
       "url": "https://commons.wikimedia.org/wiki/File:%D0%93%D0%B0%D1%82%D1%87%D0%B8%D0%BD%D0%B0._%D0%9F%D0%B0%D0%B2%D0%B8%D0%BB%D1%8C%D0%BE%D0%BD_%D0%9E%D1%80%D0%BB%D0%B0_%D0%BF%D0%BE%D1%81%D0%BB%D0%B5_%D1%80%D0%B5%D1%81%D1%82%D0%B0%D0%B2%D1%80%D0%B0%D1%86%D0%B8%D0%B8_03.jpg"
     },
     {
-      "what": "Горбатый мостик",
+      "what": "Горбатый мостик (кадрировано)",
       "author": "GAlexandrova",
       "license": "CC BY-SA 3.0",
       "url": "https://commons.wikimedia.org/wiki/File:%D0%93%D0%B0%D1%82%D1%87%D0%B8%D0%BD%D0%B0._%D0%93%D0%BE%D1%80%D0%B1%D0%B0%D1%82%D1%8B%D0%B9_%D0%BC%D0%BE%D1%81%D1%82.JPG"
@@ -1044,7 +1044,7 @@ window.CITY = {
       "url": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%BE%D0%BB%D1%8C%D1%88%D0%BE%D0%B9_%D0%93%D0%B0%D1%82%D1%87%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%B4%D0%B2%D0%BE%D1%80%D0%B5%D1%86_%D0%BF%D0%BE%D1%81%D0%BB%D0%B5_%D0%B2%D0%BE%D0%B9%D0%BD%D1%8B.jpg"
     },
     {
-      "what": "Соборная улица",
+      "what": "Соборная улица (кадрировано)",
       "author": "Artem Topchiy",
       "license": "общественное достояние",
       "url": "https://commons.wikimedia.org/wiki/File:Gatchina._Sobornaya_street.jpg"
