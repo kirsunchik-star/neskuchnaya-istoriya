@@ -46,6 +46,7 @@ h1{font-size:clamp(36px,4.9vw,70px)}
 .pic{position:relative}.pic img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:28px}
 .pic div{position:absolute;left:12px;bottom:12px;display:flex;flex-wrap:wrap;gap:6px}
 .pill.on{background:var(--sun)}
+.narrow{display:none}
 .formats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
 .formats article{border-radius:40px;padding:30px 30px 34px;position:relative}
 .formats svg{display:block;height:92px;margin:0 0 20px -14px;transform:rotate(-5deg)}
@@ -123,7 +124,10 @@ footer :focus-visible{outline-color:var(--sun)}
   .hero{padding:122px 20px 44px}.plus{font-size:17px;gap:13px}.plus li{gap:11px}.plus svg{width:27px}
   .btn.big{width:100%;padding:0 14px}
   
-  .formats{grid-template-columns:1fr}.formats article{border-radius:34px;padding:22px 24px 28px}.formats svg{height:84px}.formats h3{font-size:25px}.formats p{font-size:18px}
+  /* Карточки на телефоне короткие: маленькая картинка рядом с заголовком */
+  .formats{gap:10px}.formats article{border-radius:24px;padding:14px 18px 16px;display:grid;grid-template-columns:52px 1fr;gap:4px 14px;align-items:center}
+  .formats svg{width:52px;height:44px;margin:0}.formats h3{font-size:20px;margin:0}.formats p{grid-column:1/-1;font-size:16px;line-height:1.4}
+  .wide{display:none}.narrow{display:inline}
   .when{border-radius:34px;padding:30px 24px}.when p{font-size:18px}.guide{border-radius:30px;padding:24px 16px}
   .three{grid-template-columns:minmax(0,1fr)}.three h3{font-size:24px}.three article:nth-child(n){transform:none}.know,.game{border-radius:34px;margin:0 -8px;padding:30px 18px}.window{min-height:0}.game .window{padding:24px 18px}.end{padding:20px 0}
   .tabs{border-radius:32px}.tabs button{padding:0 18px}
