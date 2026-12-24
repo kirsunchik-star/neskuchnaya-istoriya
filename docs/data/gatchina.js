@@ -10,20 +10,22 @@
    ========================================================= */
 
 const IMG = {
-  birch:  "../assets/img/gatchina/park_birch_house.jpg",
-  venus:  "../assets/img/gatchina/park_venus_pavilion.jpg",
-  konne:  "../assets/img/gatchina/park_connetable.jpg",
-  bridge: "../assets/img/gatchina/park_humpback_bridge.jpg",
-  grotto: "../assets/img/gatchina/park_echo_grotto.jpg",
-  coat:   "../assets/img/gatchina/coat_of_arms.png",
-  priory: "../assets/img/gatchina/priory.jpg",
-  karpin: "../assets/img/gatchina/karpin_pond.jpg",
-  eaglePav: "../assets/img/gatchina/park_eagle_pavilion.jpg",
-  palace: "../assets/img/gatchina/palace_fortress.jpg",
-  submarine: "../assets/img/gatchina/submarine.jpg",
-  aerodrome: "../assets/img/gatchina/aerodrome.jpg",
-  ruins: "../assets/img/gatchina/ruins_1944.jpg",
-  sobornaya: "../assets/img/gatchina/sobornaya.jpg"
+  birch:  "../assets/img/gatchina/photo/birch.jpg",
+  venus:  "../assets/img/gatchina/photo/venus.jpg",
+  konne:  "../assets/img/gatchina/photo/konnetable.jpg",
+  bridge: "../assets/img/gatchina/photo/humpback-bridge.jpg",
+  grotto: "../assets/img/gatchina/photo/tunnel.jpg",
+  coat:   "../assets/img/gatchina/photo/coat.png",
+  priory: "../assets/img/gatchina/photo/priory.jpg",
+  karpin: "../assets/img/gatchina/photo/karpin.jpg",
+  eaglePav: "../assets/img/gatchina/photo/eagle-pavilion.jpg",
+  palace: "../assets/img/gatchina/photo/palace.jpg",
+  submarine: "../assets/img/gatchina/photo/submarine.jpg",
+  submarineMonument: "../assets/img/gatchina/photo/submarine-monument.jpg",
+  zvereva: "../assets/img/gatchina/photo/zvereva.jpg",
+  aviation: "../assets/img/gatchina/photo/aviation.jpg",
+  ruins: "../assets/img/gatchina/photo/ruins.jpg",
+  sobornaya: "../assets/img/gatchina/photo/sobornaya.jpg"
 };
 
 window.CITY = {
@@ -33,7 +35,7 @@ window.CITY = {
   name: "Гатчина",
   tagline: "Город с секретами",
   subtitle: "Нескучная история города под Петербургом",
-  heroImage: "../assets/img/gatchina/p02_palace_birches.jpg",
+  heroImage: "../assets/img/gatchina/photo/hero.jpg",
   heroBadge: "Императорский город, парк, изобретения и истории, в которые легко влюбиться.",
   intro: [
     "Представь город, где императорский дворец похож на крепость, другой дворец построен из земли, а по озеру когда-то плавала подводная лодка на педалях.",
@@ -161,7 +163,7 @@ window.CITY = {
           "type": "story",
           "title": "Дворец или крепость?",
           "img": IMG.palace,
-          "imgAlt": "Большой Гатчинский дворец над Серебряным озером",
+          "imgAlt": "Большой Гатчинский дворец с высоты: две башни, плац и крылья-каре",
           "hook": "Снаружи — строгий замок. Внутри — роскошный дворец.",
           "text": [
             "Орлов пригласил итальянского архитектора **Антонио Ринальди**. Вместо привычного пышного дворца он создал здание с суровыми каменными фасадами и высокими башнями, похожее на загородный замок. Это не была настоящая военная крепость.",
@@ -207,7 +209,7 @@ window.CITY = {
           "title": "Замок, построенный из земли",
           "band": "white",
           "img": IMG.priory,
-          "imgAlt": "Приоратский дворец у Чёрного озера",
+          "imgAlt": "Приоратский дворец с красной крышей и острой башней у Чёрного озера",
           "imgShape": "round",
           "text": [
             "Для резиденции приора — одного из руководителей ордена — архитектор Николай Львов предложил необычный строительный материал — обыкновенный суглинок (смесь глины с песком)! Его укладывали слоями и плотно утрамбовывали, используя известковый раствор. В **1799 году** Приоратский дворец был готов.",
@@ -378,8 +380,7 @@ window.CITY = {
           "type": "story",
           "title": "Подводный велосипед",
           "img": IMG.submarine,
-          "imgAlt": "Подводная лодка Джевецкого",
-          "imgShape": "round",
+          "imgAlt": "Подлинная подводная лодка Джевецкого в Военно-морском музее Петербурга",
           "hook": "Подводная лодка, у которой вместо мотора… педали.",
           "text": [
             "В конце XIX века инженер Степан Джевецкий искал способ двигаться под водой без привычного двигателя. В 1879 году построили его вторую подводную лодку: люди внутри **крутили педали**, а те приводили в движение винт.",
@@ -414,8 +415,8 @@ window.CITY = {
         {
           "type": "story",
           "title": "Город, который научился летать",
-          "img": IMG.aerodrome,
-          "imgAlt": "Гатчинский аэродром в начале XX века",
+          "img": IMG.zvereva,
+          "imgAlt": "Лётчица Лидия Зверева за управлением аэроплана, 1911 год",
           "hook": "Всего через семь лет после первого полёта братьев Райт в Гатчине уже учили военных лётчиков.",
           "text": [
             "В **1910 году** в Гатчине оборудовали военное лётное поле, а затем начали обучать пилотов. От первых деревянных аэропланов до привычных нам самолётов было ещё очень далеко.",
@@ -464,7 +465,7 @@ window.CITY = {
           "type": "story",
           "title": "Возрождение из руин",
           "img": IMG.ruins,
-          "imgAlt": "Гатчинский дворец после пожара, 1944 год",
+          "imgAlt": "Гатчинский дворец после войны: пустые окна и обгоревшие стены",
           "hook": "Сначала нужно было вернуть к жизни сам город.",
           "text": [
             "**26 января 1944 года** Гатчину освободили. Вместе с домами пострадали вокзалы, предприятия и водопровод. Возвращавшимся жителям предстояло заново налаживать повседневную жизнь: ремонтировать жильё, восстанавливать транспорт и городские службы.",
@@ -520,7 +521,7 @@ window.CITY = {
             {
               "title": "Музей истории военной авиации",
               "icon": "plane",
-              "img": IMG.aerodrome,
+              "img": IMG.aviation,
               "teaser": "Настоящие самолёты и вертолёты у первого аэродрома.",
               "text": "В музее рассказывают о зарождении авиации в Гатчине. Во дворе можно увидеть исторические самолёты и вертолёты; доступ к отдельным экспонатам лучше уточнить заранее. Балтийская ул., 4."
             },
@@ -533,7 +534,7 @@ window.CITY = {
             {
               "title": "Подлодка Джевецкого",
               "icon": "sub",
-              "img": IMG.submarine,
+              "img": IMG.submarineMonument,
               "teaser": "Подводная лодка прямо на газоне.",
               "text": "Макет лодки Джевецкого в натуральную величину стоит на Кирасирском бульваре, по дороге от Балтийского вокзала к дворцу. Можно внимательно рассмотреть необычную форму корпуса."
             },
@@ -950,8 +951,111 @@ window.CITY = {
     }
   ],
 
-  /* ---------- Фото парка (Wikimedia Commons; авторов сверить перед публикацией) ---------- */
-  photoCredits: [],
+  /* ---------- Фото страницы (Wikimedia Commons) ---------- */
+  photoCredits: [
+    {
+      "what": "Обложка: дворец и Белое озеро осенью",
+      "author": "Ywbrkjgtlbz601",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:%D0%93%D0%B0%D1%82%D1%87%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%B4%D0%B2%D0%BE%D1%80%D0%B5%D1%86._%D0%92%D0%B8%D0%B4_%D1%81%D0%BE_%D1%81%D1%82%D0%BE%D1%80%D0%BE%D0%BD%D1%8B_%D0%91%D0%B5%D0%BB%D0%BE%D0%B3%D0%BE_%D0%BE%D0%B7%D0%B5%D1%80%D0%B0.jpg"
+    },
+    {
+      "what": "Большой Гатчинский дворец с высоты",
+      "author": "Вадим Разумов (Usadboved)",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Vadimrazumov_copter_-_Gatchina_4.jpg"
+    },
+    {
+      "what": "Герб Гатчины",
+      "author": "Artem Topchiy",
+      "license": "общественное достояние",
+      "url": "https://commons.wikimedia.org/wiki/File:Coat_of_Arms_of_Gatchina_%28v._1%29.svg"
+    },
+    {
+      "what": "Приоратский дворец",
+      "author": "Ludvig14",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Gatchina_Priory_Palace_1908.jpg"
+    },
+    {
+      "what": "Берёзовый домик и портал «Маска»",
+      "author": "Андрей Чумаков",
+      "license": "общественное достояние",
+      "url": "https://commons.wikimedia.org/wiki/File:Berezoviy_domik_i_portal_Maska%2C_Gatchina.jpg"
+    },
+    {
+      "what": "Павильон Венеры",
+      "author": "Иван Стасюк",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%91%D0%B5%D0%BB%D0%BE%D0%B5_%D1%81_%D0%BE%D1%81%D1%82%D1%80%D0%BE%D0%B2%D0%BE%D0%BC_%D0%9B%D1%8E%D0%B1%D0%B2%D0%B8_%D0%B8_%D0%BF%D0%B0%D0%B2%D0%B8%D0%BB%D1%8C%D0%BE%D0%BD%D0%BE%D0%BC_%D0%92%D0%B5%D0%BD%D0%B5%D1%80%D1%8B.jpg"
+    },
+    {
+      "what": "Коннетабль",
+      "author": "Екатерина Борисова",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:%D0%93%D0%B0%D1%82%D1%87%D0%B8%D0%BD%D0%B0._%D0%9A%D0%BE%D0%BD%D0%BD%D0%B5%D1%82%D0%B0%D0%B1%D0%BB%D1%8C%2C_%D0%BE%D0%B1%D0%B5%D0%BB%D0%B8%D1%81%D0%BA_02.jpg"
+    },
+    {
+      "what": "Павильон Орла",
+      "author": "Екатерина Борисова",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:%D0%93%D0%B0%D1%82%D1%87%D0%B8%D0%BD%D0%B0._%D0%9F%D0%B0%D0%B2%D0%B8%D0%BB%D1%8C%D0%BE%D0%BD_%D0%9E%D1%80%D0%BB%D0%B0_%D0%BF%D0%BE%D1%81%D0%BB%D0%B5_%D1%80%D0%B5%D1%81%D1%82%D0%B0%D0%B2%D1%80%D0%B0%D1%86%D0%B8%D0%B8_03.jpg"
+    },
+    {
+      "what": "Горбатый мостик",
+      "author": "GAlexandrova",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:%D0%93%D0%B0%D1%82%D1%87%D0%B8%D0%BD%D0%B0._%D0%93%D0%BE%D1%80%D0%B1%D0%B0%D1%82%D1%8B%D0%B9_%D0%BC%D0%BE%D1%81%D1%82.JPG"
+    },
+    {
+      "what": "Подземный ход к гроту «Эхо»",
+      "author": "Reshinna",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:06091427_2006_%D0%93%D0%B0%D1%82%D1%87%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%B4%D0%B2%D0%BE%D1%80%D0%B5%D1%86%2C_%D0%9F%D0%BE%D0%B4%D0%B7%D0%B5%D0%BC%D0%BD%D1%8B%D0%B9_%D1%85%D0%BE%D0%B4_%D0%B8_%D0%93%D1%80%D0%BE%D1%82_%C2%AB%D0%AD%D1%85%D0%BE%C2%BB.jpg"
+    },
+    {
+      "what": "Подводная лодка Джевецкого в Центральном военно-морском музее",
+      "author": "Витольд Муратов",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%9B_%D0%94%D0%B6%D0%B5%D0%B2%D0%B5%D1%86%D0%BA%D0%BE%D0%B3%D0%BE_1.jpg"
+    },
+    {
+      "what": "Памятник подводной лодке в Гатчине",
+      "author": "GAlexandrova",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:741._%D0%93%D0%B0%D1%82%D1%87%D0%B8%D0%BD%D0%B0._%D0%9C%D0%BE%D0%BD%D1%83%D0%BC%D0%B5%D0%BD%D1%82_%D0%BF%D0%BE%D0%B4%D0%B2%D0%BE%D0%B4%D0%BD%D0%BE%D0%B9_%D0%BB%D0%BE%D0%B4%D0%BA%D0%B8_%D0%A1.%D0%9A._%D0%94%D0%B6%D0%B5%D0%B2%D0%B5%D1%86%D0%BA%D0%BE%D0%B3%D0%BE.jpg"
+    },
+    {
+      "what": "Лидия Зверева, 1911 год",
+      "author": "Фотография ателье Буллы",
+      "license": "общественное достояние",
+      "url": "https://commons.wikimedia.org/wiki/File:Lidiya_Zvereva.jpg"
+    },
+    {
+      "what": "Памятник аэроплану «Фарман» в Гатчине",
+      "author": "Monoklon",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Farman_HF.20_monument_in_Gatchina.jpg"
+    },
+    {
+      "what": "Гатчинский дворец после войны",
+      "author": "Kinemocean",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%BE%D0%BB%D1%8C%D1%88%D0%BE%D0%B9_%D0%93%D0%B0%D1%82%D1%87%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%B4%D0%B2%D0%BE%D1%80%D0%B5%D1%86_%D0%BF%D0%BE%D1%81%D0%BB%D0%B5_%D0%B2%D0%BE%D0%B9%D0%BD%D1%8B.jpg"
+    },
+    {
+      "what": "Соборная улица",
+      "author": "Artem Topchiy",
+      "license": "общественное достояние",
+      "url": "https://commons.wikimedia.org/wiki/File:Gatchina._Sobornaya_street.jpg"
+    },
+    {
+      "what": "Карпин пруд и мост",
+      "author": "Vadim Indeikin",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:%D0%9E%D1%82%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5._%D0%92%D0%B8%D0%B4_%D0%BD%D0%B0_%D0%9A%D0%B0%D1%80%D0%BF%D0%B8%D0%BD_%D0%BC%D0%BE%D1%81%D1%82_%D0%B8_%D0%91%D0%BE%D0%BB%D1%8C%D1%88%D0%BE%D0%B9_%D0%93%D0%B0%D1%82%D1%87%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%B4%D0%B2%D0%BE%D1%80%D0%B5%D1%86._%D0%9C%D1%83%D0%B7%D0%B5%D0%B9-%D0%B7%D0%B0%D0%BF%D0%BE%D0%B2%D0%B5%D0%B4%D0%BD%D0%B8%D0%BA_%C2%AB%D0%93%D0%B0%D1%82%D1%87%D0%B8%D0%BD%D0%B0%C2%BB._%D0%93%D0%B0%D1%82%D1%87%D0%B8%D0%BD%D0%B0._%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B3%D1%80%D0%B0%D0%B4%D1%81%D0%BA%D0%B0%D1%8F_%D0%BE%D0%B1%D0%BB._%D0%98%D1%8E%D0%BB_-_panoramio.jpg"
+    }
+  ],
 
   /* ---------- Источники ---------- */
   sources: [

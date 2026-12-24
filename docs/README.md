@@ -22,7 +22,7 @@ NESKUCHNAYA_ISTORIYA_SITE/
 ├── assets/js/fontsize.js   кнопки «А− / А+» (размер текста, запоминается в браузере)
 ├── assets/css/style.css    стиль серии (цвета и формы из макетов)
 ├── assets/js/site.js       движок: строит страницу города из data/*.js
-└── assets/img/gatchina/    фото (пока временные, из макетов)
+└── assets/img/gatchina/    фото Гатчины (в photo/: снимки с Wikimedia Commons, авторы в photoCredits)
 ```
 
 ## Как добавить факт
