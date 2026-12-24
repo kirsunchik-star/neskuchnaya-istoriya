@@ -17,7 +17,12 @@ window.MAKET = {
    "id": "gatchina",
    "name": "Гатчина",
    "ask": "Как подводная лодка плавала на педалях?",
-   "alt": "Гатчинский дворец на берегу озера"
+   "alt": "Гатчинский дворец с высоты, вечерняя подсветка",
+   "photo": [
+    "Вадим Разумов (Usadboved)",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:Vadimrazumov_copter_-_Gatchina_4.jpg"
+   ]
   },
   {
    "id": "pushkin",
