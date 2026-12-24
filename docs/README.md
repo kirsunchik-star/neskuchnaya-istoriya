@@ -6,7 +6,7 @@
 
 ```
 NESKUCHNAYA_ISTORIYA_SITE/
-├── index.html              главная: о проекте, 12 городов, викторина, цена (стили и скрипт: assets/css/glavnaya.css, assets/js/glavnaya.js)
+├── index.html              главная: первый экран, что внутри, примеры, факты, 12 городов, викторина, цена (стили и скрипт: assets/css/glavnaya.css, assets/js/glavnaya.js; примеры из Гатчины: glavnaya-primer.js и .css)
 ├── gatchina/index.html     страница города (оболочка)
 ├── pushkin/index.html      страница города Пушкин (Царское Село)
 ├── kronstadt/index.html    страница города Кронштадт
