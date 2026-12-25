@@ -1051,3 +1051,36 @@ main#chapters .rub.rub--think,main#chapters .block .rub.rub--think{background:#f
 .chapter-head,.chapter-head:not(#x){flex-direction:row!important;align-items:center!important;gap:18px!important;margin-bottom:24px}
 main#chapters>.chapter .chapter-head .num,.chapter-head .num{width:clamp(56px,6vw,72px)!important;height:clamp(56px,6vw,72px);aspect-ratio:1;border-radius:50%!important;font-size:clamp(22px,2.4vw,30px)!important;font-weight:500}
 .chapter-head h2{font-size:clamp(28px,4vw,48px)!important}
+/* ===== Секреты места кружочками (галерея с view: "circles") на жёлтой полосе (band: "sun") ===== */
+.block.band-sun{background:#fbe39b;box-shadow:0 0 0 100vmax #fbe39b;clip-path:inset(0 -100vmax);border-bottom-color:transparent}
+.block.band-sun .note{color:var(--ink)}
+.spots{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:20px 16px;margin-top:20px}
+.spot{display:flex;flex-direction:column;align-items:center;gap:10px;padding:0;background:none;border:0;color:var(--ink);font:inherit;text-align:center;cursor:pointer}
+.spot-pic{position:relative;display:block;width:100%;max-width:140px;aspect-ratio:1}
+.spot-img{position:absolute;inset:0;display:grid;place-items:center;border-radius:50%;overflow:hidden;background:#fff;transition:box-shadow .2s}
+.spot-img img{width:100%;height:100%;object-fit:cover;object-position:var(--pos,50% 50%);transform-origin:var(--pos,50% 50%);transform:scale(var(--zoom,1));transition:transform .3s}
+.spot-img .ico{width:42%;height:42%;stroke:var(--ico-ink)}
+.spot:hover .spot-img img{transform:scale(calc(var(--zoom,1)*1.06))}
+.spot-n{position:absolute;left:0;bottom:2px;width:30px;height:30px;display:grid;place-items:center;border-radius:50%;background:#fff;color:var(--ink);font-size:14px;font-weight:800}
+.spot-name{font-size:15px;font-weight:700;line-height:1.2}
+.spot.seen .spot-n{background:var(--rub-rem)}
+.spot.on .spot-img{box-shadow:0 0 0 4px #fff,0 0 0 6px var(--ico-ink)}
+.spot:focus-visible{outline:none}
+.spot:focus-visible .spot-img{box-shadow:0 0 0 4px #fff,0 0 0 7px var(--navy)}
+.spot-panel{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:28px;align-items:center;margin-top:24px;padding:20px;background:#fff;border-radius:var(--r-md);scroll-margin:90px 0 24px;animation:pop .3s}
+.spot-panel[hidden]{display:none}
+.spot-panel>div:only-child{grid-column:1/-1}
+.spot-panel img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:var(--r-sm)}
+.spot-panel h4{font-size:22px;line-height:1.2;margin-bottom:6px}
+.spot-panel p{font-size:16px;line-height:1.5}
+.spot-panel .spot-teaser{margin-bottom:8px;color:var(--ink-soft);font-weight:700}
+@media (max-width:860px){.spots{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (max-width:600px){
+  .spots{gap:16px 10px}
+  .spot{gap:7px}
+  .spot-name{font-size:12.5px}
+  .spot-n{width:24px;height:24px;font-size:12px}
+  .spot-panel{grid-template-columns:1fr;gap:14px;margin-top:20px;padding:14px;scroll-margin-bottom:76px}
+  .spot-panel img{aspect-ratio:2/1}
+}
+@media (max-width:359px){.spots{grid-template-columns:repeat(3,minmax(0,1fr))}}
