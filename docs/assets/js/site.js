@@ -126,6 +126,7 @@
     },
 
     gallery(b, id) {
+      if (b.view === "circles") return R.circles(b, id);
       const pic = (it) => {
         const fallback = ico(it.icon || "trees", "ico");
         if (!it.img) return `<span class="ph noimg">${fallback}</span>`;
@@ -134,6 +135,15 @@
       return `<article class="block" id="${id}">${head(b)}${b.text ? paras(b.text) : ""}${b.note ? `<p class="note">${esc(b.note)}</p>` : ""}
         <div class="facts-grid park-grid">${b.items.map((it, k) => `<button type="button" class="fact-card park-card" data-secret="${id}-g${k}">
           ${pic(it)}<h4>${esc(it.title)}</h4>${it.teaser ? `<span class="teaser">${esc(it.teaser)}</span>` : ""}<p>${esc(it.text)}</p><span class="tap">${esc(b.tap || "Раскрыть секрет →")}</span></button>`).join("")}</div>${b.links?.length ? `<p class="note">${b.links.filter(l => /^(https:\/\/|\.\/)/.test(l.url)).map(l => `<a href="${esc(l.url)}"${l.url.startsWith("https://") ? ' target="_blank" rel="noopener noreferrer"' : ""}>${esc(l.label)}</a>`).join(" · ")}</p>` : ""}${extras(b, id)}</article>`;
+    },
+
+    // галерея с view: "circles" — фото-кружочки, секрет открывается под ними
+    circles(b, id) {
+      return `<article class="block" id="${id}">${head(b)}${b.text ? paras(b.text) : ""}${b.note ? `<p class="note">${esc(b.note)}</p>` : ""}
+        <div class="spots">${b.items.map((it, k) => `<button type="button" class="spot" data-k="${k}" data-secret="${id}-g${k}" aria-expanded="false" aria-controls="${id}-spot">
+          <span class="spot-pic"><span class="spot-img">${it.img ? `<img src="${esc(it.img)}" alt="" loading="lazy"${it.focus ? ` style="--pos:${esc(it.focus.pos)};--zoom:${+it.focus.zoom || 1}"` : ""}>` : ico(it.icon || "trees")}</span><span class="spot-n">${k + 1}</span></span>
+          <span class="spot-name">${esc(it.title)}</span></button>`).join("")}</div>
+        <div class="spot-panel" id="${id}-spot" aria-live="polite" hidden></div>${extras(b, id)}</article>`;
     },
 
     people(b, id) {
@@ -205,12 +215,13 @@
         ${blocks}</section>`;
     }).join("");
 
-    // фон блоков: в «голубых» главах блок может стоять на белой полосе (band: "white")
+    // фон блоков: в «голубых» главах блок может стоять на белой полосе (band: "white") или жёлтой (band: "sun")
     $$("main#chapters>.chapter").forEach((sec, ci) => {
       const own = C.chapters[ci].blocks;
       $$(":scope > .block", sec).forEach((el, k) => {
         const white = own[k] && own[k].band === "white";
         if (white) el.classList.add("band-white");
+        if (own[k] && own[k].band === "sun") el.classList.add("band-sun");
         el.classList.add(ci % 2 && !white ? "on-blue" : "on-white");
       });
     });
@@ -262,6 +273,26 @@
         $(".sign-panel", blk).innerHTML = `<b style="font-size:20px">${esc(n.name)}</b> <span class="tag tag--version">${esc(n.years)}</span><p style="margin-top:8px">${esc(n.text)}</p>`;
         reveal(s.dataset.secret);
       }));
+    });
+
+    // кружочки: нажатие открывает секрет, повторное — закрывает
+    $$(".spots").forEach((box) => {
+      const blk = box.closest(".block"), panel = $(".spot-panel", blk), spots = $$(".spot", box);
+      const [, chId, n] = /^(.*)-b(\d+)$/.exec(blk.id);
+      const items = C.chapters.find((c) => c.id === chId).blocks[+n].items;
+      spots.forEach((s) => {
+        if (secrets.has(s.dataset.secret)) s.classList.add("seen");
+        s.addEventListener("click", () => {
+          const open = !s.classList.contains("on");
+          spots.forEach((x) => { const on = open && x === s; x.classList.toggle("on", on); x.setAttribute("aria-expanded", on); });
+          panel.hidden = !open;
+          if (!open) return;
+          const it = items[+s.dataset.k];
+          panel.innerHTML = `${it.img ? `<img src="${esc(it.img)}" alt="${esc(it.title)}">` : ""}<div><h4>${esc(it.title)}</h4>${it.teaser ? `<p class="spot-teaser">${esc(it.teaser)}</p>` : ""}<p>${esc(it.text)}</p></div>`;
+          s.classList.add("seen"); reveal(s.dataset.secret);
+          panel.scrollIntoView({ block: "nearest", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+        });
+      });
     });
 
     // 10 фактов
