@@ -140,9 +140,9 @@
     // галерея с view: "circles" — фото-кружочки, секрет открывается под ними
     circles(b, id) {
       return `<article class="block" id="${id}">${head(b)}${b.text ? paras(b.text) : ""}${b.note ? `<p class="note">${esc(b.note)}</p>` : ""}
-        <div class="spots">${b.items.map((it, k) => `<button type="button" class="spot" data-k="${k}" data-secret="${id}-g${k}" aria-expanded="false" aria-controls="${id}-spot">
+        <div class="spots${b.items.length === 5 ? " spots--5" : ""}" style="--n:${b.items.length > 8 ? Math.ceil(b.items.length / 2) : b.items.length}">${b.items.map((it, k) => `<button type="button" class="spot" data-k="${k}" data-secret="${id}-g${k}" aria-expanded="false" aria-controls="${id}-spot">
           <span class="spot-pic"><span class="spot-img">${it.img ? `<img src="${esc(it.img)}" alt="" loading="lazy"${it.focus ? ` style="--pos:${esc(it.focus.pos)};--zoom:${+it.focus.zoom || 1}"` : ""}>` : ico(it.icon || "trees")}</span><span class="spot-n">${k + 1}</span></span>
-          <span class="spot-name">${esc(it.title)}</span></button>`).join("")}</div>
+          <span class="spot-name${/[^\s-]{11,}/.test(it.title) ? " spot-name--long" : ""}">${esc(it.title)}</span></button>`).join("")}</div>
         <div class="spot-panel" id="${id}-spot" aria-live="polite" hidden></div>${extras(b, id)}</article>`;
     },
 

@@ -228,9 +228,11 @@ window.CITY = {
         },
         {
           "type": "gallery",
+          "view": "circles",
+          "band": "sun",
           "title": "Секреты Ораниенбаумского парка",
           "hook": "Здесь можно пройти от времён Петра I до развлечений Екатерины II.",
-          "note": "Нажимай на карточки. Некоторые интерьеры открываются только в определённый сезон.",
+          "note": "Нажимай на кружки. Некоторые интерьеры открываются только в определённый сезон.",
           "items": [
             {
               "title": "Нижний сад",
@@ -241,6 +243,7 @@ window.CITY = {
             },
             {
               "title": "Японский павильон",
+              "focus": { "pos": "70% 5%", "zoom": 1.5 },
               "icon": "gem",
               "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Oranienbaum_Menshikov_palace.jpg/960px-Oranienbaum_Menshikov_palace.jpg",
               "teaser": "Восточные сокровища у дворца.",
@@ -248,6 +251,7 @@ window.CITY = {
             },
             {
               "title": "Почётные ворота",
+              "focus": { "pos": "67% 50%", "zoom": 1.6 },
               "icon": "palace",
               "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Gate_of_the_palace_of_Petr_III_in_Oranienbaum.jpg/960px-Gate_of_the_palace_of_Petr_III_in_Oranienbaum.jpg",
               "teaser": "След исчезнувшей крепости.",
@@ -269,6 +273,7 @@ window.CITY = {
             },
             {
               "title": "Пергола у Китайского пруда",
+              "focus": { "pos": "50% 50%", "zoom": 1.2 },
               "icon": "trees",
               "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/%D0%9E%D1%80%D0%B0%D0%BD%D0%B8%D0%B5%D0%BD%D0%B1%D0%B0%D1%83%D0%BC._%D0%92%D0%B8%D0%B4_%D0%BD%D0%B0_%D0%9A%D0%B8%D1%82%D0%B0%D0%B9%D1%81%D0%BA%D0%B8%D0%B9_%D0%B4%D0%B2%D0%BE%D1%80%D0%B5%D1%86_%D1%81%D0%BA%D0%B2%D0%BE%D0%B7%D1%8C_%D0%BD%D0%BE%D0%B2%D1%83%D1%8E_%D0%BF%D0%B5%D1%80%D0%B3%D0%BE%D0%BB%D1%83.jpg/960px-%D0%9E%D1%80%D0%B0%D0%BD%D0%B8%D0%B5%D0%BD%D0%B1%D0%B0%D1%83%D0%BC._%D0%92%D0%B8%D0%B4_%D0%BD%D0%B0_%D0%9A%D0%B8%D1%82%D0%B0%D0%B9%D1%81%D0%BA%D0%B8%D0%B9_%D0%B4%D0%B2%D0%BE%D1%80%D0%B5%D1%86_%D1%81%D0%BA%D0%B2%D0%BE%D0%B7%D1%8C_%D0%BD%D0%BE%D0%B2%D1%83%D1%8E_%D0%BF%D0%B5%D1%80%D0%B3%D0%BE%D0%BB%D1%83.jpg",
               "teaser": "Зелёный коридор у воды.",
