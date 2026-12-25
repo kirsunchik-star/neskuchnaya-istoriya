@@ -266,12 +266,15 @@ window.CITY = {
         },
         {
           "type": "gallery",
+          "view": "circles",
+          "band": "sun",
           "title": "Секреты парка Монрепо",
           "hook": "Здесь не подстриженные кусты, а скалы, сосны и вода задают рисунок парка. У каждого сооружения — своя история.",
-          "note": "Нажимай на карточки.",
+          "note": "Нажимай на кружки.",
           "items": [
             {
               "title": "Вяйнямёйнен",
+              "focus": { "pos": "45% 72%", "zoom": 1.1 },
               "icon": "star",
               "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Monrepo777.jpg/1280px-Monrepo777.jpg",
               "teaser": "Старик с музыкальным инструментом в скальном ущелье.",
@@ -279,6 +282,7 @@ window.CITY = {
             },
             {
               "title": "Остров Людвигштайн",
+              "focus": { "pos": "50% 44%", "zoom": 1.5 },
               "icon": "palace",
               "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Monrepos_Ludwigstein_island.JPG/1280px-Monrepos_Ludwigstein_island.JPG",
               "teaser": "Семейная память на острове.",
@@ -286,6 +290,7 @@ window.CITY = {
             },
             {
               "title": "Храм Нептуна",
+              "focus": { "pos": "17% 65%", "zoom": 2.2 },
               "icon": "gem",
               "teaser": "Не всегда храм морского бога.",
               "text": "Этот маленький павильон у воды прежде был посвящён родительской любви. В нём стояла фигура богини с ребёнком. Позднее сооружение стало известно как храм Нептуна — бога моря. Попробуй найти лучший вид на остров Людвигштайн рядом с ним.",
@@ -300,6 +305,7 @@ window.CITY = {
             },
             {
               "title": "Обелиск братьям Броглио",
+              "focus": { "pos": "39% 2%", "zoom": 1.2 },
               "icon": "obelisk",
               "teaser": "Памятник на вершине скалы.",
               "text": "На высокой скале стоит обелиск, посвящённый двум братьям жены Пауля Николаи, погибшим в войнах с Наполеоном. Среди деревьев он кажется частью природного пейзажа, хотя это семейный памятник.",
@@ -321,6 +327,7 @@ window.CITY = {
             },
             {
               "title": "Хижина отшельника",
+              "focus": { "pos": "47% 77%", "zoom": 1.6 },
               "icon": "trees",
               "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/20240521_Vyborg_Monrepos_60.jpg/960px-20240521_Vyborg_Monrepos_60.jpg",
               "teaser": "Берёзовый домик для уединения.",
