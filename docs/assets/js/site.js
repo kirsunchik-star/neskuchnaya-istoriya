@@ -198,7 +198,7 @@
     $("#city-name").textContent = C.name;
     $("#city-tagline").textContent = C.tagline;
     $("#city-badge").innerHTML = ico("palace") + esc(C.heroBadge);
-    $("#city-intro").innerHTML = C.intro.map((p) => `<p>${esc(p)}</p>`).join("");
+    $("#city-intro").innerHTML = C.intro.map((p) => `<p>${storyText(p)}</p>`).join("");
     $("#city-reasons").innerHTML = C.reasons.map((r) => `<li><div class="ico-bubble">${ico(r.icon)}</div><div><b>${esc(r.title)}</b><span>${esc(r.text)}</span></div></li>`).join("");
 
     $("#chapters-nav-list").innerHTML = C.chapters.map((ch) => `<a href="#${ch.id}"><span class="n">${ch.num}</span>${esc(ch.title)}</a>`).join("");
