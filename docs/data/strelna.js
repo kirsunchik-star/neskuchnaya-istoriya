@@ -205,6 +205,8 @@ window.CITY = {
       "blocks": [
         {
           "type": "gallery",
+          "view": "circles",
+          "band": "sun",
           "title": "Что рассмотреть в парках",
           "hook": "Пять деталей, которые легко пропустить.",
           "items": [

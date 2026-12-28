@@ -433,7 +433,7 @@ window.CITY = {
               "icon": "sign",
               "teaser": "Крепостная улица, Прогонная и Рыночная площадь.",
               "text": "Дом горожанина на Крепостной, 13а, купеческие дома и крытый рынок. Жилые здания осматривай с улицы.",
-              "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/%D0%94%D0%BE%D0%BC_%D0%B3%D0%BE%D1%80%D0%BE%D0%B6%D0%B0%D0%BD%D0%B8%D0%BD%D0%B0%2C_%D0%92%D1%8B%D0%B1%D0%BE%D1%80%D0%B3.jpg/768px-%D0%94%D0%BE%D0%BC_%D0%B3%D0%BE%D1%80%D0%BE%D0%B6%D0%B0%D0%BD%D0%B8%D0%BD%D0%B0%2C_%D0%92%D1%8B%D0%B1%D0%BE%D1%80%D0%B3.jpg"
+              "img": "https://upload.wikimedia.org/wikipedia/commons/6/66/%D0%94%D0%BE%D0%BC_%D0%B3%D0%BE%D1%80%D0%BE%D0%B6%D0%B0%D0%BD%D0%B8%D0%BD%D0%B0%2C_%D0%92%D1%8B%D0%B1%D0%BE%D1%80%D0%B3.jpg"
             }
           ],
           "links": [
